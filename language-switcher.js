@@ -1,0 +1,224 @@
+(function () {
+  const STORAGE_KEY = "tujia-site-language";
+  const languages = {
+    en: { label: "EN", htmlLang: "en" },
+    zh: { label: "中文", htmlLang: "zh-Hans" }
+  };
+
+  const exactText = {
+    "Tujia Language Project": "土家语项目",
+    "Home": "首页",
+    "Spelling System": "拼写系统",
+    "Grammar": "语法",
+    "Dictionary": "词典",
+    "Texts": "文本",
+    "Close contents": "收起目录",
+    "Northern Tujia Language": "北部土家语",
+    "Archive": "档案",
+    "pronunciation, words, grammar and stories.": "记录发音、词汇、语法和故事。",
+    "Read": "阅读",
+    "Tujia first; use IPA, Chinese and English as guides.": "以土家语为主，IPA、中文和英文作为辅助。",
+    "Search by Tujia spelling, source transcription, English or Chinese.": "可按土家语拼写、来源转写、英文或中文搜索。",
+    "Reference tables for 21 initials, 23 finals and four basic tones.": "21 个声母、23 个韵母和四个基本声调的参考表。",
+    "An introductory reference to Northern Tujia Language word classes, verb marking and syntax.": "北部土家语词类、动词标记和句法的入门参考。",
+    "A growing collection of Northern Tujia Language stories, conversations, songs and audio from multiple sources.": "来自多个来源的北部土家语故事、对话、歌谣和音频资料。",
+    "Dialect note.": "方言说明。",
+    "The draft spelling scheme is based on the Northern Tujia Language, with Miaoshi in Longshan as its reference point. Southern source forms remain visible in IPA, and their converted spellings are marked as reference forms.": "本草案拼写方案以北部土家语为基础，以龙山苗市音点为参照。南部来源形式保留 IPA，转换拼写标为参考形式。",
+    "Tujia spelling system": "土家语拼写系统",
+    "A practical reference to the <em>Draft Phonetic Scheme for the Tujia Language</em>, prepared by Peng Xiumo and Ye Deshu at Jishou University.": "《土家语拼音方案（草案）》的实用参考。该方案由吉首大学彭修默、叶德书拟定。",
+    "Northern Tujia grammar": "北部土家语语法",
+    "A growing practical guide to Northern Tujia, covering word formation, word classes, verb marking, phrase structure and sentence patterns.": "一份逐步扩充的北部土家语实用语法，涵盖构词、词类、动词标记、短语结构和句式。",
+    "Northern Tujia texts": "北部土家语文本",
+    "Choose a collection to browse its recordings and texts. Each source keeps its own transcription, translation and media information together.": "选择一个文本集，浏览录音和文本。每个来源的转写、翻译和媒体信息会放在一起。",
+    "Collection 01": "文本集 01",
+    "Collection 02": "文本集 02",
+    "Liao–Brassett recordings": "Liao–Brassett 录音",
+    "Longshan Tujia": "龙山土家语",
+    "Stories, conversations, songs, wedding laments and traditional knowledge with line-by-line audio.": "故事、对话、歌谣、哭嫁歌和传统知识，配有逐行音频。",
+    "Open collection →": "打开文本集 →",
+    "4,832 searchable forms": "4,832 个可检索形式",
+    "Tujia Dictionary": "土家语词典",
+    "Search Northern Tujia by draft spelling, source transcription, English or Chinese. Southern and unclassified source records remain available as clearly labelled reference material.": "可按草案拼写、来源转写、英文或中文检索北部土家语。南部及未分类来源材料会清楚标为参考资料。",
+    "New to the orthography? Read the Tujia spelling system before searching.": "不熟悉拼写系统？搜索前可先阅读土家语拼写系统。",
+    "Enter Tujia pinyin, English or Chinese to search": "输入土家语拼写、英文或中文进行搜索",
+    "No results found": "没有找到结果",
+    "All dialect labels": "所有方言标签",
+    "Northern": "北部",
+    "Southern (reference)": "南部（参考）",
+    "Unspecified (reference)": "未分类（参考）",
+    "Tujia → EN / ZH": "土家语 → 英 / 中",
+    "EN / ZH → Tujia": "英 / 中 → 土家语",
+    "Chinese translations: DeepL · Orthography: Peng Xiumo & Ye Deshu, Jishou University": "中文翻译：DeepL · 拼写方案：吉首大学彭修默、叶德书",
+    "Chinese translations: DeepL · Orthography: Peng Xiumo &amp; Ye Deshu, Jishou University": "中文翻译：DeepL · 拼写方案：吉首大学彭修默、叶德书",
+    "Scheme: Peng Xiumo & Ye Deshu, Jishou University": "方案：吉首大学彭修默、叶德书",
+    "Scheme: Peng Xiumo &amp; Ye Deshu, Jishou University": "方案：吉首大学彭修默、叶德书"
+  };
+
+  Object.assign(exactText, {
+    "© Tujia Language Project": "© 土家语项目",
+    "Euphemisms, proverbs, riddles, songs and stories from Longshan Tujia.": "《龙山土家语》中的口彩禁忌、俗语谚语、谜语、歌谣和故事。",
+    "Collection 02 · Book texts and audio": "文本集 02 · 书中选文与录音",
+    "Collection 02 · Longshan Tujia": "文本集 02 · 龙山土家语",
+    "Collection 02 · Songs": "文本集 02 · 歌谣",
+    "Collection 02 · Stories": "文本集 02 · 故事",
+    "Collection 01 · Audio recordings": "文本集 01 · 录音资料",
+    "← All collections": "← 全部文本集",
+    "← Collection 01": "← 文本集 01",
+    "← Collection 02": "← 文本集 02",
+    "← All songs": "← 全部歌谣",
+    "← All stories": "← 全部故事",
+    "Euphemistic expressions, proverbs, riddles, songs and stories with draft spelling, source IPA, English and Chinese translations, and local audio.": "收录口彩禁忌、俗语谚语、谜语、歌谣和故事，附草案拼写、原书国际音标、中英文译文和录音。",
+    "Northern Tujia text, IPA, English and Chinese meaning, and local audio.": "北部土家语原文、国际音标、中英文释义和录音。",
+    "Draft spelling · IPA · EN · ZH · audio": "草案拼写 · 国际音标 · 英译 · 汉译 · 录音",
+    "Draft spelling · source transcription below": "草案拼写 · 下附原始转写",
+    "Stories, conversations, songs, wedding laments and traditional knowledge recorded with Northern Tujia speakers.": "北部土家语使用者讲述的故事、对话、歌谣、哭嫁歌和传统知识。",
+    "Draft spelling, original archive transcription, English and Chinese translations, and line-by-line audio.": "草案拼写、原始转写、中英文译文和逐行录音。",
+    "<strong>Reading this collection.</strong> Draft spelling is shown first. The original Pinyin-based source transcription follows with tone numbers as superscripts; it is not IPA. Audio and transcription are reproduced with permission.": "<strong>阅读说明。</strong>先列草案拼写，再列以拼音为基础的原始转写，声调用上标数字标注，并非国际音标。录音和转写均经授权使用。",
+    "Recordings and original transcriptions © 2004 Liao Qiaojing and Paul Brassett. Reproduced with permission.": "录音与原始转写 © 2004 Liao Qiaojing 与 Paul Brassett。经授权转载。",
+    "Draft": "草案", "Source": "原转写", "Title": "标题",
+    "Look up words while reading": "边读边查词",
+    "Primary navigation": "主导航", "Language switcher": "切换语言",
+    "Text collections": "文本集", "On this page": "本页目录",
+    "Open full dictionary": "打开完整词典", "Close dictionary": "关闭词典",
+    "Floating Tujia dictionary": "土家语浮动词典",
+    "Overview": "概述", "Word classes": "词类", "Word formation": "构词",
+    "Noun phrase": "名词短语", "Verbs": "动词", "Adjectives &amp; adverbs": "形容词和副词",
+    "Particles": "助词", "Phrases": "短语", "Syntax": "句法", "Sentence types": "句式",
+    "Nouns, classifiers and pronouns": "名词、量词和代词", "Verb morphology": "动词形态",
+    "Adjectives and adverbs": "形容词和副词", "Particles and conjunctions": "助词和连词",
+    "Phrase structure": "短语结构", "Basic syntax": "基本句法",
+    "Principles": "基本原则", "Initials": "声母", "Finals": "韵母", "Tones": "声调",
+    "Using the scheme in this project": "本项目中的拼写用法",
+    "<strong>How examples are shown.</strong> This page focuses on Northern Tujia. Every Tujia form is written first in the draft spelling system; the original IPA follows on a separate line in square brackets.": "<strong>例句说明。</strong>本页介绍北部土家语。先列草案拼写，再另起一行用方括号列出原始国际音标。",
+    "<strong>Scope.</strong> Tujia has Northern varieties (including Longshan, Yongshun, Baojing and Guzhang) and a Southern variety in Luxi. This scheme takes Miaoshi in Longshan as its reference point and Northern Tujia as its base.": "<strong>适用范围。</strong>土家语分为北部方言（包括龙山、永顺、保靖、古丈等地）和泸溪的南部方言。本方案以北部土家语为基础，参照龙山苗市音。",
+    'New to the orthography? Read the <a href="spelling-system.html">Tujia spelling system</a> before searching.': '不熟悉拼写系统？搜索前可先阅读<a href="spelling-system.html">土家语拼写系统</a>。'
+  });
+
+  const bindings = [];
+  let activeLang = "en";
+  const all = (selector, fn) => document.querySelectorAll(selector).forEach(fn);
+  function initialLanguage() {
+    const lang = new URLSearchParams(location.search).get("lang");
+    if (lang === "zh" || lang === "en") return lang;
+    try { return localStorage.getItem(STORAGE_KEY) === "zh" ? "zh" : "en"; }
+    catch { return "en"; }
+  }
+
+  function bindText(node, en, zh) {
+    if (!en || !zh) return;
+    bindings.push(lang => { node.textContent = lang === "zh" ? zh : en; });
+  }
+
+  function prepareLabels() {
+    // Bind only interface elements. Never replace a transcript, its glosses,
+    // a live audio player or the link surrounding a translated heading.
+    all(".page-hero h1:not(.tujia-hero-heading), .text-section-heading h2, .text-section-heading .eyebrow, .text-card-title, .longshan-item-title, .text-category h2, .section-description:not(.secondary)", el => {
+      const pair = el.querySelector("small[lang=zh-Hans]") ||
+        (el.nextElementSibling?.matches(".category-translation,.section-description.secondary") && el.nextElementSibling);
+      if (!pair) return;
+      const target = el.querySelector("a") || el;
+      const en = target.firstChild?.textContent.trim();
+      if (!en) return;
+      bindText(target, en, pair.textContent.trim());
+      pair.remove();
+    });
+    all(".tujia-hero-heading small, .cultural-note-en, .cultural-note-zh", el => {
+      bindings.push(lang => { el.hidden = el.lang !== languages[lang].htmlLang; });
+    });
+    all(".page-hero .eyebrow, .whole-recording span, .word-gloss-label, .continuation-label, .cultural-note-label", el => {
+      const parts = el.textContent.trim().match(/^(.+?) · ([\u4e00-\u9fff].*)$/);
+      if (parts) bindText(el, parts[1], parts[2]);
+    });
+    all("[data-zh], .brand, .site-nav a, .home-kicker span, .home-subtitle, .resource-row strong, .resource-row span, .page-hero .eyebrow, .page-hero h1:not(.tujia-hero-heading), .page-hero .lede, .collection-directory span, .collection-directory strong, .collection-directory p, .collection-directory b, .dictionary-hero h1, .dictionary-hero p, .scheme-link, #dialect-filter option, .tab, .site-footer span, .line-label, .text-toolbar a, .text-toolbar span, .notice, .archive-credit, .contents a, .prose h2, .dictionary-widget-bar strong, .dictionary-widget-bar small", el => {
+      if (el.closest("[data-no-translate]")) return;
+      const en = el.dataset.en || el.innerHTML.trim();
+      const zh = el.dataset.zh || exactText[en.replace(/\s+/g, " ")];
+      if (zh) bindings.push(lang => { el.innerHTML = lang === "zh" ? zh : en; });
+    });
+    all(".archive-stats span, .archive-stats strong, .collection-directory small, .text-card-meta", el => {
+      el.childNodes.forEach(node => {
+        if (node.nodeType !== Node.TEXT_NODE) return;
+        const en = node.textContent;
+        const zh = en.replace(/ recordings?/g, " 条录音").replace(/ sections?/g, " 节")
+          .replace(/ lines?/g, " 行").replace(/ h$/, " 小时").replace(/audio/g, "录音");
+        if (en !== zh) bindText(node, en, zh);
+      });
+    });
+    all("[aria-label]", el => {
+      const en = el.getAttribute("aria-label");
+      const zh = exactText[en] || en.replace(/^Play: /, "播放：").replace(/^Play line /, "播放第 ").replace(/^播放第 (\d+)$/, "播放第 $1 行");
+      if (zh !== en) bindings.push(lang => el.setAttribute("aria-label", lang === "zh" ? zh : en));
+    });
+  }
+
+  function translateResults() {
+    all("#results .hint, #results .count, #results .empty", el => {
+      const en = el.dataset.original || (el.dataset.original = el.textContent.trim());
+      const zh = exactText[en] || en.replace(/ (entries|entry|results) found$/, " 条结果")
+        .replace(/^Showing first (\d+) of (\d+) results$/, "共 $2 条，显示前 $1 条");
+      const text = activeLang === "zh" ? zh : en;
+      if (el.textContent !== text) el.textContent = text;
+    });
+  }
+
+  function applyLanguage(lang) {
+    activeLang = lang;
+    document.documentElement.lang = languages[lang].htmlLang;
+    document.documentElement.dataset.lang = document.body.dataset.lang = lang;
+    bindings.forEach(update => update(lang));
+    const label = document.querySelector(".tujia-hero-heading small:not([hidden]), .page-hero h1:not(.tujia-hero-heading), .dictionary-hero h1");
+    const brand = document.querySelector(".brand");
+    if (brand) document.title = (label ? label.textContent.trim() + " · " : "") + brand.textContent;
+    const search = document.querySelector("#q");
+    if (search) search.placeholder = lang === "zh" ? "搜索土家语拼写、英文或中文……" : "Search Tujia pinyin, English or Chinese...";
+    translateResults();
+    all(".language-switcher button", button => {
+      const active = button.dataset.lang === lang;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    // Local file URLs need not share storage across pages.
+    if (location.protocol === "file:") all('a[href*=".html"]:not([target])', link => {
+      const url = new URL(link.href);
+      if (url.protocol !== "file:") return;
+      url.searchParams.set("lang", lang);
+      link.href = url.href;
+    });
+    document.dispatchEvent(new CustomEvent("tujiaLanguageChanged", { detail: { lang } }));
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const header = document.querySelector(".site-header .wrap");
+    if (header) {
+      const switcher = document.createElement("div");
+      switcher.className = "language-switcher";
+      switcher.setAttribute("aria-label", "Language switcher");
+      Object.entries(languages).forEach(([code, meta]) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.lang = code;
+        button.lang = meta.htmlLang;
+        button.textContent = meta.label;
+        button.addEventListener("click", () => {
+          try { localStorage.setItem(STORAGE_KEY, code); } catch {}
+          const url = new URL(location.href);
+          if (url.searchParams.has("lang")) {
+            url.searchParams.set("lang", code);
+            try { history.replaceState(null, "", url); } catch {}
+          }
+          applyLanguage(code);
+        });
+        switcher.appendChild(button);
+      });
+      header.appendChild(switcher);
+    }
+    prepareLabels();
+    applyLanguage(initialLanguage());
+    const results = document.querySelector("#results");
+    if (results) new MutationObserver(translateResults).observe(results, { childList: true });
+    if (window.parent !== window) window.addEventListener("message", event => {
+      if (event.source === window.parent && event.data?.type === "tujia-language" &&
+          ["en", "zh"].includes(event.data.lang)) applyLanguage(event.data.lang);
+    });
+  });
+})();

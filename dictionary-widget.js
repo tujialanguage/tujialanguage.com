@@ -9,7 +9,7 @@
   widget.setAttribute('aria-label', 'Floating Tujia dictionary');
   widget.innerHTML = `
     <button class="dictionary-widget-button" type="button" aria-expanded="false" aria-controls="dictionary-widget-panel">
-      <span aria-hidden="true">⌕</span> Dictionary
+      <span aria-hidden="true">⌕</span> <b data-zh="词典">Dictionary</b>
     </button>
     <section class="dictionary-widget-panel" id="dictionary-widget-panel" aria-hidden="true">
       <div class="dictionary-widget-bar">
@@ -28,14 +28,26 @@
   const closeButton = widget.querySelector('.dictionary-widget-actions button');
   const popoutLink = widget.querySelector('.dictionary-widget-actions a');
   const frame = widget.querySelector('iframe');
+  let language = 'en';
+  let search = {};
 
   const updatePopoutLink = state => {
+    search = state;
     const url = new URL(fullDictionaryUrl);
+    url.searchParams.set('lang', language);
     if (state.q) url.searchParams.set('q', state.q);
     if (state.dialect) url.searchParams.set('dialect', state.dialect);
     if (state.mode) url.searchParams.set('mode', state.mode);
     popoutLink.href = url.href;
   };
+
+  document.addEventListener('tujiaLanguageChanged', event => {
+    language = event.detail.lang;
+    frame.title = language === 'zh' ? '土家语词典' : 'Tujia dictionary';
+    frame.dataset.src = dictionaryUrl + '&lang=' + language;
+    if (frame.src) frame.contentWindow.postMessage({type: 'tujia-language', lang: language}, '*');
+    updatePopoutLink(search);
+  });
 
   window.addEventListener('message', event => {
     if (event.source !== frame.contentWindow || event.data?.type !== 'tujia-dictionary-state') return;
