@@ -89,25 +89,26 @@ h3 { margin: 32px 0 12px; font-size: 1rem; font-weight: 600; }
 .lede { max-width: 760px; color: #444; font-size: 1.05rem; }
 
 .home { background: var(--paper); }
-.home .site-header { background: #161616; }
-@media not (prefers-reduced-transparency: reduce) {
-  @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
-    .home .site-header { background: rgb(18 18 18 / 88%); }
-  }
+/* The homepage has no bar of its own: the switches sit on the hero. */
+.home { position: relative; }
+.home .site-header, .home .site-header.is-retracted {
+  position: absolute; inset: 0 0 auto; transform: none;
+  background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none;
 }
+.home .site-header .wrap { display: flex; justify-content: flex-end; }
 .home-main { padding-bottom: clamp(32px, 4vw, 56px); }
 .intro { font-size: 1.05rem; }
 .home-hero {
   background: linear-gradient(90deg, #161616 30%, transparent 58%),
     #161616 url("images/ridges.svg") right bottom / auto 100% no-repeat;
   color: #fff;
-  padding: clamp(52px, 6vw, 96px) 0 clamp(58px, 6.5vw, 104px);
+  padding: clamp(84px, 8.5vw, 136px) 0 clamp(58px, 6.5vw, 104px);
 }
 .home-title-block { width: 55%; container-type: inline-size; }
 .home-kicker { display: flex; align-items: center; gap: 14px; color: #cececb; font-size: clamp(.67rem, .9vw, .8rem); font-weight: 650; letter-spacing: .17em; text-transform: uppercase; }
 .home-kicker::before { content: ""; width: 36px; border-top: 1px solid currentColor; }
-.home-word { margin: clamp(18px, 2.2vw, 32px) 0; color: #fff; font: 700 21cqw/1 var(--tujia); letter-spacing: normal; }
-:root[data-font="standard"] .home-word { font-size: 19cqw; letter-spacing: -.015em; }
+.home-word { margin: clamp(18px, 2.2vw, 32px) 0; color: #fff; font: 700 21cqw/21cqw var(--tujia); letter-spacing: normal; }
+:root[data-font="standard"] .home-word { position: relative; top: .65cqw; font-size: 19cqw; letter-spacing: -.015em; }
 .home-summary { margin: 0; max-width: 46ch; color: #d3d3d1; font-size: clamp(1rem, 1.36vw, 1.25rem); line-height: 1.6; text-wrap: balance; }
 .home-summary:lang(zh) { max-width: 23em; letter-spacing: .035em; }
 .resource-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: clamp(34px, 4vw, 60px) 0; }
@@ -181,25 +182,61 @@ th { color: #555; background: #f0efeb; font-size: .66rem; font-weight: 750; lett
 .spelling-tables h2 { margin-top: 24px; }
 .spelling-tables .table-wrap { margin: 14px 0 0; width: 100%; }
 .spelling-tables :is(th,td) { padding: 9px 12px; }
-.spelling-tables td:is(:first-child,:nth-child(3)) { font-size: 1.08rem; font-weight: 700; }
-.spelling-tables td:last-child { white-space: normal; color: #555; }
+.spelling .spelling-tables td:is(:first-child,:nth-child(2)) { font-family: var(--tujia); font-size: 1.08rem; font-weight: 700; }
+.spelling .spelling-tables td:nth-child(3) { font-family: var(--sans); white-space: normal; color: #555; }
 .spelling .tone-grid { margin: 16px 0; }
+.spelling h3 { margin: 0; font-size: 1rem; line-height: 1.4; }
+.spelling #tones h3 { margin-top: 26px; }
+.word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; }
+.word-line strong { color: var(--ink); font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.2; }
+.word-line span { font-size: 1rem; }
+.syllables { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 14px 0 20px; }
+.syllable { padding: 16px; border: 1px solid var(--line); background: #fff; }
+.syllable > strong { display: block; margin-bottom: 12px; font-size: 1.9rem; line-height: 1.2; }
+.parts { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+.part { padding: 10px 4px 0 10px; border-left: 1px solid var(--line); font-size: .8rem; line-height: 1.45; color: #555; }
+.part:first-child { padding-left: 0; border-left: 0; }
+.part b { display: block; color: var(--ink); font: 650 1.6rem/1.3 var(--sans); }
+.part small { display: block; color: var(--ink); font-weight: 650; font-size: .78rem; }
+.part.is-tone b { width: fit-content; padding: 0 8px; margin-left: -4px; color: #fff; background: var(--ink); }
+.tone ul { margin: 12px 0 0; padding: 10px 0 0; border-top: 1px solid var(--line); list-style: none; }
+.tone li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+.tone li .roman { font-size: 1.05rem; }
+.tone li > span:last-child { color: #555; font-size: .82rem; }
+.spell-rules { margin: 14px 0 0; padding: 0; list-style: none; counter-reset: rule; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(24px, 4vw, 52px); }
+.spell-rules li { position: relative; padding: 18px 0 22px 38px; border-top: 1px solid var(--line); counter-increment: rule; }
+.spell-rules li::before { content: counter(rule); position: absolute; left: 0; top: 18px; font-weight: 700; font-size: 1rem; line-height: 1.4; }
+.spell-examples { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 12px 0; }
+.spell-examples > div { display: grid; line-height: 1.5; color: #555; font-size: .82rem; }
+.spell-examples .roman { color: var(--ink); font-size: 1.3rem; line-height: 1.4; }
+.spell-examples .split { color: var(--ink); }
+.spell-pairs { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 10px; }
+.spell-pairs > span { display: inline-flex; gap: 6px; align-items: baseline; }
+.spell-pairs i { font-style: normal; color: #555; }
+.spell-pairs b { font-size: 1.02rem; }
+.verses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px clamp(24px, 4vw, 52px); margin: 16px 0; }
+.spelling .verse .roman { margin: 6px 0 10px; color: var(--ink); font-size: 1.16rem; line-height: 1.7; }
+.spelling .prose .fine { font-size: .8rem; }
+.alphabet { display: grid; grid-template-columns: repeat(auto-fill, minmax(82px, 1fr)); gap: 1px; margin: 16px 0 8px; padding: 1px; list-style: none; }
+.alphabet li { padding: 8px 10px; background: #fff; outline: 1px solid var(--line); }
+.alphabet b { display: block; font-size: 1.08rem; }
+.alphabet .ipa { font-size: .78rem; }
 .spelling-notes { margin-top: 32px; border-top: 1px solid var(--line); }
-.spelling-notes ol { margin: 0; padding-left: 1.35em; }
-.spelling-notes li + li { margin-top: 5px; }
 .spelling-notes .notice { padding: 0; border: 0; background: none; box-shadow: none; font-size: inherit; }
 @media (max-width: 880px) {
   .spelling-tables, .spelling-notes { display: block; }
   .spelling-tables section { display: block; }
+  .spell-rules, .verses { grid-template-columns: 1fr; }
 }
 @media (max-width: 500px) {
-  .spelling-links { justify-content: space-between; gap: 0 8px; }
+  .spelling-links { gap: 0 18px; }
+  .syllables { grid-template-columns: 1fr; }
   .spelling-links a { font-size: .78rem; gap: 3px; }
   .spelling-tables :is(th,td) { padding: 8px 6px; }
   .spelling-tables th { font-size: .6rem; letter-spacing: .04em; }
   .spelling-tables td { font-size: .8rem; }
-  .spelling-tables td:is(:first-child,:nth-child(3)) { font-size: 1rem; }
-  .spelling-tables td:last-child { overflow-wrap: anywhere; }
+  .spelling .spelling-tables td:is(:first-child,:nth-child(2)) { font-size: 1rem; }
+  .spelling-tables td:nth-child(3) { overflow-wrap: anywhere; }
 }
 
 .button { color: #222; font-weight: 600; text-underline-offset: 4px; }
@@ -356,6 +393,9 @@ html:has(.reader-menu:modal) { overflow: hidden; }
   padding: 11px 12px; text-decoration: none; font-size: .84rem; line-height: 1.45; color: #414141;
 }
 .reader-menu a small { color: #737373; font: .71rem/1.5 var(--mono); }
+.reader-menu .reader-chapter { color: var(--ink); font-weight: 700; }
+.reader-menu .reader-chapter small { color: inherit; font-weight: 700; }
+.reader-menu .reader-child + .reader-chapter { margin-top: 14px; }
 .reader-menu .reader-child { grid-template-columns: 2.65rem 1fr; margin-left: 25px; border-left: 1px solid var(--line); }
 .reader-menu :is(a, button):hover, .reader-open:hover { background: #eeede8; }
 .reader-menu a[aria-current] { color: #fff; background: var(--ink); font-weight: 600; }
@@ -373,6 +413,7 @@ html:has(.reader-menu:modal) { overflow: hidden; }
     height: calc(100dvh - var(--header-height, 0px));
   }
   .reader-menu a { font-size: .8rem; padding-block: 9px; }
+  .reader-menu .reader-chapter { font-size: .86rem; }
   .reader-open {
     position: sticky; top: var(--header-height, 0px); left: 0; bottom: auto; writing-mode: vertical-rl; height: 128px;
     padding: 0 12px; border-radius: 0; border-top: 0; border-left: 0; box-shadow: none;
@@ -506,7 +547,7 @@ html[data-lang="zh"] :is(.line-translation[lang="en"], .word-gloss-en) { display
   .site-nav a { font-size: .76rem; }
   .content { padding-bottom: 60px; }
   .home-title-block, .home-summary { width: 100%; }
-  .home-hero { padding: 36px 0 calc(46vw + 16px); background: #161616 url("images/ridges.svg") right bottom / 108% auto no-repeat; }
+  .home-hero { padding: 88px 0 calc(46vw + 16px); background: #161616 url("images/ridges.svg") right bottom / 108% auto no-repeat; }
   .home-kicker { font-size: .64rem; gap: 10px; }
   .home-kicker::before { width: 24px; }
   .home-summary { font-size: .95rem; }

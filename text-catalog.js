@@ -161,91 +161,91 @@ const textCatalog = [
   [
     [
       "longshan-euphemisms.html",
-      "2.1",
+      "1",
       "Euphemistic expressions and taboos",
       "口彩禁忌"
     ],
     [
       "longshan-proverbs.html",
-      "2.2",
+      "2",
       "Sayings, proverbs and riddles",
       "俗语谚语"
     ],
     [
       "longshan-songs.html",
-      "2.3",
+      "3",
       "Songs",
       "歌谣"
     ],
     [
       "longshan-songs-01.html",
-      "2.3.1",
+      "3.1",
       "Dongdongkui",
       "咚咚喹"
     ],
     [
       "longshan-songs-02.html",
-      "2.3.2",
+      "3.2",
       "Fine weather and rain",
       "天晴下雨"
     ],
     [
       "longshan-songs-03.html",
-      "2.3.3",
+      "3.3",
       "Rain is coming",
       "天快下雨"
     ],
     [
       "longshan-songs-04.html",
-      "2.3.4",
+      "3.4",
       "The sound of forging iron",
       "打铁声"
     ],
     [
       "longshan-songs-05.html",
-      "2.3.5",
+      "3.5",
       "Smoke, drift that way",
       "烟子烟子往那边熏"
     ],
     [
       "longshan-songs-06.html",
-      "2.3.6",
+      "3.6",
       "Ailolo",
       "哎罗罗"
     ],
     [
       "longshan-songs-07.html",
-      "2.3.7",
+      "3.7",
       "Elder sister weaves upstairs",
       "姐在楼上织花"
     ],
     [
       "longshan-stories.html",
-      "2.4",
+      "4",
       "Stories",
       "故事"
     ],
     [
       "longshan-stories-01.html",
-      "2.4.1",
+      "4.1",
       "The Wang father and son",
       "王家两父子"
     ],
     [
       "longshan-stories-02.html",
-      "2.4.2",
+      "4.2",
       "Chen Erlang teases his elder brother",
       "陈二郎戏弄哥哥"
     ],
     [
       "longshan-stories-03.html",
-      "2.4.3",
+      "4.3",
       "Qingkou Bridge",
       "庆口桥"
     ],
     [
       "longshan-stories-04.html",
-      "2.4.4",
+      "4.4",
       "The origin of human surnames",
       "人类姓氏的由来"
     ]

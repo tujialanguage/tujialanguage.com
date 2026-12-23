@@ -34,6 +34,18 @@
   }
 
   const collections = [["Liao–Brassett", "Liao–Brassett"], ["Longshan", "龙山土家语"]];
+  // Chapter names as shown on the collection page, in order. Longshan needs none:
+  // its chapters are entries of the catalog themselves.
+  const chapters = [[
+    ["Traditional stories", "土家族传统故事"],
+    ["Extemporaneous stories", "即席性故事"],
+    ["Conversations", "自然对话"],
+    ["Descriptive text", "描述性文本"],
+    ["Wedding laments", "哭嫁歌词"],
+    ["Songs and proverbs", "歌曲与谚语"],
+    ["Procedural texts", "程序性文本"],
+    ["Speeches", "演说"]
+  ]];
   function select(index) {
     Array.from(tabs.children).forEach((tab, i) => {
       tab.setAttribute("aria-pressed", String(i === index));
@@ -50,17 +62,25 @@
     tab.addEventListener("click", () => select(index));
     tabs.append(tab);
     nav.append(group);
-    for (const [file, number, en, zh] of entries) {
+    function addLink(className, file, number, en, zh) {
       const link = document.createElement("a");
+      link.className = className;
       link.href = file;
       const id = document.createElement("small");
       id.textContent = number;
       link.append(id, label(en, zh));
-      if (file === current) {
-        link.setAttribute("aria-current", "page");
-      }
-      if (number.split(".").length === 3) link.className = "reader-child";
+      if (file === current) link.setAttribute("aria-current", "page");
       group.append(link);
+    }
+    const names = chapters[index];
+    let chapter;
+    for (const [file, number, en, zh] of entries) {
+      const parts = number.split(".");
+      if (names && parts[0] !== chapter) {
+        chapter = parts[0];
+        addLink("reader-chapter", "liao-brassett.html#category-" + chapter, chapter, ...names[chapter - 1]);
+      }
+      addLink(parts.length > 1 ? "reader-child" : "reader-chapter", file, number, en, zh);
     }
   }
   if (contents) {

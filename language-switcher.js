@@ -29,11 +29,10 @@
     "Dialect note.": "方言说明。",
     "The draft spelling scheme is based on the Northern Tujia Language, with Miaoshi in Longshan as its reference point. Southern source forms remain visible in IPA, and their converted spellings are marked as reference forms.": "本草案拼写方案以北部土家语为基础，以龙山苗市音点为参照。南部来源形式保留 IPA，转换拼写标为参考形式。",
     "Tujia spelling system": "土家语拼写系统",
-    "A practical reference to the <em>Draft Phonetic Scheme for the Tujia Language</em>, prepared by Peng Xiumo and Ye Deshu at Jishou University.": "《土家语拼音方案（草案）》的实用参考。该方案由吉首大学彭修默、叶德书拟定。",
+    "A practical reference to the <em>Draft Phonetic Scheme for the Tujia Language</em>, prepared by Peng Xiumo and Ye Deshu at Jishou University.": "《土家语拼音方案（草案）》的实用参考。该方案由吉首大学彭秀模、叶德书拟定。",
     "Northern Tujia grammar": "北部土家语语法",
     "A growing practical guide to Northern Tujia, covering word formation, word classes, verb marking, phrase structure and sentence patterns.": "一份逐步扩充的北部土家语实用语法，涵盖构词、词类、动词标记、短语结构和句式。",
     "Northern Tujia texts": "北部土家语文本",
-    "Choose a collection to browse its recordings and texts. Each source keeps its own transcription, translation and media information together.": "选择一个文本集，浏览录音和文本。每个来源的转写、翻译和媒体信息会放在一起。",
     "Collection 01": "文本集 01",
     "Collection 02": "文本集 02",
     "Liao–Brassett recordings": "Liao–Brassett 录音",
@@ -50,10 +49,10 @@
     "Unspecified (reference)": "未分类（参考）",
     "Tujia → EN / ZH": "土家语 → 英 / 中",
     "EN / ZH → Tujia": "英 / 中 → 土家语",
-    "Chinese translations: DeepL · Orthography: Peng Xiumo & Ye Deshu, Jishou University": "中文翻译：DeepL · 拼写方案：吉首大学彭修默、叶德书",
-    "Chinese translations: DeepL · Orthography: Peng Xiumo &amp; Ye Deshu, Jishou University": "中文翻译：DeepL · 拼写方案：吉首大学彭修默、叶德书",
-    "Scheme: Peng Xiumo & Ye Deshu, Jishou University": "方案：吉首大学彭修默、叶德书",
-    "Scheme: Peng Xiumo &amp; Ye Deshu, Jishou University": "方案：吉首大学彭修默、叶德书"
+    "Chinese translations: DeepL · Orthography: Peng Xiumo & Ye Deshu, Jishou University": "中文翻译：DeepL · 拼写方案：吉首大学彭秀模、叶德书",
+    "Chinese translations: DeepL · Orthography: Peng Xiumo &amp; Ye Deshu, Jishou University": "中文翻译：DeepL · 拼写方案：吉首大学彭秀模、叶德书",
+    "Scheme: Peng Xiumo & Ye Deshu, Jishou University": "方案：吉首大学彭秀模、叶德书",
+    "Scheme: Peng Xiumo &amp; Ye Deshu, Jishou University": "方案：吉首大学彭秀模、叶德书"
   };
 
   Object.assign(exactText, {
@@ -69,13 +68,12 @@
     "← Collection 02": "← 文本集 02",
     "← All songs": "← 全部歌谣",
     "← All stories": "← 全部故事",
-    "Euphemistic expressions, proverbs, riddles, songs and stories with draft spelling, source IPA, English and Chinese translations, and local audio.": "收录口彩禁忌、俗语谚语、谜语、歌谣和故事，附草案拼写、原书国际音标、中英文译文和录音。",
+    "Euphemistic expressions, proverbs, riddles, songs and stories with draft spelling, IPA, English and Chinese translations, and local audio.": "收录口彩禁忌、俗语谚语、谜语、歌谣和故事，附草案拼写、国际音标、中英文译文和录音。",
     "Northern Tujia text, IPA, English and Chinese meaning, and local audio.": "北部土家语原文、国际音标、中英文释义和录音。",
     "ZH": "汉译",
     "Draft spelling · source transcription below": "草案拼写 · 下附原始转写",
     "Stories, conversations, songs, wedding laments and traditional knowledge recorded with Northern Tujia speakers.": "北部土家语使用者讲述的故事、对话、歌谣、哭嫁歌和传统知识。",
     "Draft spelling, original archive transcription, English and Chinese translations, and line-by-line audio.": "草案拼写、原始转写、中英文译文和逐行录音。",
-    "<strong>Reading this collection.</strong> Draft spelling is shown first. The original Pinyin-based source transcription follows with tone numbers as superscripts; it is not IPA. Audio and transcription are reproduced with permission.": "<strong>阅读说明。</strong>先列草案拼写，再列以拼音为基础的原始转写，声调用上标数字标注，并非国际音标。录音和转写均经授权使用。",
     "Recordings and original transcriptions © 2004 Liao Qiaojing and Paul Brassett. Reproduced with permission.": "录音与原始转写 © 2004 Liao Qiaojing 与 Paul Brassett。经授权转载。",
     "Draft": "草案", "Source": "原转写", "Title": "标题",
     "Look up words while reading": "边读边查词",
@@ -130,6 +128,22 @@
     document.dispatchEvent(new CustomEvent("tujiaFontChanged", { detail: { font } }));
   }
 
+  // Keep the current passage in view when a translation or font reflows the text.
+  function keepPlace(change) {
+    const bar = document.querySelector(".site-header");
+    const edge = bar.getBoundingClientRect().bottom;
+    const anchor = Array.from(document.querySelectorAll(
+      ".prose > :is(h2,p), .prose :is(li,tr), .grammar-section > :is(h2,h3,p,.example,.pattern), " +
+      ".text-section-heading, .text-line:not(:has(.story-sentence,.song-phrase)), .story-sentence, .song-phrase, .cultural-note"
+    )).find(el => el.getBoundingClientRect().bottom > edge + 12);
+    const offset = anchor && anchor.getBoundingClientRect().top - edge;
+    change();
+    if (anchor && offset < innerHeight / 3 && scrollY > 0) {
+      const delta = anchor.getBoundingClientRect().top - bar.getBoundingClientRect().bottom - offset;
+      window.scrollBy({top: delta, behavior: "instant"});
+    }
+  }
+
   function makeFontSwitcher() {
     const group = document.createElement("div");
     group.className = "font-switcher";
@@ -151,7 +165,7 @@
           url.searchParams.set("font", font);
           try { history.replaceState(null, "", url); } catch {}
         }
-        applyFont(font);
+        keepPlace(() => applyFont(font));
       });
       group.appendChild(button);
     }
@@ -234,7 +248,9 @@
     bindings.forEach(update => update(lang));
     const label = document.querySelector(".tujia-hero-heading small:not([hidden]), .page-hero h1:not(.tujia-hero-heading), .dictionary-hero h1");
     const brand = document.querySelector(".brand");
-    if (brand) document.title = (label ? label.textContent.trim() + " · " : "") + brand.textContent;
+    // The homepage has no brand link: its cards are the navigation.
+    if (document.body.classList.contains("home")) document.title = lang === "zh" ? exactText["Tujia Language Project"] : "Tujia Language Project";
+    else if (brand) document.title = (label ? label.textContent.trim() + " · " : "") + brand.textContent;
     all(".language-switcher button", button => {
       const active = button.dataset.lang === lang;
       button.classList.toggle("is-active", active);
@@ -281,9 +297,9 @@
     new ResizeObserver(measure).observe(bar);
     matchMedia("(min-width: 960px)").addEventListener("change", show);
     bar.addEventListener("focusin", show);
-    // Reflow after a translation isn't a downward reading gesture either.
+    // Reflow after a translation or font change isn't a downward reading gesture either.
     bar.addEventListener("click", event => {
-      if (event.target.closest(".language-switcher")) show();
+      if (event.target.closest(".language-switcher, .font-switcher")) show();
     });
     // A restored scroll position or a deep link isn't a downward reading gesture.
     window.addEventListener("pageshow", show);
@@ -310,19 +326,7 @@
             url.searchParams.set("lang", code);
             try { history.replaceState(null, "", url); } catch {}
           }
-          // Keep the current passage in view when the translation reflows.
-          const bar = header.closest(".site-header");
-          const edge = bar.getBoundingClientRect().bottom;
-          const anchor = Array.from(document.querySelectorAll(
-            ".prose > :is(h2,p), .prose :is(li,tr), .grammar-section > :is(h2,h3,p,.example,.pattern), " +
-            ".text-section-heading, .text-line:not(:has(.story-sentence,.song-phrase)), .story-sentence, .song-phrase, .cultural-note"
-          )).find(el => el.getBoundingClientRect().bottom > edge + 12);
-          const offset = anchor && anchor.getBoundingClientRect().top - edge;
-          applyLanguage(code);
-          if (anchor && offset < innerHeight / 3 && scrollY > 0) {
-            const delta = anchor.getBoundingClientRect().top - bar.getBoundingClientRect().bottom - offset;
-            window.scrollBy({top: delta, behavior: "instant"});
-          }
+          keepPlace(() => applyLanguage(code));
         });
         switcher.appendChild(button);
       });
@@ -330,6 +334,8 @@
     }
     prepareLabels();
     applyFont(initialFont());
+    // Have both weights ready, so the first switch doesn't flash a fallback font.
+    for (const weight of [400, 700]) document.fonts?.load(weight + ' 1em "Bizika Sans"').catch(() => {});
     applyLanguage(initialLanguage());
     if (header) setupHeader(header.closest(".site-header"));
     if (window.parent !== window) window.addEventListener("message", event => {
