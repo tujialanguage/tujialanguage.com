@@ -32,103 +32,131 @@
     </div>
   </header>
 
-  <main>
+  <main class="spelling">
     <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow">Reference · 拼音方案</p>
         <h1>Tujia spelling system</h1>
-        <p class="lede">A practical reference to the <em>Draft Phonetic Scheme for the Tujia Language</em>, prepared by Peng Xiumo and Ye Deshu at Jishou University.</p>
+        <p class="lede" data-zh="《土家语拼音方案（草案）》由吉首大学彭修默、叶德书拟定。">Based on the <em>Draft Phonetic Scheme for the Tujia Language</em> by Peng Xiumo and Ye Deshu, Jishou University.</p>
+        <nav class="spelling-links" aria-label="On this page">
+          <a href="#initials" data-zh="声母">Initials</a>
+          <a href="#finals" data-zh="韵母">Finals</a>
+          <a href="#tones" data-zh="声调">Tones</a>
+          <a href="#principles" data-zh="拼写原则">Principles</a>
+        </nav>
       </div>
     </section>
 
     <div class="wrap content">
       <article class="prose">
-        <p class="notice"><strong>Scope.</strong> Tujia has Northern varieties (including Longshan, Yongshun, Baojing and Guzhang) and a Southern variety in Luxi. This scheme takes Miaoshi in Longshan as its reference point and Northern Tujia as its base.</p>
-
-        <h2>Principles</h2>
-        <ol>
-          <li>The scheme uses Latin letters and follows Hanyu Pinyin conventions where practical.</li>
-          <li>Words, rather than individual syllables, are the basic units of writing.</li>
-          <li>Modern Chinese loans follow the local Southwestern Mandarin pronunciation while remaining close to Hanyu Pinyin spelling.</li>
-        </ol>
-
-        <h2>Initials</h2>
-        <p>The scheme lists 21 initials. The letter <span class="roman">y</span> represents IPA <span class="ipa">[j]</span>; the letter <span class="roman">j</span> represents <span class="ipa">[tɕ]</span>.</p>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Letter</th><th>IPA</th><th>Example</th><th>Meaning</th></tr></thead>
-            <tbody>
-              <tr><td>b</td><td class="ipa">[p]</td><td>bav</td><td>look · 看</td></tr>
-              <tr><td>p</td><td class="ipa">[pʰ]</td><td>pox</td><td>put · 放</td></tr>
-              <tr><td>m</td><td class="ipa">[m]</td><td>mor</td><td>cat · 猫</td></tr>
-              <tr><td>d</td><td class="ipa">[t]</td><td>daf</td><td>wear · 穿</td></tr>
-              <tr><td>t</td><td class="ipa">[tʰ]</td><td>taf</td><td>roast · 烤</td></tr>
-              <tr><td>l</td><td class="ipa">[l]</td><td>lav</td><td>road · 路</td></tr>
-              <tr><td>g</td><td class="ipa">[k]</td><td>gar</td><td>crow · 乌鸦</td></tr>
-              <tr><td>k</td><td class="ipa">[kʰ]</td><td>kax</td><td>pass · 过</td></tr>
-              <tr><td>ng</td><td class="ipa">[ŋ]</td><td>ngaf</td><td>I, me · 我</td></tr>
-              <tr><td>h</td><td class="ipa">[x]</td><td>har</td><td>hit · 打</td></tr>
-              <tr><td>hx</td><td class="ipa">[ɣ]</td><td>hxaf</td><td>write · 写</td></tr>
-              <tr><td>j</td><td class="ipa">[tɕ]</td><td>jier</td><td>shout · 喊</td></tr>
-              <tr><td>q</td><td class="ipa">[tɕʰ]</td><td>qief</td><td>kick · 踢</td></tr>
-              <tr><td>n</td><td class="ipa">[ȵ]</td><td>nix</td><td>look for · 找</td></tr>
-              <tr><td>x</td><td class="ipa">[ɕ]</td><td>xief</td><td>have · 有</td></tr>
-              <tr><td>z</td><td class="ipa">[ts]</td><td>zav</td><td>take · 拿</td></tr>
-              <tr><td>c</td><td class="ipa">[tsʰ]</td><td>cav</td><td>spinning wheel · 纺车</td></tr>
-              <tr><td>s</td><td class="ipa">[s]</td><td>sav</td><td>cold · 冷</td></tr>
-              <tr><td>r</td><td class="ipa">[z]</td><td>rax</td><td>fly · 飞</td></tr>
-              <tr><td>y</td><td class="ipa">[j]</td><td>yir</td><td>see · 见</td></tr>
-              <tr><td>w</td><td class="ipa">[w]</td><td>wuf</td><td>cow · 牛</td></tr>
-            </tbody>
-          </table>
+        <div class="spelling-tables">
+          <section id="initials">
+            <h2>Initials</h2>
+            <p data-zh="共 21 个声母。&lt;span class=&quot;roman&quot;&gt;y&lt;/span&gt; 读作 &lt;span class=&quot;ipa&quot;&gt;[j]&lt;/span&gt;，&lt;span class=&quot;roman&quot;&gt;j&lt;/span&gt; 读作 &lt;span class=&quot;ipa&quot;&gt;[tɕ]&lt;/span&gt;。">21 initials. Read <span class="roman">y</span> as <span class="ipa">[j]</span> and <span class="roman">j</span> as <span class="ipa">[tɕ]</span>.</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th data-zh="字母">Letter</th><th>IPA</th><th data-zh="例词">Example</th><th data-zh="词义">Meaning</th></tr></thead>
+                <tbody>
+                  <tr><td>b</td><td class="ipa">[p]</td><td>bav</td><td data-zh="看">look</td></tr>
+                  <tr><td>p</td><td class="ipa">[pʰ]</td><td>pox</td><td data-zh="放">put</td></tr>
+                  <tr><td>m</td><td class="ipa">[m]</td><td>mor</td><td data-zh="猫">cat</td></tr>
+                  <tr><td>d</td><td class="ipa">[t]</td><td>daf</td><td data-zh="穿">wear</td></tr>
+                  <tr><td>t</td><td class="ipa">[tʰ]</td><td>taf</td><td data-zh="烤">roast</td></tr>
+                  <tr><td>l</td><td class="ipa">[l]</td><td>lav</td><td data-zh="路">road</td></tr>
+                  <tr><td>g</td><td class="ipa">[k]</td><td>gar</td><td data-zh="乌鸦">crow</td></tr>
+                  <tr><td>k</td><td class="ipa">[kʰ]</td><td>kax</td><td data-zh="过">pass</td></tr>
+                  <tr><td>ng</td><td class="ipa">[ŋ]</td><td>ngaf</td><td data-zh="我">I, me</td></tr>
+                  <tr><td>h</td><td class="ipa">[x]</td><td>har</td><td data-zh="打">hit</td></tr>
+                  <tr><td>hx</td><td class="ipa">[ɣ]</td><td>hxaf</td><td data-zh="写">write</td></tr>
+                  <tr><td>j</td><td class="ipa">[tɕ]</td><td>jier</td><td data-zh="喊">shout</td></tr>
+                  <tr><td>q</td><td class="ipa">[tɕʰ]</td><td>qief</td><td data-zh="踢">kick</td></tr>
+                  <tr><td>n</td><td class="ipa">[ȵ]</td><td>nix</td><td data-zh="找">look for</td></tr>
+                  <tr><td>x</td><td class="ipa">[ɕ]</td><td>xief</td><td data-zh="有">have</td></tr>
+                  <tr><td>z</td><td class="ipa">[ts]</td><td>zav</td><td data-zh="拿">take</td></tr>
+                  <tr><td>c</td><td class="ipa">[tsʰ]</td><td>cav</td><td data-zh="纺车">spinning wheel</td></tr>
+                  <tr><td>s</td><td class="ipa">[s]</td><td>sav</td><td data-zh="冷">cold</td></tr>
+                  <tr><td>r</td><td class="ipa">[z]</td><td>rax</td><td data-zh="飞">fly</td></tr>
+                  <tr><td>y</td><td class="ipa">[j]</td><td>yir</td><td data-zh="见">see</td></tr>
+                  <tr><td>w</td><td class="ipa">[w]</td><td>wuf</td><td data-zh="牛">cow</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <section id="finals">
+            <h2>Finals</h2>
+            <p data-zh="共 23 个韵母。 &lt;span class=&quot;roman&quot;&gt;i&lt;/span&gt; 在声母 &lt;span class=&quot;roman&quot;&gt;z, c, s&lt;/span&gt; 或 &lt;span class=&quot;roman&quot;&gt;r&lt;/span&gt; 后读作 &lt;span class=&quot;ipa&quot;&gt;[ɿ]&lt;/span&gt;。">23 finals. After <span class="roman">z, c, s</span> or <span class="roman">r</span>, read <span class="roman">i</span> as <span class="ipa">[ɿ]</span>.</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th data-zh="韵母">Final</th><th>IPA</th><th data-zh="例词">Example</th><th data-zh="词义">Meaning</th></tr></thead>
+                <tbody>
+                  <tr><td>i</td><td class="ipa">[i]</td><td>jir</td><td data-zh="脚">foot</td></tr>
+                  <tr><td>u</td><td class="ipa">[u]</td><td>wuf</td><td data-zh="牛">cow</td></tr>
+                  <tr><td>a</td><td class="ipa">[a]</td><td>daf</td><td data-zh="穿">wear</td></tr>
+                  <tr><td>ia</td><td class="ipa">[ia]</td><td>qiaxpaix</td><td data-zh="麻雀">sparrow</td></tr>
+                  <tr><td>ua</td><td class="ipa">[ua]</td><td>uaf</td><td data-zh="停（训牛）">stop (to cattle)</td></tr>
+                  <tr><td>o</td><td class="ipa">[o]</td><td>gof</td><td data-zh="他">he</td></tr>
+                  <tr><td>e</td><td class="ipa">[e]</td><td>mef</td><td data-zh="天">sky</td></tr>
+                  <tr><td>ie</td><td class="ipa">[ie]</td><td>jiev</td><td data-zh="追">chase</td></tr>
+                  <tr><td>ai</td><td class="ipa">[ai]</td><td>baiv</td><td data-zh="小孩">child</td></tr>
+                  <tr><td>uai</td><td class="ipa">[uai]</td><td>kuair</td><td data-zh="椅子">chair</td></tr>
+                  <tr><td>ei</td><td class="ipa">[ei]</td><td>anxbeix</td><td data-zh="叔叔">uncle</td></tr>
+                  <tr><td>ui</td><td class="ipa">[ui]</td><td>gofguix</td><td data-zh="表姐">older female cousin</td></tr>
+                  <tr><td>ao</td><td class="ipa">[au]</td><td>baofqir</td><td data-zh="野鸡">pheasant</td></tr>
+                  <tr><td>iao</td><td class="ipa">[iau]</td><td>bixtiaox</td><td data-zh="平坝">flatland</td></tr>
+                  <tr><td>ou</td><td class="ipa">[əu]</td><td>axkoux</td><td data-zh="角落">corner</td></tr>
+                  <tr><td>iu</td><td class="ipa">[iəu]</td><td>biuf</td><td data-zh="女儿">daughter</td></tr>
+                  <tr><td>an</td><td class="ipa">[ã]</td><td>banf</td><td data-zh="鹰">eagle</td></tr>
+                  <tr><td>ian</td><td class="ipa">[iã]</td><td>jianf</td><td data-zh="容易">easy</td></tr>
+                  <tr><td>uan</td><td class="ipa">[uã]</td><td>suanv</td><td data-zh="小">small</td></tr>
+                  <tr><td>en</td><td class="ipa">[ẽ]</td><td>enxqiv</td><td data-zh="鼻子">nose</td></tr>
+                  <tr><td>in</td><td class="ipa">[ĩ]</td><td>xinfgax</td><td data-zh="绿">green</td></tr>
+                  <tr><td>un</td><td class="ipa">[ẽu]</td><td>kunr</td><td data-zh="困">confined</td></tr>
+                  <tr><td>ong</td><td class="ipa">[uŋ]</td><td>rongv</td><td data-zh="妹">younger sister</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
         </div>
 
-        <h2>Finals</h2>
-        <p>The scheme lists 23 finals. After <span class="roman">z, c, s</span> or <span class="roman">r</span>, final <span class="roman">i</span> is pronounced <span class="ipa">[ɿ]</span>.</p>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Final</th><th>IPA</th><th>Example</th><th>Meaning</th></tr></thead>
-            <tbody>
-              <tr><td>i</td><td class="ipa">[i]</td><td>jir</td><td>foot · 脚</td></tr>
-              <tr><td>u</td><td class="ipa">[u]</td><td>wuf</td><td>cow · 牛</td></tr>
-              <tr><td>a</td><td class="ipa">[a]</td><td>daf</td><td>wear · 穿</td></tr>
-              <tr><td>ia</td><td class="ipa">[ia]</td><td>qiaxpaix</td><td>sparrow · 麻雀</td></tr>
-              <tr><td>ua</td><td class="ipa">[ua]</td><td>uaf</td><td>stop (to cattle) · 停（训牛）</td></tr>
-              <tr><td>o</td><td class="ipa">[o]</td><td>gof</td><td>he · 他</td></tr>
-              <tr><td>e</td><td class="ipa">[e]</td><td>mef</td><td>sky · 天</td></tr>
-              <tr><td>ie</td><td class="ipa">[ie]</td><td>jiev</td><td>chase · 追</td></tr>
-              <tr><td>ai</td><td class="ipa">[ai]</td><td>baiv</td><td>child · 小孩</td></tr>
-              <tr><td>uai</td><td class="ipa">[uai]</td><td>kuair</td><td>chair · 椅子</td></tr>
-              <tr><td>ei</td><td class="ipa">[ei]</td><td>anxbeix</td><td>uncle · 叔叔</td></tr>
-              <tr><td>ui</td><td class="ipa">[ui]</td><td>gofguix</td><td>older female cousin · 表姐</td></tr>
-              <tr><td>ao</td><td class="ipa">[au]</td><td>baofqir</td><td>pheasant · 野鸡</td></tr>
-              <tr><td>iao</td><td class="ipa">[iau]</td><td>bixtiaox</td><td>flatland · 平坝</td></tr>
-              <tr><td>ou</td><td class="ipa">[əu]</td><td>axkoux</td><td>corner · 角落</td></tr>
-              <tr><td>iu</td><td class="ipa">[iəu]</td><td>biuf</td><td>daughter · 女儿</td></tr>
-              <tr><td>an</td><td class="ipa">[ã]</td><td>banf</td><td>eagle · 鹰</td></tr>
-              <tr><td>ian</td><td class="ipa">[iã]</td><td>jianf</td><td>easy · 容易</td></tr>
-              <tr><td>uan</td><td class="ipa">[uã]</td><td>suanv</td><td>small · 小</td></tr>
-              <tr><td>en</td><td class="ipa">[ẽ]</td><td>enxqiv</td><td>nose · 鼻子</td></tr>
-              <tr><td>in</td><td class="ipa">[ĩ]</td><td>xinfgax</td><td>green · 绿</td></tr>
-              <tr><td>un</td><td class="ipa">[ẽu]</td><td>kunr</td><td>confined · 困</td></tr>
-              <tr><td>ong</td><td class="ipa">[uŋ]</td><td>rongv</td><td>younger sister · 妹</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2>Tones</h2>
-        <p>A tone letter is written at the end of each syllable. Citation forms mark the basic tone rather than the changed tone.</p>
+        <h2 id="tones">Tones</h2>
+        <p data-zh="在音节末尾加上 x、r、v 或 f 来标记声调。箭头左边是键盘输入的字母，右边是加在 ra 后的显示效果。">Type x, r, v or f at the end of a syllable to mark its tone. Each example shows the letter you type and how it looks after ra.</p>
         <div class="tone-grid">
-          <div class="tone"><b>x</b><strong>Tone 1 · 55</strong><br><span>high level · <span class="roman">rax</span></span></div>
-          <div class="tone"><b>r</b><strong>Tone 2 · 21</strong><br><span>low falling · <span class="roman">rar</span></span></div>
-          <div class="tone"><b>v</b><strong>Tone 3 · 53</strong><br><span>high falling · <span class="roman">rav</span></span></div>
-          <div class="tone"><b>f</b><strong>Tone 4 · 35</strong><br><span>mid rising · <span class="roman">raf</span></span></div>
+          <div class="tone">
+            <div class="tone-example"><b>x</b><span aria-hidden="true">→</span><span class="roman">rax</span></div>
+            <strong data-zh="第 1 调 · 55">Tone 1 · 55</strong><span data-zh="高平调">high level</span>
+          </div>
+          <div class="tone">
+            <div class="tone-example"><b>r</b><span aria-hidden="true">→</span><span class="roman">rar</span></div>
+            <strong data-zh="第 2 调 · 21">Tone 2 · 21</strong><span data-zh="低降调">low falling</span>
+          </div>
+          <div class="tone">
+            <div class="tone-example"><b>v</b><span aria-hidden="true">→</span><span class="roman">rav</span></div>
+            <strong data-zh="第 3 调 · 53">Tone 3 · 53</strong><span data-zh="高降调">high falling</span>
+          </div>
+          <div class="tone">
+            <div class="tone-example"><b>f</b><span aria-hidden="true">→</span><span class="roman">raf</span></div>
+            <strong data-zh="第 4 调 · 35">Tone 4 · 35</strong><span data-zh="中升调">mid rising</span>
+          </div>
         </div>
-        <p>When two high-level syllables occur together, the second may surface with a mid-level value of 33. This is tone sandhi, not a fifth basic tone.</p>
+        <p data-zh="词典中的词形标本调，不标变调。两个高平调音节连读时，后一个有时读成中平调（33）。这是变调，不是第五个基本声调。">Citation forms show the basic tone. When two high-level syllables occur together, the second may be pronounced with a mid-level tone (33). This is tone sandhi, not a fifth basic tone.</p>
+
+        <div class="spelling-notes">
+          <section id="principles">
+            <h2>Principles</h2>
+            <ol>
+              <li data-zh="本方案采用拉丁字母，尽量沿用汉语拼音的拼写习惯。">The scheme uses Latin letters and follows Hanyu Pinyin conventions where practical.</li>
+              <li data-zh="书写以词为单位，不按单个音节分写。">Words, rather than individual syllables, are the basic units of writing.</li>
+              <li data-zh="现代汉语借词按当地西南官话的读音拼写，拼法尽量接近汉语拼音。">Modern Chinese loans follow the local Southwestern Mandarin pronunciation while remaining close to Hanyu Pinyin spelling.</li>
+            </ol>
+          </section>
+          <section>
+            <h2 data-zh="方案说明">About the scheme</h2>
+            <p class="notice"><strong>Scope.</strong> Tujia has Northern varieties (including Longshan, Yongshun, Baojing and Guzhang) and a Southern variety in Luxi. This scheme takes Miaoshi in Longshan as its reference point and Northern Tujia as its base.</p>
+          </section>
+        </div>
 
         <h2>Using the scheme in this project</h2>
-        <p>The dictionary combines data from several publications and transcription systems. Northern records can be shown in the draft spelling. Southern Tujia records retain their source IPA and any converted spelling is labelled as a reference. Records that STEDT does not classify as Northern or Southern are marked “Dialect unspecified”.</p>
-        <p><a class="button" href="dictionary.html">Search the dictionary</a></p>
+        <p data-zh="词典汇集了多种出版物和不同转写系统的资料。北部土家语词条可用草案拼写显示。南部土家语词条保留原始国际音标，转换后的拼写仅供参考。STEDT 未注明属于北部或南部方言的词条标为“方言未分类”。">The dictionary combines data from several publications and transcription systems. Northern records can be shown in the draft spelling. Southern Tujia records retain their source IPA and any converted spelling is labelled as a reference. Records that STEDT does not classify as Northern or Southern are marked “Dialect unspecified”.</p>
+        <p><a class="button" href="dictionary.html" data-zh="查词典">Search the dictionary</a></p>
       </article>
     </div>
   </main>

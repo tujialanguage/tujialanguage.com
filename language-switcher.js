@@ -1,5 +1,6 @@
 (function () {
   const STORAGE_KEY = "tujia-site-language";
+  const FONT_KEY = "tujia-site-font";
   const languages = {
     en: { label: "EN", htmlLang: "en" },
     zh: { label: "中文", htmlLang: "zh-Hans" }
@@ -13,6 +14,9 @@
     "Dictionary": "词典",
     "Texts": "文本",
     "Close contents": "收起目录",
+    "Project statement": "项目说明",
+    "Resources": "学习资源",
+    "Dialect filter": "方言筛选",
     "Northern Tujia Language": "北部土家语",
     "Archive": "档案",
     "pronunciation, words, grammar and stories.": "记录发音、词汇、语法和故事。",
@@ -40,8 +44,6 @@
     "Tujia Dictionary": "土家语词典",
     "Search Northern Tujia by draft spelling, source transcription, English or Chinese. Southern and unclassified source records remain available as clearly labelled reference material.": "可按草案拼写、来源转写、英文或中文检索北部土家语。南部及未分类来源材料会清楚标为参考资料。",
     "New to the orthography? Read the Tujia spelling system before searching.": "不熟悉拼写系统？搜索前可先阅读土家语拼写系统。",
-    "Enter Tujia pinyin, English or Chinese to search": "输入土家语拼写、英文或中文进行搜索",
-    "No results found": "没有找到结果",
     "All dialect labels": "所有方言标签",
     "Northern": "北部",
     "Southern (reference)": "南部（参考）",
@@ -69,7 +71,7 @@
     "← All stories": "← 全部故事",
     "Euphemistic expressions, proverbs, riddles, songs and stories with draft spelling, source IPA, English and Chinese translations, and local audio.": "收录口彩禁忌、俗语谚语、谜语、歌谣和故事，附草案拼写、原书国际音标、中英文译文和录音。",
     "Northern Tujia text, IPA, English and Chinese meaning, and local audio.": "北部土家语原文、国际音标、中英文释义和录音。",
-    "Draft spelling · IPA · EN · ZH · audio": "草案拼写 · 国际音标 · 英译 · 汉译 · 录音",
+    "ZH": "汉译",
     "Draft spelling · source transcription below": "草案拼写 · 下附原始转写",
     "Stories, conversations, songs, wedding laments and traditional knowledge recorded with Northern Tujia speakers.": "北部土家语使用者讲述的故事、对话、歌谣、哭嫁歌和传统知识。",
     "Draft spelling, original archive transcription, English and Chinese translations, and line-by-line audio.": "草案拼写、原始转写、中英文译文和逐行录音。",
@@ -96,7 +98,65 @@
 
   const bindings = [];
   let activeLang = "en";
+  let activeFont = "bizika";
   const all = (selector, fn) => document.querySelectorAll(selector).forEach(fn);
+  const validFont = font => font === "standard" || font === "bizika";
+  function initialFont() {
+    const font = new URLSearchParams(location.search).get("font");
+    if (validFont(font)) return font;
+    try { return localStorage.getItem(FONT_KEY) === "standard" ? "standard" : "bizika"; }
+    catch { return "bizika"; }
+  }
+
+  // Local files may not share browser storage across pages.
+  function updateLocalLinks() {
+    if (location.protocol !== "file:") return;
+    all('a[href*=".html"]:not([target])', link => {
+      const url = new URL(link.href);
+      if (url.protocol !== "file:") return;
+      url.searchParams.set("lang", activeLang);
+      url.searchParams.set("font", activeFont);
+      link.href = url.href;
+    });
+  }
+
+  function applyFont(font) {
+    activeFont = font;
+    document.documentElement.dataset.font = font;
+    all(".font-switcher button", button => {
+      button.setAttribute("aria-pressed", String(button.dataset.font === font));
+    });
+    updateLocalLinks();
+    document.dispatchEvent(new CustomEvent("tujiaFontChanged", { detail: { font } }));
+  }
+
+  function makeFontSwitcher() {
+    const group = document.createElement("div");
+    group.className = "font-switcher";
+    group.setAttribute("role", "group");
+    bindings.push(lang => {
+      const title = lang === "zh" ? "土家语字体" : "Tujia font";
+      group.setAttribute("aria-label", title);
+      group.title = title;
+    });
+    for (const [font, en, zh] of [["standard", "Standard", "普通字体"], ["bizika", "Bizika Sans", "Bizika Sans"]]) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.font = font;
+      bindText(button, en, zh);
+      button.addEventListener("click", () => {
+        try { localStorage.setItem(FONT_KEY, font); } catch {}
+        const url = new URL(location.href);
+        if (url.protocol === "file:" || url.searchParams.has("font")) {
+          url.searchParams.set("font", font);
+          try { history.replaceState(null, "", url); } catch {}
+        }
+        applyFont(font);
+      });
+      group.appendChild(button);
+    }
+    return group;
+  }
   function initialLanguage() {
     const lang = new URLSearchParams(location.search).get("lang");
     if (lang === "zh" || lang === "en") return lang;
@@ -110,8 +170,19 @@
   }
 
   function prepareLabels() {
-    // Bind only interface elements. Never replace a transcript, its glosses,
-    // a live audio player or the link surrounding a translated heading.
+    // Keep transcript and player nodes intact while switching languages.
+    const speakers = { "Bride:": "新娘：", "Mother:": "娘：", "Aunt:": "姑母：",
+      "Matchmaker:": "媒人：", "Boy:": "男：", "Girl:": "女：" };
+    all(".draft-transcription .line-value > span[lang=en]", speaker => {
+      const name = speaker.textContent;
+      if (!speakers[name]) return;
+      const source = speaker.closest(".draft-transcription").nextElementSibling?.querySelector(".line-value")?.firstChild;
+      bindings.push(lang => { speaker.lang = languages[lang].htmlLang; });
+      bindText(speaker, name, speakers[name]);
+      if (source?.nodeType === Node.TEXT_NODE && source.data.startsWith(name)) {
+        bindText(source, source.data, speakers[name] + source.data.slice(name.length));
+      }
+    });
     all(".page-hero h1:not(.tujia-hero-heading), .text-section-heading h2, .text-section-heading .eyebrow, .text-card-title, .longshan-item-title, .text-category h2, .section-description:not(.secondary)", el => {
       const pair = el.querySelector("small[lang=zh-Hans]") ||
         (el.nextElementSibling?.matches(".category-translation,.section-description.secondary") && el.nextElementSibling);
@@ -127,7 +198,12 @@
     });
     all(".page-hero .eyebrow, .whole-recording span, .word-gloss-label, .continuation-label, .cultural-note-label", el => {
       const parts = el.textContent.trim().match(/^(.+?) · ([\u4e00-\u9fff].*)$/);
-      if (parts) bindText(el, parts[1], parts[2]);
+      if (parts) bindText(el, parts[1], parts[2].replace("汉英对照", "汉译"));
+    });
+    all(".text-toolbar span", el => {
+      if (el.textContent === "Draft spelling · IPA · EN · ZH · audio") {
+        bindText(el, "Draft spelling · IPA · English translation · audio", "草案拼写 · 国际音标 · 汉译 · 录音");
+      }
     });
     all("[data-zh], .brand, .site-nav a, .home-kicker span, .home-subtitle, .resource-row strong, .resource-row span, .page-hero .eyebrow, .page-hero h1:not(.tujia-hero-heading), .page-hero .lede, .collection-directory span, .collection-directory strong, .collection-directory p, .collection-directory b, .dictionary-hero h1, .dictionary-hero p, .scheme-link, #dialect-filter option, .tab, .site-footer span, .line-label, .text-toolbar a, .text-toolbar span, .notice, .archive-credit, .contents a, .prose h2, .dictionary-widget-bar strong, .dictionary-widget-bar small", el => {
       if (el.closest("[data-no-translate]")) return;
@@ -151,16 +227,6 @@
     });
   }
 
-  function translateResults() {
-    all("#results .hint, #results .count, #results .empty", el => {
-      const en = el.dataset.original || (el.dataset.original = el.textContent.trim());
-      const zh = exactText[en] || en.replace(/ (entries|entry|results) found$/, " 条结果")
-        .replace(/^Showing first (\d+) of (\d+) results$/, "共 $2 条，显示前 $1 条");
-      const text = activeLang === "zh" ? zh : en;
-      if (el.textContent !== text) el.textContent = text;
-    });
-  }
-
   function applyLanguage(lang) {
     activeLang = lang;
     document.documentElement.lang = languages[lang].htmlLang;
@@ -169,22 +235,60 @@
     const label = document.querySelector(".tujia-hero-heading small:not([hidden]), .page-hero h1:not(.tujia-hero-heading), .dictionary-hero h1");
     const brand = document.querySelector(".brand");
     if (brand) document.title = (label ? label.textContent.trim() + " · " : "") + brand.textContent;
-    const search = document.querySelector("#q");
-    if (search) search.placeholder = lang === "zh" ? "搜索土家语拼写、英文或中文……" : "Search Tujia pinyin, English or Chinese...";
-    translateResults();
     all(".language-switcher button", button => {
       const active = button.dataset.lang === lang;
       button.classList.toggle("is-active", active);
       button.setAttribute("aria-pressed", String(active));
     });
-    // Local file URLs need not share storage across pages.
-    if (location.protocol === "file:") all('a[href*=".html"]:not([target])', link => {
-      const url = new URL(link.href);
-      if (url.protocol !== "file:") return;
-      url.searchParams.set("lang", lang);
-      link.href = url.href;
-    });
+    updateLocalLinks();
     document.dispatchEvent(new CustomEvent("tujiaLanguageChanged", { detail: { lang } }));
+  }
+
+  function setupHeader(bar) {
+    let height = 0;
+    let pivot = scrollY;
+
+    function show() {
+      pivot = scrollY;
+      bar.classList.remove("is-retracted");
+    }
+
+    function onScroll() {
+      if (!height) return;
+      // Ignore overscroll at either edge and small changes of direction.
+      const bottom = document.documentElement.scrollHeight - innerHeight;
+      const y = Math.max(0, Math.min(scrollY, bottom));
+      if (y <= height || (bar.contains(document.activeElement) && document.activeElement.matches(":focus-visible"))) {
+        show();
+      } else if (bar.classList.contains("is-retracted")) {
+        pivot = Math.max(pivot, y);
+        if (pivot - y >= 12) show();
+      } else {
+        pivot = Math.min(pivot, y);
+        if (y - pivot >= 28) {
+          pivot = y;
+          bar.classList.add("is-retracted");
+        }
+      }
+    }
+
+    // Keep the layout height stable even while the bar slides off screen.
+    const measure = () => {
+      height = bar.getBoundingClientRect().height;
+      document.documentElement.style.setProperty("--header-height", height + "px");
+    };
+    measure();
+    new ResizeObserver(measure).observe(bar);
+    matchMedia("(min-width: 960px)").addEventListener("change", show);
+    bar.addEventListener("focusin", show);
+    // Reflow after a translation isn't a downward reading gesture either.
+    bar.addEventListener("click", event => {
+      if (event.target.closest(".language-switcher")) show();
+    });
+    // A restored scroll position or a deep link isn't a downward reading gesture.
+    window.addEventListener("pageshow", show);
+    window.addEventListener("hashchange", show);
+    window.addEventListener("scroll", onScroll, {passive: true});
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -202,23 +306,36 @@
         button.addEventListener("click", () => {
           try { localStorage.setItem(STORAGE_KEY, code); } catch {}
           const url = new URL(location.href);
-          if (url.searchParams.has("lang")) {
+          if (url.protocol === "file:" || url.searchParams.has("lang")) {
             url.searchParams.set("lang", code);
             try { history.replaceState(null, "", url); } catch {}
           }
+          // Keep the current passage in view when the translation reflows.
+          const bar = header.closest(".site-header");
+          const edge = bar.getBoundingClientRect().bottom;
+          const anchor = Array.from(document.querySelectorAll(
+            ".prose > :is(h2,p), .prose :is(li,tr), .grammar-section > :is(h2,h3,p,.example,.pattern), " +
+            ".text-section-heading, .text-line:not(:has(.story-sentence,.song-phrase)), .story-sentence, .song-phrase, .cultural-note"
+          )).find(el => el.getBoundingClientRect().bottom > edge + 12);
+          const offset = anchor && anchor.getBoundingClientRect().top - edge;
           applyLanguage(code);
+          if (anchor && offset < innerHeight / 3 && scrollY > 0) {
+            const delta = anchor.getBoundingClientRect().top - bar.getBoundingClientRect().bottom - offset;
+            window.scrollBy({top: delta, behavior: "instant"});
+          }
         });
         switcher.appendChild(button);
       });
-      header.appendChild(switcher);
+      header.append(makeFontSwitcher(), switcher);
     }
     prepareLabels();
+    applyFont(initialFont());
     applyLanguage(initialLanguage());
-    const results = document.querySelector("#results");
-    if (results) new MutationObserver(translateResults).observe(results, { childList: true });
+    if (header) setupHeader(header.closest(".site-header"));
     if (window.parent !== window) window.addEventListener("message", event => {
-      if (event.source === window.parent && event.data?.type === "tujia-language" &&
-          ["en", "zh"].includes(event.data.lang)) applyLanguage(event.data.lang);
+      if (event.source !== window.parent) return;
+      if (event.data?.type === "tujia-language" && ["en", "zh"].includes(event.data.lang)) applyLanguage(event.data.lang);
+      if (event.data?.type === "tujia-font" && validFont(event.data.font)) applyFont(event.data.font);
     });
   });
 })();

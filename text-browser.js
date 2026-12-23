@@ -1,6 +1,7 @@
 (() => {
   const main = document.querySelector("main");
-  if (!main || typeof textCatalog === "undefined") return;
+  const contents = main?.querySelector("nav.contents");
+  if (!main || (!contents && typeof textCatalog === "undefined")) return;
   const current = location.pathname.split("/").pop();
   const desktop = matchMedia("(min-width: 960px)");
   const layout = document.createElement("div");
@@ -20,7 +21,7 @@
       <nav aria-labelledby="reader-heading"></nav>
     </dialog>`;
   const menu = layout.querySelector("dialog");
-  const nav = menu.querySelector("nav");
+  const nav = contents || menu.querySelector("nav");
   const tabs = menu.querySelector(".reader-collections");
   const opener = layout.querySelector(".reader-open");
   const closer = menu.querySelector("button");
@@ -41,8 +42,7 @@
     nav.scrollTop = 0;
     revealCurrent();
   }
-  let selected = 0;
-  textCatalog.forEach((entries, index) => {
+  function addCollection(entries, index) {
     const group = document.createElement("div");
     const tab = document.createElement("button");
     tab.type = "button";
@@ -58,20 +58,54 @@
       link.append(id, label(en, zh));
       if (file === current) {
         link.setAttribute("aria-current", "page");
-        selected = index;
       }
       if (number.split(".").length === 3) link.className = "reader-child";
       group.append(link);
     }
-  });
-  select(selected);
+  }
+  if (contents) {
+    layout.classList.add("grammar-layout");
+    const heading = menu.querySelector("#reader-heading");
+    heading.textContent = "Grammar";
+    heading.dataset.zh = "语法目录";
+    tabs.remove();
+    menu.querySelector("nav").replaceWith(contents);
+    const links = Array.from(contents.querySelectorAll("a"));
+    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    const header = document.querySelector(".site-header");
+    let active;
+    function highlightSection() {
+      const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+      const threshold = header.getBoundingClientRect().bottom + 60;
+      const section = atEnd ? sections.length - 1 :
+        sections.findLastIndex(section => section.getBoundingClientRect().top <= threshold);
+      const link = links[Math.max(0, section)];
+      if (active === link) return;
+      active?.removeAttribute("aria-current");
+      active = link;
+      active.setAttribute("aria-current", "location");
+      revealCurrent();
+    }
+    contents.addEventListener("click", event => {
+      if (event.target.closest("a") && !desktop.matches) menu.close();
+    });
+    window.addEventListener("scroll", highlightSection, {passive: true});
+    window.addEventListener("resize", highlightSection);
+    header.addEventListener("transitionend", highlightSection);
+    document.addEventListener("tujiaLanguageChanged", highlightSection);
+    document.addEventListener("tujiaFontChanged", highlightSection);
+    requestAnimationFrame(highlightSection);
+  } else {
+    textCatalog.forEach(addCollection);
+    select(Math.max(0, textCatalog.findIndex(entries => entries.some(([file]) => file === current))));
+  }
   main.before(layout);
   layout.append(main);
 
   // Scroll only the directory, never the transcript (which may have a #fragment).
   function revealCurrent() {
-    const active = nav.querySelector('div:not([hidden]) a[aria-current="page"]');
-    if (!menu.open || !active) return;
+    const active = nav.querySelector('a[aria-current]');
+    if (!menu.open || !active || active.closest("[hidden]")) return;
     const item = active.getBoundingClientRect();
     const area = nav.getBoundingClientRect();
     const available = Math.min(innerHeight, area.bottom) - area.top;
@@ -100,5 +134,6 @@
     if (desktop.matches) openMenu();
   });
   document.addEventListener("tujiaLanguageChanged", revealCurrent);
+  new ResizeObserver(revealCurrent).observe(nav);
   if (desktop.matches) openMenu();
 })();

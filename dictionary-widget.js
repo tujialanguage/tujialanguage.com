@@ -29,24 +29,39 @@
   const popoutLink = widget.querySelector('.dictionary-widget-actions a');
   const frame = widget.querySelector('iframe');
   let language = 'en';
+  let font = 'bizika';
   let search = {};
 
   const updatePopoutLink = state => {
     search = state;
     const url = new URL(fullDictionaryUrl);
     url.searchParams.set('lang', language);
+    url.searchParams.set('font', font);
     if (state.q) url.searchParams.set('q', state.q);
     if (state.dialect) url.searchParams.set('dialect', state.dialect);
     if (state.mode) url.searchParams.set('mode', state.mode);
     popoutLink.href = url.href;
   };
 
+  const syncSettings = () => {
+    frame.dataset.src = dictionaryUrl + '&lang=' + language + '&font=' + font;
+    updatePopoutLink(search);
+  };
+  document.addEventListener('tujiaFontChanged', event => {
+    font = event.detail.font;
+    syncSettings();
+    if (frame.src) frame.contentWindow.postMessage({type: 'tujia-font', font}, '*');
+  });
   document.addEventListener('tujiaLanguageChanged', event => {
     language = event.detail.lang;
     frame.title = language === 'zh' ? '土家语词典' : 'Tujia dictionary';
-    frame.dataset.src = dictionaryUrl + '&lang=' + language;
+    syncSettings();
     if (frame.src) frame.contentWindow.postMessage({type: 'tujia-language', lang: language}, '*');
-    updatePopoutLink(search);
+  });
+  frame.addEventListener('load', () => {
+    if (!frame.src) return;
+    frame.contentWindow.postMessage({type: 'tujia-font', font}, '*');
+    frame.contentWindow.postMessage({type: 'tujia-language', lang: language}, '*');
   });
 
   window.addEventListener('message', event => {
@@ -65,7 +80,10 @@
     popup.document.open();
     popup.document.write('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tujia Dictionary</title><style>html,body,iframe{width:100%;height:100%;margin:0;border:0;background:#fff}iframe{display:block}</style></head><body><iframe id="dictionary-frame" title="Tujia Dictionary"></iframe></body></html>');
     popup.document.close();
-    popup.document.getElementById('dictionary-frame').src = popoutLink.href;
+    const fullFrame = popup.document.getElementById('dictionary-frame');
+    popup.document.documentElement.lang = document.documentElement.lang;
+    popup.document.title = fullFrame.title = frame.title;
+    fullFrame.src = popoutLink.href;
     popup.focus();
   });
 

@@ -241,6 +241,16 @@ const dialectEl = document.getElementById('dialect-filter');
 
 const POS = {'n.':'n.','v.':'v.','vi.':'vi.','vt.':'vt.','adj.':'adj.','adv.':'adv.','part.':'part.','pron.':'pron.','num.':'num.','cl.':'cl.','conj.':'conj.','onom.':'onom.','suff.':'suff.','nsuff.':'n.suff.','vsuff.':'v.suff.','expr.':'expr.','dem.':'dem.'};
 const DIALECT = {northern:'Northern', southern:'Southern', unspecified:'Dialect unspecified'};
+const DIALECT_ZH = {northern:'北部', southern:'南部', unspecified:'方言未分类'};
+const LANGUAGE_ZH = {'Tujia':'土家语', 'Tujia (Northern)':'北部土家语', 'Tujia (Southern)':'南部土家语'};
+const chinese = () => document.documentElement.dataset.lang === 'zh';
+const ui = (en, zh) => chinese() ? zh : en;
+const languageBadge = name => name ? `<span class="lang">${esc(chinese() ? LANGUAGE_ZH[name] || name : name)}</span>` : '';
+function updatePrompt() {
+  qEl.placeholder = mode === 'tujia'
+    ? ui('Search Tujia spelling, English or Chinese...', '搜索土家语拼写、英文或中文……')
+    : ui('Enter English or Chinese...', '输入英文或中文……');
+}
 
 // Normalize: strip tone marks xrfv, IPA superscript digits, h̄, spaces
 const norm = s => s
@@ -262,19 +272,22 @@ const FWD_ENTRIES = Object.entries(FWD).map(([py, senses]) => ({py, senses, pyn:
 const REV_ENTRIES = Object.entries(REV).map(([key, items]) => ({key, items, kn: norm(key)}));
 
 const dialectAllowed = s => dialectEl.value === 'all' || s.dialect === dialectEl.value;
-const dialectBadge = code => `<span class="dialect ${code}">${DIALECT[code]||DIALECT.unspecified}</span>`;
+function dialectBadge(code) {
+  const labels = chinese() ? DIALECT_ZH : DIALECT;
+  return `<span class="dialect ${code}">${labels[code] || labels.unspecified}</span>`;
+}
 
 function renderFwd(py, senses) {
   const f = senses[0];
   const ipa  = f.ipa !== py ? `<span class="ipa">[${esc(f.ipa)}]</span>` : '';
   const orig = f.orig !== py ? `<span class="orig">(${esc(f.orig)})</span>` : '';
-  const reference = senses.some(s => s.dialect === 'southern') ? '<span class="reference-note">draft spelling is for reference only</span>' : '';
+  const reference = senses.some(s => s.dialect === 'southern') ? `<span class="reference-note">${ui('draft spelling is for reference only','草案拼写仅供参考')}</span>` : '';
   const rows = senses.map(s => {
     const pos  = s.pos  ? `<span class="pos">${esc(POS[s.pos]||s.pos)}</span>` : '';
     const zh   = s.zh   ? `<span class="zh">/ ${esc(s.zh)}</span>` : '';
-    const lang = s.lang ? `<span class="lang">${esc(s.lang)}</span>` : '';
+    const lang = languageBadge(s.lang);
     const dialect = dialectBadge(s.dialect);
-    const sourceForm = s.dialect === 'southern' ? `<span class="source-form">source IPA: ${esc(s.orig)}</span>` : '';
+    const sourceForm = s.dialect === 'southern' ? `<span class="source-form">${ui('source IPA: ', '原始国际音标：')}${esc(s.orig)}</span>` : '';
     const sem  = s.sem  ? `<span class="sem">[${esc(s.sem)}]</span>` : '';
     const src  = s.src  ? `<span class="src">— ${esc(s.src)}</span>` : '';
     return `<div class="sense">${pos}<span class="gloss">${esc(s.gloss)}</span>${zh}${dialect}${sourceForm}${lang}${sem}${src}</div>`;
@@ -287,14 +300,15 @@ function renderRev(key, items) {
     const ipa  = s.ipa !== s.py ? `<span class="ipa">[${esc(s.ipa)}]</span>` : '';
     const orig = s.orig !== s.py ? `<span class="orig">(${esc(s.orig)})</span>` : '';
     const pos  = s.pos  ? `<span class="pos">${esc(POS[s.pos]||s.pos)}</span>` : '';
-    const lang = s.lang ? `<span class="lang">${esc(s.lang)}</span>` : '';
+    const lang = languageBadge(s.lang);
     const dialect = dialectBadge(s.dialect);
-    const reference = s.dialect === 'southern' ? '<span class="reference-note">reference spelling</span>' : '';
+    const reference = s.dialect === 'southern' ? `<span class="reference-note">${ui('reference spelling','参考拼写')}</span>` : '';
     const src  = s.src  ? `<span class="src">— ${esc(s.src)}</span>` : '';
     return `<div class="sense"><span class="pinyin" style="font-size:1.05rem">${esc(s.py)}</span>${ipa}${orig}${reference}${pos}${dialect}${lang}${src}</div>`;
   }).join('');
-  const zh = items[0]?.zh ? `<span class="zh" style="font-size:.9rem;color:#666;margin-left:6px">/ ${esc(items[0].zh)}</span>` : '';
-  return `<div class="entry"><div class="hw-row"><span class="gloss" style="font-size:1.2rem;font-weight:700">${esc(key)}</span>${zh}</div><div class="senses">${rows}</div></div>`;
+  const other = key === items[0].zh ? items[0].gloss : items[0].zh;
+  const translation = other && other !== key ? `<span class="zh" style="font-size:.9rem;color:#666;margin-left:6px">/ ${esc(other)}</span>` : '';
+  return `<div class="entry"><div class="hw-row"><span class="gloss" style="font-size:1.2rem;font-weight:700">${esc(key)}</span>${translation}</div><div class="senses">${rows}</div></div>`;
 }
 
 function search() {
@@ -302,7 +316,10 @@ function search() {
   const q   = raw.toLowerCase();
   const qn  = norm(q);
   const qc  = compact(q);
-  if (!q) { resEl.innerHTML = '<div class="hint">Enter Tujia pinyin, English or Chinese to search</div>'; return; }
+  if (!q) { resEl.innerHTML = `<div class="hint">${esc(qEl.placeholder)}</div>`; return; }
+  const empty = `<div class="hint">${ui('No results found', '没有找到结果')}</div>`;
+  const count = n => `<div class="count">${ui(n + (mode === 'tujia' ? ' entries found' : ' results found'), '找到 ' + n + ' 条结果')}</div>`;
+  const more = n => n > 120 ? `<div class="hint">${ui('Showing first 120 of ' + n + ' results', '共 ' + n + ' 条，仅显示前 120 条')}</div>` : '';
 
   let results = [];
 
@@ -327,9 +344,8 @@ function search() {
     results.sort((a,b) => a.score - b.score);
     const shown = results.slice(0,120);
     resEl.innerHTML = results.length
-      ? `<div class="count">${results.length} entries found</div>` + shown.map(r => renderFwd(r.py, r.senses)).join('')
-        + (results.length > 120 ? `<div class="hint">Showing first 120 of ${results.length} results</div>` : '')
-      : '<div class="hint">No results found</div>';
+      ? count(results.length) + shown.map(r => renderFwd(r.py, r.senses)).join('') + more(results.length)
+      : empty;
 
   } else {
     // Reverse: exact key first, then fuzzy
@@ -358,10 +374,10 @@ function search() {
       results.sort((a,b) => (a.score||999)-(b.score||999));
     }
     resEl.innerHTML = results.length
-      ? `<div class="count">${results.length} results found</div>` + results.slice(0,120).map(r =>
+      ? count(results.length) + results.slice(0,120).map(r =>
           r._isFwd ? renderFwd(r.key, r.items) : renderRev(r.key, r.items)
-        ).join('')
-      : '<div class="hint">No results found</div>';
+        ).join('') + more(results.length)
+      : empty;
   }
 }
 
@@ -391,9 +407,7 @@ document.querySelectorAll('.tab').forEach(btn => {
     mode = btn.dataset.mode;
     document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    qEl.placeholder = mode === 'tujia'
-      ? 'Enter Tujia pinyin, e.g. dax, angr...'
-      : 'Enter English or Chinese, e.g. water, 水...';
+    updatePrompt();
     search();
     notifyWidget();
   });
@@ -408,12 +422,12 @@ const initialMode = initialParams.get('mode');
 if (initialMode === 'tujia' || initialMode === 'english') {
   mode = initialMode;
   document.querySelectorAll('.tab').forEach(btn => btn.classList.toggle('active', btn.dataset.mode === mode));
-  qEl.placeholder = mode === 'tujia'
-    ? 'Enter Tujia pinyin, e.g. dax, angr...'
-    : 'Enter English or Chinese, e.g. water, 水...';
 }
 qEl.value = initialParams.get('q') || '';
-if (qEl.value) search();
+document.addEventListener('tujiaLanguageChanged', () => {
+  updatePrompt();
+  search();
+});
 notifyWidget();
 </script>
   <script src="language-switcher.js"></script>
