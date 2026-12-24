@@ -9,6 +9,25 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="mask-icon" href="safari-pinned-tab.svg" color="#000000">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Arrow drawn as SVG: iOS turns the ↗ character into an emoji. */
+    .resource-row .arrow { display: block; width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.7; }
+
+    /* Animated moon and ridges. Until the script runs (or with reduced motion)
+       the still picture from styles.css, images/ridges.svg, is shown. */
+    .home-hero { position: relative; overflow: hidden; }
+    .home-hero > .wrap { position: relative; z-index: 2; }
+    .home-scene { display: none; }
+    .home-hero.is-live { background: #161616; }
+    .is-live .home-scene { display: block; position: absolute; right: 0; bottom: 0; height: 100%; aspect-ratio: 2 / 1; pointer-events: none; }
+    .home-hero.is-live::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #161616 30%, transparent 58%); pointer-events: none; }
+    @media (max-width: 1000px) { .is-live .home-scene { width: 68%; height: auto; } }
+    @media (max-width: 800px) { .is-live .home-scene { width: 60%; } }
+    @media (max-width: 650px) {
+      .is-live .home-scene { width: 108%; }
+      .home-hero.is-live::after { display: none; }
+    }
+  </style>
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Documentation and resources focused on the Northern Tujia Language, including a searchable dictionary and the draft spelling system.">
   <meta name="author" content="Tujia Language Project">
@@ -27,6 +46,154 @@
 
   <main class="home-main">
     <section class="home-hero">
+      <canvas class="home-scene" aria-hidden="true"></canvas>
+      <script>
+      (() => {
+        const canvas = document.querySelector(".home-scene");
+        const hero = canvas.parentElement;
+        const ctx = canvas.getContext("2d");
+        const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+        if (!ctx) return;
+
+        // Same drawing as images/ridges.svg, in its 1000 x 500 units.
+        // step(i): offset of line i. wave: [height, wavelength, speed, shift per line].
+        // slide: how far the layer glides left and right; nearer layers glide further.
+        const DARK = "#161616";
+        const layers = [
+          { start: [-50, 355], curve: [160,359,283,290,344,278, 405,266,439,247,490,207, 541,167,542,193,567,166, 592,139,609,139,644,171, 679,203,693,181,736,215, 779,249,813,302,1090,272],
+            lines: 24, step: i => [-1.25 * i, 5.5 * i], color: "#888", width: 1, wave: [6, 330, .42, .10], slide: 35 },
+          { start: [-50, 395], curve: [160,440,373,306,479,303, 585,300,654,269,733,192, 812,115,812,165,879,110, 946,55,968,90,1070,114],
+            lines: 44, step: i => [1.5 * i, 4.4 * i + .042 * i * i], color: "#ddd", width: 1.1, wave: [9, 420, .5, .085], slide: 60, solid: true },
+          { start: [-50, 442], curve: [93,466,187,404,301,367, 415,330,415,290,512,339, 609,388,681,405,811,346, 941,287,956,232,1090,234],
+            lines: 38, step: i => [-1.65 * i, 5 * i + .07 * i * i], color: "#aaa", width: 1.2, wave: [11, 500, -.55, .075], slide: 90, solid: true },
+          { start: [-50, 477], curve: [173,452,301,436,444,414, 587,392,616,425,726,455, 836,485,915,406,1090,365],
+            lines: 24, step: i => [2 * i, 7 * i], color: "#777", width: 1.3, wave: [12, 600, .6, .07], slide: 125, solid: true }
+        ];
+        for (const layer of layers) {
+          let [x0, y0] = layer.start;
+          layer.points = [[x0, y0]];
+          for (let k = 0; k < layer.curve.length; k += 6) {
+            const [x1, y1, x2, y2, x3, y3] = layer.curve.slice(k, k + 6);
+            const n = Math.ceil((x3 - x0) / 9);
+            for (let j = 1; j <= n; j++) {
+              const t = j / n, u = 1 - t;
+              const a = u * u * u, b = 3 * u * u * t, c = 3 * u * t * t, d = t * t * t;
+              layer.points.push([a * x0 + b * x1 + c * x2 + d * x3, a * y0 + b * y1 + c * y2 + d * y3]);
+            }
+            [x0, y0] = [x3, y3];
+          }
+          // Carry each curve on past both ends, so gliding never uncovers an edge.
+          const p = layer.points, first = p[0], end = p[p.length - 1];
+          const beyond = ([ax, ay]) => ([x, y]) => [2 * ax - x, 2 * ay - y];
+          layer.points = [
+            ...p.filter(q => q !== first && q[0] < first[0] + 200).map(beyond(first)).reverse(),
+            ...p,
+            ...p.filter(q => q !== end && q[0] > end[0] - 200).map(beyond(end)).reverse()
+          ];
+        }
+
+        const RISE = 5.5;   // seconds for the moon to come up
+        const GLIDE = 26;   // seconds for the ridges to go left, right and back
+        const GAP = 56;     // least distance in px between the moon and the switches above it
+        const header = document.querySelector(".site-header");
+        let moonY = 190;
+        let time = 0, last = 0, frame = 0, visible = true, mist;
+
+        function trace(layer, i) {
+          const [height, length, speed, shift] = layer.wave;
+          const [sx, dy] = layer.step(i);
+          const dx = sx - layer.slide * Math.sin(time * 2 * Math.PI / GLIDE);
+          const k = 2 * Math.PI / length, a = time * speed - i * shift, b = time * speed * .63 + i * shift * 1.4;
+          layer.points.forEach(([x, y], n) => {
+            const lift = height * (.65 * Math.sin(x * k - a) + .35 * Math.sin(x * k * 2.3 + b));
+            if (n) ctx.lineTo(x + dx, y + dy + lift);
+            else ctx.moveTo(x + dx, y + dy + lift);
+          });
+        }
+
+        function draw() {
+          const scale = canvas.width / 1000;
+          ctx.setTransform(scale, 0, 0, scale, 0, 0);
+          ctx.fillStyle = DARK;
+          ctx.fillRect(0, 0, 1000, 501);
+
+          // The moon rises from behind the ridge, then keeps drifting on a slow loop.
+          const left = Math.pow(1 - Math.min(time / RISE, 1), 3);
+          const drift = 1 - left;
+          ctx.fillStyle = "#ecebe6";
+          ctx.beginPath();
+          ctx.arc(655 - 40 * left + 6 * drift * Math.sin(time * .16), moonY + (360 - moonY) * left - 5 * drift * Math.sin(time * .23), 73, 0, 7);
+          ctx.fill();
+
+          for (const layer of layers) {
+            if (layer.solid) {
+              ctx.fillStyle = DARK;
+              ctx.beginPath();
+              trace(layer, 0);
+              ctx.lineTo(1400, 510);
+              ctx.lineTo(-400, 510);
+              ctx.fill();
+            }
+            ctx.strokeStyle = layer.color;
+            ctx.lineWidth = layer.width;
+            ctx.beginPath();
+            for (let i = 0; i < layer.lines; i++) trace(layer, i);
+            ctx.stroke();
+          }
+          ctx.fillStyle = mist;
+          ctx.fillRect(0, 0, 1000, 501);
+        }
+
+        function tick(now) {
+          frame = requestAnimationFrame(tick);
+          // About 30 pictures a second is enough once the moon is up; it saves battery.
+          if (time > RISE && now - last < 30) return;
+          time += Math.min((now - last) / 1000, .05);
+          last = now;
+          draw();
+        }
+
+        function resize() {
+          // Moon radius 73 and drift 5; never lower than 215, where the ridge would hide it.
+          const box = canvas.getBoundingClientRect();
+          if (box.width) moonY = Math.min(215, Math.max(190, (header.getBoundingClientRect().bottom + GAP - box.top) * 1000 / box.width + 78));
+          const ratio = Math.min(devicePixelRatio || 1, 2.5);
+          const width = Math.round(canvas.clientWidth * ratio);
+          if (!width || width === canvas.width) return;
+          canvas.width = width;
+          canvas.height = Math.round(width / 2);
+          mist = ctx.createLinearGradient(0, 0, 1000, 0);
+          mist.addColorStop(0, "rgb(22 22 22)");
+          mist.addColorStop(.18, "rgb(22 22 22 / .91)");
+          mist.addColorStop(.48, "rgb(22 22 22 / 0)");
+          draw();
+        }
+
+        function update() {
+          cancelAnimationFrame(frame);
+          hero.classList.toggle("is-live", !reduced.matches);
+          if (reduced.matches) return;
+          resize();
+          if (visible) {
+            last = performance.now();
+            frame = requestAnimationFrame(tick);
+          }
+        }
+
+        addEventListener("resize", resize);
+        reduced.addEventListener?.("change", update);
+        if ("ResizeObserver" in window) {
+          const sizes = new ResizeObserver(resize);
+          sizes.observe(canvas);
+          sizes.observe(header);
+        }
+        if ("IntersectionObserver" in window) new IntersectionObserver(entries => {
+          const now = entries[entries.length - 1].isIntersecting;
+          if (now !== visible) { visible = now; update(); }
+        }).observe(hero);
+        update();
+      })();
+      </script>
       <div class="wrap">
         <div class="home-title-block">
           <div class="home-kicker"><span>Northern Tujia Language</span></div>
@@ -41,25 +208,25 @@
         <svg class="resource-icon" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 8Q10 4 2 6v20q8-2 14 2 6-4 14-2V6Q22 4 16 8v20M6 11l6 1M6 16l6 1M20 12l6-1M20 17l6-1"/></svg>
         <strong>Dictionary</strong>
         <span>Search by Tujia spelling, source transcription, English or Chinese.</span>
-        <b aria-hidden="true">↗</b>
+        <b aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></b>
       </a>
       <a class="resource-row" href="spelling-system.html">
         <svg class="resource-icon" aria-hidden="true" viewBox="0 0 32 32"><path d="M2 25 10 5l8 20M5 18h10M21 15c2-3 9-3 9 2v8m0-7c-5 0-10 0-10 4s7 5 10 0"/></svg>
         <strong>Spelling System</strong>
         <span>Reference tables for 21 initials, 23 finals and four basic tones.</span>
-        <b aria-hidden="true">↗</b>
+        <b aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></b>
       </a>
       <a class="resource-row" href="grammar.html">
         <svg class="resource-icon" aria-hidden="true" viewBox="0 0 32 32"><path d="M12 3h8v7h-8zM2 22h8v7H2zM22 22h8v7h-8zM16 10v6M6 22v-6h20v6"/></svg>
         <strong>Grammar</strong>
         <span data-zh="了解北部土家语的词类、动词标记和句法。">Explore word classes, verb marking and sentence structure in Northern Tujia.</span>
-        <b aria-hidden="true">↗</b>
+        <b aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></b>
       </a>
       <a class="resource-row" href="texts.html">
         <svg class="resource-icon" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 29H5V3h16l6 6v5M20 3v7h7M10 10h5M10 15h8M10 20h3M17 22v3m4-6v9m4-12v15m4-11v7"/></svg>
         <strong>Texts</strong>
         <span data-zh="阅读故事、对话和歌谣，听土家语原声录音。">Read stories, conversations and songs alongside original recordings.</span>
-        <b aria-hidden="true">↗</b>
+        <b aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></b>
       </a>
     </section>
 

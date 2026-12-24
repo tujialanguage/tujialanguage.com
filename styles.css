@@ -54,13 +54,10 @@
 :root[data-font="standard"] { --tujia: var(--sans); }
 
 * { box-sizing: border-box; }
+html { background: var(--paper); }
 body {
   margin: 0;
   color: var(--ink);
-  background:
-    linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px) 0 0 / 96px 96px,
-    linear-gradient(180deg, rgba(0,0,0,.025) 1px, transparent 1px) 0 0 / 96px 96px,
-    var(--paper);
   font-family: var(--sans);
   font-weight: 400;
   line-height: 1.65;
@@ -626,3 +623,46 @@ html[data-lang="zh"] :is(.line-translation[lang="en"], .word-gloss-en) { display
 @media (max-width: 650px) and (max-height: 520px) {
   .dictionary-widget-panel { height: calc(100dvh - 76px); min-height: 0; }
 }
+
+/* Fixed grid with the text sliding over it on clear glass.
+   The grid is a fixed layer because iOS ignores background-attachment: fixed.
+   The glass is drawn on ::before, reaching past the text, so nothing in the layout moves. */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; height: 100vh; height: 100lvh; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.05) 1px, transparent 1px) 0 0 / 48px 48px,
+    linear-gradient(180deg, rgba(0,0,0,.05) 1px, transparent 1px) 0 0 / 48px 48px;
+}
+body { background: none; }
+.home::before, .dictionary-embed body::before { content: none; }
+
+.page-hero, .dictionary-hero, .archive-text-section, .grammar-section, .spelling .prose > :is(section, .spelling-notes),
+.text-category, .longshan-track-list, .text-index > .text-card-list { position: relative; isolation: isolate; }
+:is(.page-hero, .dictionary-hero, .archive-text-section, .grammar-section, .text-category, .longshan-track-list)::before,
+.spelling .prose > :is(section, .spelling-notes)::before, .text-index > .text-card-list::before {
+  content: ""; position: absolute; inset: -20px -24px; z-index: -1; pointer-events: none;
+  border-radius: 18px;
+  /* Clear, not frosted: the grid shows through. Only the rim, a sheen and the shadow outside say "glass". */
+  background: linear-gradient(165deg, rgba(255,255,255,.55), rgba(255,255,255,.12) 150px);
+  box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.95), inset 0 0 14px 2px rgba(255,255,255,.7), 0 0 0 1px rgba(0,0,0,.16), 0 10px 28px rgba(0,0,0,.1);
+}
+:is(.page-hero, .dictionary-hero)::before { inset: 0; border-radius: 0; box-shadow: none; }
+/* These two lists carry their black rules themselves; redraw them above the glass. */
+.longshan-track-list, .text-index > .text-card-list { border-top-color: transparent; background: none; }
+:is(.longshan-track-list, .text-index > .text-card-list)::after { content: ""; position: absolute; inset: -2px 0 0; border-top: 2px solid #111; pointer-events: none; }
+.text-index > .text-card-list::after { border-left: 4px solid #111; }
+.spelling .prose > :is(section, .spelling-notes) + :is(section, .spelling-notes) { margin-top: 52px; }
+html:not(.dictionary-embed) :is(.search-wrap, .tabs) { background: rgba(255,255,255,.22); }
+:is(.notice, .example, .pattern, .table-wrap, .syllable, .word-gloss, .archive-stats, .collection-directory a, .alphabet li),
+html:not(.dictionary-embed) .entry { background: rgba(255,255,255,.22); }
+.table-wrap th { background: rgba(0,0,0,.045); }
+.text-card-child { background: rgba(0,0,0,.035); }
+@media (max-width: 650px) {
+  :is(.archive-text-section, .grammar-section, .text-category, .longshan-track-list)::before,
+  .spelling .prose > :is(section, .spelling-notes)::before, .text-index > .text-card-list::before { inset: -18px -12px; border-radius: 14px; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  :is(.page-hero, .dictionary-hero, .archive-text-section, .grammar-section, .text-category, .longshan-track-list)::before,
+  .spelling .prose > :is(section, .spelling-notes)::before, .text-index > .text-card-list::before { background: #fff; }
+}
+@media print { body::before { content: none; } }

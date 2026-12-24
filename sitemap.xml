@@ -22,6 +22,11 @@
 </url>
 
 <url>
+<loc>https://tujialanguage.com/grammar-chapters/nouns-place.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
 <loc>https://tujialanguage.com/grammar-chapters/verbs-aspect.html</loc>
 <priority>0.7</priority>
 </url>
@@ -53,6 +58,16 @@
 
 <url>
 <loc>https://tujialanguage.com/grammar-chapters/questions-requests.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/joining-clauses.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/discourse.html</loc>
 <priority>0.7</priority>
 </url>
 

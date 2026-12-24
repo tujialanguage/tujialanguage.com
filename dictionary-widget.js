@@ -15,7 +15,7 @@
       <div class="dictionary-widget-bar">
         <div><strong>Dictionary</strong><small>Look up words while reading</small></div>
         <div class="dictionary-widget-actions">
-          <a href="${fullDictionaryUrl}" target="_blank" rel="noopener" aria-label="Open full dictionary">↗</a>
+          <a href="${fullDictionaryUrl}" target="_blank" rel="noopener" aria-label="Open full dictionary"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
           <button type="button" aria-label="Close dictionary">×</button>
         </div>
       </div>

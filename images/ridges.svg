@@ -10,7 +10,7 @@
     <path id="near" d="M-50 442 C93 466 187 404 301 367 S415 290 512 339 S681 405 811 346 S956 232 1090 234"/>
     <path id="front" d="M-50 477 C173 452 301 436 444 414 S616 425 726 455 S915 406 1090 365"/>
   </defs>
-  <circle cx="692" cy="147" r="73" fill="#ecebe6"/>
+  <circle cx="655" cy="190" r="73" fill="#ecebe6"/>
   <g stroke="#888" stroke-width="1">
     <use href="#distant" transform="translate(0 0)"/>
     <use href="#distant" transform="translate(-1.25 5.5)"/>
