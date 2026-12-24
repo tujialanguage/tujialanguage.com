@@ -36,6 +36,32 @@
     <use href="#distant" transform="translate(-26.25 115.5)"/>
     <use href="#distant" transform="translate(-27.5 121)"/>
     <use href="#distant" transform="translate(-28.75 126.5)"/>
+    <use href="#distant" transform="translate(-30 132.0)"/>
+    <use href="#distant" transform="translate(-31.25 137.5)"/>
+    <use href="#distant" transform="translate(-32.5 143.0)"/>
+    <use href="#distant" transform="translate(-33.75 148.5)"/>
+    <use href="#distant" transform="translate(-35 154.0)"/>
+    <use href="#distant" transform="translate(-36.25 159.5)"/>
+    <use href="#distant" transform="translate(-37.5 165.0)"/>
+    <use href="#distant" transform="translate(-38.75 170.5)"/>
+    <use href="#distant" transform="translate(-40 176.0)"/>
+    <use href="#distant" transform="translate(-41.25 181.5)"/>
+    <use href="#distant" transform="translate(-42.5 187.0)"/>
+    <use href="#distant" transform="translate(-43.75 192.5)"/>
+    <use href="#distant" transform="translate(-45 198.0)"/>
+    <use href="#distant" transform="translate(-46.25 203.5)"/>
+    <use href="#distant" transform="translate(-47.5 209.0)"/>
+    <use href="#distant" transform="translate(-48.75 214.5)"/>
+    <use href="#distant" transform="translate(-50 220.0)"/>
+    <use href="#distant" transform="translate(-51.25 225.5)"/>
+    <use href="#distant" transform="translate(-52.5 231.0)"/>
+    <use href="#distant" transform="translate(-53.75 236.5)"/>
+    <use href="#distant" transform="translate(-55 242.0)"/>
+    <use href="#distant" transform="translate(-56.25 247.5)"/>
+    <use href="#distant" transform="translate(-57.5 253.0)"/>
+    <use href="#distant" transform="translate(-58.75 258.5)"/>
+    <use href="#distant" transform="translate(-60 264.0)"/>
+    <use href="#distant" transform="translate(-61.25 269.5)"/>
   </g>
   <path fill="#161616" d="M-50 395 C160 440 373 306 479 303 S654 269 733 192 S812 165 879 110 S968 90 1070 114V510H-50Z"/>
   <g stroke="#ddd" stroke-width="1.1">
@@ -83,6 +109,18 @@
     <use href="#ridge" transform="translate(61.5 251.0)"/>
     <use href="#ridge" transform="translate(63 258.9)"/>
     <use href="#ridge" transform="translate(64.5 266.9)"/>
+    <use href="#ridge" transform="translate(66 274.9)"/>
+    <use href="#ridge" transform="translate(67.5 283.1)"/>
+    <use href="#ridge" transform="translate(69 291.3)"/>
+    <use href="#ridge" transform="translate(70.5 299.6)"/>
+    <use href="#ridge" transform="translate(72 308.0)"/>
+    <use href="#ridge" transform="translate(73.5 316.4)"/>
+    <use href="#ridge" transform="translate(75 325.0)"/>
+    <use href="#ridge" transform="translate(76.5 333.6)"/>
+    <use href="#ridge" transform="translate(78 342.4)"/>
+    <use href="#ridge" transform="translate(79.5 351.2)"/>
+    <use href="#ridge" transform="translate(81 360.1)"/>
+    <use href="#ridge" transform="translate(82.5 369.1)"/>
   </g>
   <path fill="#161616" d="M-50 442 C93 466 187 404 301 367 S415 290 512 339 S681 405 811 346 S956 232 1090 234V510H-50Z"/>
   <g stroke="#aaa" stroke-width="1.2">

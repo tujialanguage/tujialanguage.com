@@ -91,7 +91,10 @@
     tabs.remove();
     menu.querySelector("nav").replaceWith(contents);
     const links = Array.from(contents.querySelectorAll("a"));
-    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    const sections = links.map(link => link.getAttribute("href")[0] === "#" ? document.getElementById(link.hash.slice(1)) : null);
+    // On a chapter page the way to the contents page and to the chapters before and after sits above the directory.
+    const chapterNav = main.querySelector(".chapter-nav");
+    if (chapterNav) contents.before(chapterNav.cloneNode(true));
     const header = document.querySelector(".site-header");
     let active, currentGroup, openedByReading;
     function setOpen(group, open) {
@@ -137,6 +140,7 @@
       }
       if (event.target.closest("a") && !desktop.matches) menu.close();
     });
+    if (sections.every(Boolean)) {
     window.addEventListener("scroll", highlightSection, {passive: true});
     window.addEventListener("resize", highlightSection);
     window.addEventListener("hashchange", highlightSection);
@@ -144,6 +148,7 @@
     document.addEventListener("tujiaLanguageChanged", highlightSection);
     document.addEventListener("tujiaFontChanged", highlightSection);
     requestAnimationFrame(highlightSection);
+    }
   } else {
     textCatalog.forEach(addCollection);
     select(Math.max(0, textCatalog.findIndex(entries => entries.some(([file]) => file === current))));

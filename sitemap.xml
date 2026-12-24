@@ -22,7 +22,47 @@
 </url>
 
 <url>
+<loc>https://tujialanguage.com/grammar-chapters/introduction.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/sounds-spelling.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/word-formation.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/word-classes.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
 <loc>https://tujialanguage.com/grammar-chapters/nouns-place.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/pronouns.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/numerals-classifiers.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/noun-phrases.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/case-markers.html</loc>
 <priority>0.7</priority>
 </url>
 
@@ -68,6 +108,16 @@
 
 <url>
 <loc>https://tujialanguage.com/grammar-chapters/discourse.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/southern-tujia.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/full-index.html</loc>
 <priority>0.7</priority>
 </url>
 

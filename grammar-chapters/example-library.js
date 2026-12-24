@@ -69,6 +69,29 @@
   document.querySelectorAll("details.more").forEach(d => d.addEventListener("toggle", () => { if (d.open) fill(d); }));
   new MutationObserver(() => document.querySelectorAll("details.more[open]").forEach(fill)).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
 
+  /* Full index: the box at the top filters every list on the page. */
+  const box = document.querySelector(".ixf input");
+  if (box) {
+    const note = document.querySelector(".ixn");
+    const plain = s => s.toLowerCase().replace(/((?:[aeiou]+)(?:ng|n)?)[xfrv](?![aeiou])/g, "$1");
+    const run = () => {
+      const q = box.value.trim().toLowerCase(), z = zh(); let n = 0;
+      box.placeholder = z ? box.dataset.phZh : box.dataset.phEn;
+      document.querySelectorAll(".grammar-section .ix").forEach(ul => {
+        let any = false;
+        ul.querySelectorAll("li").forEach(li => {
+          const t = li.textContent.toLowerCase(), ok = !q || t.includes(q) || (/^[a-z ]+$/.test(q) && plain(t).includes(q));
+          li.classList.toggle("ixh", !ok); if (ok) { any = true; n++; }
+        });
+        ul.classList.toggle("ixh", !any); const h = ul.previousElementSibling; if (h) h.classList.toggle("ixh", !any);
+      });
+      document.querySelectorAll(".grammar-section").forEach(s => s.classList.toggle("ixh", !!q && !s.querySelector("li:not(.ixh)")));
+      note.textContent = !q ? "" : z ? `找到 ${n} 条` : `${n} found`;
+    };
+    box.addEventListener("input", run); run();
+    new MutationObserver(() => setTimeout(run)).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  }
+
   /* Recordings are joined into a few files; window.REC gives [file, start, length] for each line. */
   const player = new Audio(), ready = {}; let now = null, timer = 0;
   const stop = () => { clearTimeout(timer); player.pause(); if (now) now.textContent = "▶"; now = null; };
