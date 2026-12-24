@@ -14,6 +14,7 @@
     "Dictionary": "词典",
     "Texts": "文本",
     "Close contents": "收起目录",
+    "Show subsections": "显示小节",
     "Project statement": "项目说明",
     "Resources": "学习资源",
     "Dialect filter": "方言筛选",
