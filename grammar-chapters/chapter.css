@@ -1,9 +1,4 @@
 /* Styles for the detailed grammar chapters. Loaded after ../styles.css. */
-/* Chinese text: Cactus Classical Serif, cut down to the characters used in these chapters. */
-@font-face { font-family: "Cactus Classical Serif"; src: url("../fonts/cactus-classical-serif/CactusClassicalSerif-Subset.woff2") format("woff2"); font-display: swap; }
-/* Chinese punctuation: Cactus centres it, so these seven marks come from Noto Serif SC. */
-@font-face { font-family: "Noto Serif SC"; src: url("../fonts/noto-serif-sc/NotoSerifSC-Punctuation.woff2") format("woff2"); font-display: swap; unicode-range: U+3001-3002, U+FF01, U+FF0C, U+FF1A-FF1B, U+FF1F; }
-
 /* Grammar pages */
 .tj { font-family: var(--tujia); }
 .grammar-section b.tj { color: #111; }
@@ -32,7 +27,6 @@
 @media (max-width: 959px) { .grammar-layout .reader-menu .toc-sub a { padding-block: 11px; } }
 @media (max-width: 640px) { .grammar-section :is(th, td) { padding: 11px 8px; } .grammar-section :is(th, td.form) { white-space: normal; } }
 
-:root{--sans:"Montserrat","Noto Serif SC","Cactus Classical Serif","Songti SC","Noto Serif CJK SC",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono","Noto Serif SC","Cactus Classical Serif","Songti SC",monospace}
 .no{display:inline-block;font-variant-numeric:tabular-nums;color:var(--accent,#9b3a2f);margin-right:.35em;font-weight:700}
 .rule{font-size:1.1rem;line-height:1.65;margin:.5rem 0 .7rem}
 .pt{margin:.8rem 0 .3rem}

@@ -16,6 +16,28 @@
   font-feature-settings: "calt" 1;
 }
 
+/* Chinese text on every page: Cactus Classical Serif (SIL Open Font License).
+   Subset holds the characters used on the site; Extra holds the other GB 2312 characters and is only fetched when one of them turns up. */
+@font-face {
+  font-family: "Cactus Classical Serif";
+  src: url("fonts/cactus-classical-serif/CactusClassicalSerif-Subset.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+2E80-2FFF, U+3003-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-3FFFF;
+}
+@font-face {
+  font-family: "Cactus Classical Serif Extra";
+  src: url("fonts/cactus-classical-serif/CactusClassicalSerif-Extra.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+2E80-2FFF, U+3003-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-3FFFF;
+}
+/* Chinese punctuation: Cactus centres it, so these seven marks come from Noto Serif SC. */
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("fonts/noto-serif-sc/NotoSerifSC-Punctuation.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+3001-3002, U+FF01, U+FF0C, U+FF1A-FF1B, U+FF1F;
+}
+
 :root {
   --ink: #1f1f1f;
   --muted: #737373;
@@ -24,8 +46,9 @@
   --rule: #111;
   --paper: #fbfaf7;
   --soft: #f3f2ee;
-  --sans: "Montserrat", "Segoe UI", sans-serif;
-  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --chinese: "Noto Serif SC", "Cactus Classical Serif", "Cactus Classical Serif Extra";
+  --sans: "Montserrat", "Segoe UI", Arial, var(--chinese), "Songti SC", sans-serif;
+  --mono: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", var(--chinese), monospace;
   --tujia: "Bizika Sans", var(--sans);
 }
 :root[data-font="standard"] { --tujia: var(--sans); }
