@@ -33,9 +33,9 @@
     return span;
   }
 
-  const collections = [["Liao–Brassett", "Liao–Brassett"], ["Longshan", "龙山土家语"]];
-  // Chapter names as shown on the collection page, in order. Longshan needs none:
-  // its chapters are entries of the catalog themselves.
+  const collections = [["Liao–Brassett", "Liao–Brassett"], ["Longshan", "龙山土家语"], ["Folk literature", "民间文学"]];
+  // Chapter names as shown on the collection page, in order. The others need none:
+  // their chapters are entries of the catalog themselves.
   const chapters = [[
     ["Traditional stories", "土家族传统故事"],
     ["Extemporaneous stories", "即席性故事"],

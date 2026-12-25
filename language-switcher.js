@@ -131,6 +131,17 @@
 
   // Keep the current passage in view when a translation or font reflows the text.
   function keepPlace(change) {
+    // A map in view stays exactly where it is.
+    const map = scrollY > 0 && Array.from(document.querySelectorAll(".dmap svg, .home-map .chart > svg")).find(el => {
+      const box = el.getBoundingClientRect();
+      return box.bottom > 120 && box.top < innerHeight * .75;
+    });
+    if (map) {
+      const top = map.getBoundingClientRect().top;
+      change();
+      window.scrollBy({top: map.getBoundingClientRect().top - top, behavior: "instant"});
+      return;
+    }
     const bar = document.querySelector(".site-header");
     const edge = bar.getBoundingClientRect().bottom;
     const anchor = Array.from(document.querySelectorAll(
@@ -235,9 +246,13 @@
         if (en !== zh) bindText(node, en, zh);
       });
     });
+    all("[data-href-zh]", el => {
+      const en = el.getAttribute("href");
+      bindings.push(lang => el.setAttribute("href", lang === "zh" ? el.dataset.hrefZh : en));
+    });
     all("[aria-label]", el => {
       const en = el.getAttribute("aria-label");
-      const zh = exactText[en] || en.replace(/^Play: /, "播放：").replace(/^Play line /, "播放第 ").replace(/^播放第 (\d+)$/, "播放第 $1 行");
+      const zh = el.dataset.ariaZh || exactText[en] || en.replace(/^Play: /, "播放：").replace(/^Play line /, "播放第 ").replace(/^播放第 (\d+)$/, "播放第 $1 行");
       if (zh !== en) bindings.push(lang => el.setAttribute("aria-label", lang === "zh" ? zh : en));
     });
   }
@@ -247,11 +262,7 @@
     document.documentElement.lang = languages[lang].htmlLang;
     document.documentElement.dataset.lang = document.body.dataset.lang = lang;
     bindings.forEach(update => update(lang));
-    const label = document.querySelector(".tujia-hero-heading small:not([hidden]), .page-hero h1:not(.tujia-hero-heading), .dictionary-hero h1");
-    const brand = document.querySelector(".brand");
-    // The homepage has no brand link: its cards are the navigation.
-    if (document.body.classList.contains("home")) document.title = lang === "zh" ? exactText["Tujia Language Project"] : "Tujia Language Project";
-    else if (brand) document.title = (label ? label.textContent.trim() + " · " : "") + brand.textContent;
+    // document.title stays as written in the page: it is bilingual, and search engines read it.
     all(".language-switcher button", button => {
       const active = button.dataset.lang === lang;
       button.classList.toggle("is-active", active);

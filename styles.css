@@ -666,3 +666,9 @@ html:not(.dictionary-embed) .entry { background: rgba(255,255,255,.22); }
   .spelling .prose > :is(section, .spelling-notes)::before, .text-index > .text-card-list::before { background: #fff; }
 }
 @media print { body::before { content: none; } }
+
+/* narrow tables */
+@media (max-width: 600px) { .table-wrap td:not(.form) { min-width: 3.4em; } }
+
+/* reader menu: three collections */
+.reader-collections button { flex: 1 1 auto; padding-left: 6px; padding-right: 6px; }
