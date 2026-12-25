@@ -1,0 +1,92 @@
+/* 词条页和词表。正文不小于 16px，小字不小于 14px，按钮和词表每行不小于 44px 高。 */
+.word-page { --soft-ink: #595959; }
+.word-page main .wrap { max-width: 1080px; }
+.word-page .page-hero { padding: clamp(22px, 3.4vw, 44px) 0 clamp(18px, 2.4vw, 28px); }
+.word-page .page-hero .eyebrow { margin: 0 0 6px; color: var(--soft-ink); font-size: .9rem; letter-spacing: 0; text-transform: none; }
+.word-page h1 { margin: 0; font-size: clamp(2.3rem, 6vw, 3.7rem); line-height: 1.15; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.word-page h1:lang(tji), .word-page .tj { font-family: var(--tujia); }
+.word-page .meaning { margin: 10px 0 0; font-size: clamp(1.2rem, 2.2vw, 1.5rem); line-height: 1.45; }
+.word-page .facts { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 8px 0 0; color: var(--soft-ink); font-size: .95rem; }
+.word-page .ipa { color: inherit; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+.word-page .content { padding-top: 8px; padding-bottom: 64px; }
+.word-page h2 { margin: 32px 0 4px; font-size: 1.25rem; line-height: 1.4; }
+.word-page h2 small { margin-left: .5em; color: var(--soft-ink); font-size: .875rem; font-weight: 400; }
+.word-page .senses { margin: 6px 0 0; padding: 0; list-style: none; }
+.word-page .senses li { padding: 7px 0; border-top: 1px solid var(--line); }
+.word-page .senses small { margin-left: .4em; color: var(--soft-ink); font-size: .875rem; }
+
+.word-page .ex { display: grid; grid-template-columns: minmax(0, 1fr); padding: 16px 0; border-top: 1px solid var(--line); }
+.word-page .ex.has-audio { grid-template-columns: 44px minmax(0, 1fr); column-gap: 14px; }
+.word-page .ex p { margin: 6px 0 0; line-height: 1.6; }
+.word-page .ex .tj { margin: 0; font-size: 1.2rem; line-height: 1.5; }
+.word-page mark { color: #a3201b; background: none; font-weight: 700; }
+.word-page .il { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.word-page .il span { display: grid; }
+.word-page .il b { font-family: var(--tujia); font-size: 1.2rem; font-weight: 500; line-height: 1.35; }
+.word-page .il i { color: var(--soft-ink); font-size: .875rem; font-style: normal; line-height: 1.4; }
+.word-page .ex .from { color: var(--soft-ink); font-size: .875rem; }
+.word-page .play { width: 44px; height: 44px; padding: 0; border: 1px solid #777; border-radius: 50%; color: #111; background: #fff; font-size: 1rem; cursor: pointer; }
+.word-page .play:is(:hover,:focus-visible), .word-page .play.on { color: #fff; background: #111; }
+/* 当前界面语言的译文在前，另一种颜色浅一点 */
+.word-page .ex .tr { display: flex; flex-direction: column; }
+.word-page[data-lang="en"] .tr [lang="en"] { order: -1; }
+.word-page[data-lang="en"] .tr [lang="zh-Hans"], .word-page[data-lang="zh"] .tr [lang="en"] { margin-top: 2px; color: var(--soft-ink); }
+
+.word-page .words { margin: 6px 0 0; padding: 0; list-style: none; }
+.word-page .words li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; padding: 9px 0; border-top: 1px solid var(--line); line-height: 1.45; }
+.word-page .words :is(a,.tj) { font-family: var(--tujia); font-size: 1.1rem; font-weight: 600; text-underline-offset: 4px; }
+.word-page .words .tj { font-weight: 400; }
+
+.word-page table { font-size: .95rem; line-height: 1.5; }
+.word-page .table-wrap { margin: 10px 0 0; border-top-width: 1px; }
+.word-page :is(th,td) { padding: 10px 12px; white-space: normal; vertical-align: top; }
+.word-page th { font-size: .875rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.word-page td p { margin: 0; }
+.word-page td [lang="en"] { color: var(--soft-ink); }
+.word-page summary { padding: 12px 0; font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+.word-page details { margin-top: 20px; }
+.word-page .more { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 28px 0 0; }
+.word-page .more a { padding: 10px 0; text-underline-offset: 4px; }
+
+@media (min-width: 960px) {
+  .word-page .cols { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 0 64px; align-items: start; }
+}
+@media (max-width: 650px) {
+  .word-page main .wrap { width: calc(100% - 36px); }
+  .word-page .sources thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .word-page .sources :is(table,tbody) { display: block; }
+  .word-page .sources tr { display: grid; gap: 2px 12px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  .word-page .sources td { padding: 0; border: 0; }
+}
+
+/* 词表 */
+.word-list .find { display: block; width: 100%; max-width: 560px; min-height: 48px; margin: 22px 0 0; padding: 10px 14px; border: 1px solid #777; border-radius: 2px; background: #fff; font: 1rem var(--sans); }
+.word-list .letters { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 0; }
+.word-list .letters a { display: grid; place-items: center; min-width: 44px; min-height: 44px; border: 1px solid var(--line); background: #fff; font-size: 1.05rem; font-weight: 700; text-decoration: none; }
+.word-list .letters a:is(:hover,:focus-visible) { color: #fff; background: #111; }
+.word-list h2 { font-size: 1.6rem; }
+.word-list ul { margin: 6px 0 0; padding: 0; list-style: none; }
+.word-list li a { display: grid; grid-template-columns: minmax(6.5rem, 34%) 1fr; gap: 0 12px; align-items: baseline; min-height: 44px; padding: 9px 0; border-top: 1px solid var(--line); line-height: 1.45; text-decoration: none; }
+.word-list li b { font-family: var(--tujia); font-size: 1.12rem; font-weight: 600; }
+.word-list li a:is(:hover,:focus-visible) b { text-decoration: underline; text-underline-offset: 4px; }
+.word-list li [lang="en"] { display: block; color: var(--soft-ink); font-size: .9rem; }
+.word-list [hidden] { display: none; }
+@media (min-width: 800px) { .word-list ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; } }
+
+/* 核心词和基础词 */
+.word-list .start { margin: 18px 0 0; font-weight: 600; }
+.word-list .start a { display: inline-block; padding: 10px 0; text-underline-offset: 4px; }
+.word-basic .level { margin-top: 40px; font-size: 1.6rem; }
+.word-basic h3 { margin: 26px 0 6px; font-size: 1.15rem; }
+.word-basic dl { display: grid; grid-template-columns: 1fr; gap: 0 48px; margin: 0; }
+.word-basic dl > div { display: grid; grid-template-columns: minmax(8.2rem, 42%) 1fr; gap: 0 12px; padding: 7px 0; border-top: 1px solid var(--line); line-height: 1.45; }
+.word-basic dt span { display: block; }
+.word-basic dt { position: relative; padding-left: 2.3rem; }
+.emoji { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-style: normal; }
+.emoji svg { display: block; width: 1.75rem; height: 1.75rem; }
+.word-basic dt .emoji { position: absolute; left: 0; top: .1rem; width: 1.9rem; font-size: 1.45rem; line-height: 1.3; }
+.word-page .words .emoji { display: inline-block; width: 1.9rem; }
+.word-basic dt [lang="en"] { color: var(--soft-ink); font-size: .9rem; }
+.word-basic dd { display: flex; flex-wrap: wrap; align-items: start; gap: 0 18px; margin: 0; }
+.word-basic dd a { padding: 4px 0; min-height: 34px; font-family: var(--tujia); font-size: 1.12rem; font-weight: 600; text-underline-offset: 4px; }
+@media (min-width: 800px) { .word-basic dl { grid-template-columns: 1fr 1fr; } }
