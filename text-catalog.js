@@ -396,6 +396,42 @@ const textCatalog = [
       "白果树的故事"
     ],
     [
+      "folk-stories-24.html",
+      "1.24",
+      "The Eight Kings and the embroidered shoe",
+      "八部大王和绣花鞋"
+    ],
+    [
+      "folk-stories-25.html",
+      "1.25",
+      "The weaver girl and the ginkgo blossom",
+      "织锦姑娘和白果花"
+    ],
+    [
+      "folk-stories-26.html",
+      "1.26",
+      "Zhaozhao and the lost hatchet",
+      "嘎女昭昭和柴刀"
+    ],
+    [
+      "folk-stories-27.html",
+      "1.27",
+      "The Hairy Man of Kedong",
+      "科洞毛人"
+    ],
+    [
+      "folk-stories-28.html",
+      "1.28",
+      "Granny Bear and the two sisters",
+      "人熊外婆和两姐妹"
+    ],
+    [
+      "folk-stories-29.html",
+      "1.29",
+      "How the monkey burnt its bottom",
+      "猴子屁股烧着了"
+    ],
+    [
       "folk.html#songs",
       "2",
       "Songs and rhymes",
@@ -472,6 +508,12 @@ const textCatalog = [
       "2.12",
       "Two mountain songs",
       "山歌两首"
+    ],
+    [
+      "folk-songs-13.html",
+      "2.13",
+      "Four dongdongkui tunes",
+      "咚咚喹歌四首"
     ],
     [
       "folk.html#laments",

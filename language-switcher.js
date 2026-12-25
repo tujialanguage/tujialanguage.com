@@ -40,7 +40,7 @@
     "Longshan Tujia": "龙山土家语",
     "Stories, conversations, songs, wedding laments and traditional knowledge with line-by-line audio.": "故事、对话、歌谣、哭嫁歌和传统知识，配有逐行音频。",
     "Open collection →": "打开文本集 →",
-    "4,832 searchable forms": "4,832 个可检索形式",
+    "5,297 searchable forms": "5,297 个可检索形式",
     "Tujia Dictionary": "土家语词典",
     "Search Northern Tujia by draft spelling, source transcription, English or Chinese. Southern and unclassified source records remain available as clearly labelled reference material.": "可按草案拼写、来源转写、英文或中文检索北部土家语。南部及未分类来源材料会清楚标为参考资料。",
     "New to the orthography? Read the Tujia spelling system before searching.": "不熟悉拼写系统？搜索前可先阅读土家语拼写系统。",
