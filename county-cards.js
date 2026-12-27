@@ -92,8 +92,10 @@ ${back}${close}`;
     fill();
     if (was) $("h2").focus({preventScroll: true});
     else dialog.showModal();
-    if (calm.matches) return;
-    const fresh = $(".county-in"), map = mapOf(fresh), words = [...fresh.querySelectorAll(".county-text, .region-key")];
+    const fresh = $(".county-in");
+    // Phones set to fewer animations: nothing flies or grows, the new card only fades in.
+    if (calm.matches) { run([move(was ? fresh : dialog, CLEAR, FULL, 320, {easing: "ease-out"})]); return; }
+    const map = mapOf(fresh), words = [...fresh.querySelectorAll(".county-text, .region-key")];
     if (!was) {
       if (id === "region" && start) {      // the small map on the page grows into the large one
         dialog.classList.add("fly");
@@ -129,8 +131,8 @@ ${back}${close}`;
     if (dialog.classList.contains("closing")) return;
     const end = () => { dialog.classList.remove("closing"); dialog.close(); };
     settle();
-    if (calm.matches) return end();
     dialog.classList.add("closing");
+    if (calm.matches) { run([move(dialog, FULL, CLEAR, 220, {easing: "ease-out"})], end); return; }
     const home = box(inset()), map = mapOf(dialog);
     if (shown === "region" && home && home.bottom > 0 && home.top < innerHeight) {
       const whole = box($("g", map));

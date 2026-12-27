@@ -672,3 +672,18 @@ html:not(.dictionary-embed) .entry { background: rgba(255,255,255,.22); }
 
 /* reader menu: three collections */
 .reader-collections button { flex: 1 1 auto; padding-left: 6px; padding-right: 6px; }
+
+/* Home page: five entries in one row on wide screens */
+@media (min-width: 1001px) {
+  .resource-list { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .resource-row { --inset: clamp(14px, 1.6vw, 26px); }
+  .resource-row strong { font-size: clamp(1.15rem, 1.55vw, 1.5rem); }
+}
+
+/* Looking up a word while reading the grammar */
+b.tj.can-look { cursor: pointer; }
+b.tj.can-look:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.word-look { position: absolute; z-index: 40; width: max-content; max-width: min(300px, calc(100vw - 24px)); padding: 12px 16px; border: 1px solid #111; background: #fff; color: #111; font: 500 .92rem/1.5 var(--sans); box-shadow: 0 6px 24px rgb(0 0 0 / 14%); }
+.word-look strong { display: block; font: 700 1.15rem var(--tujia); }
+.word-look a { display: block; padding: 5px 0; }
+@media print { .word-look { display: none; } }

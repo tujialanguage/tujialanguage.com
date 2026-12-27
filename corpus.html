@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>土家语语料库：四万个句子，查词看例句 · Northern Tujia corpus · Tujia Language Project</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="corpus.css">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="北部土家语语料库：输入土家语、中文或英文，查一个词在句子里怎么用，每句都有出处和地点。 Search 40,000 Northern Tujia sentences by Tujia, Chinese or English word, with sources and places.">
+</head>
+<body class="corpus">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Tujia Language Project</a>
+      <nav class="site-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="spelling-system.html">Spelling System</a><a href="grammar.html">Grammar</a><a href="dictionary.html">Dictionary</a><a href="texts.html" data-zh="文本">Texts</a><a href="corpus.html" aria-current="page" data-zh="语料库">Corpus</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="wrap">
+      <h1 data-zh="土家语语料库">Northern Tujia corpus</h1>
+      <p class="lede" data-zh="查一个词在句子里怎么用，每句都有出处。">See how a word is used in sentences, each with its source.</p>
+    </div></section>
+    <div class="wrap content">
+      <div class="co-tabs" role="tablist">
+        <button type="button" role="tab" data-tab="search"><span data-zh="查句子">Sentences</span><small id="n-s"></small></button>
+        <button type="button" role="tab" data-tab="about"><span data-zh="收了什么">What it holds</span></button>
+      </div>
+      <div id="p-search">
+        <form class="co-search" id="co-form" role="search"><input id="co-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search the corpus" data-aria-zh="搜索语料库"><button type="submit" aria-label="Search" data-aria-zh="搜索"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></form>
+        <div class="co-var" id="co-var"></div>
+        <div class="co-bar"><p id="co-count" aria-live="polite"></p><button type="button" id="f-open" aria-expanded="false" aria-controls="co-filters"></button></div>
+        <div class="co-filters" id="co-filters" hidden>
+          <label><span data-zh="类别">Kind</span><select id="f-type"></select></label>
+          <label><span data-zh="地点">Place</span><select id="f-cty"></select></label>
+          <label><span data-zh="出处">Source</span><select id="f-src"></select></label>
+          <label><span data-zh="年代">Year</span><select id="f-yr"></select></label>
+          <label><span data-zh="搜索语言">Search language</span><select id="co-mode"></select></label>
+          <label><span data-zh="排序">Order</span><select id="co-sort"></select></label>
+        </div>
+        <div class="co-on" id="co-on"></div>
+        <div id="co-list"></div>
+        <button type="button" class="co-more" id="co-more" data-zh="再看一些">Show more</button>
+      </div>
+      <div id="p-about" hidden></div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><span>© Tujia Language Project</span><span><a href="mailto:contact@tujialanguage.com">contact@tujialanguage.com</a></span></div></footer>
+  <script src="corpus-meta.js"></script>
+  <script src="corpus-variants.js"></script>
+  <script src="corpus-data-1.js"></script>
+  <script src="corpus-data-2.js"></script>
+  <script src="corpus-data-3.js"></script>
+  <script src="corpus-data-4.js"></script>
+  <script src="corpus-data-5.js"></script>
+  <script src="corpus-data-6.js"></script>
+  <script src="language-switcher.js"></script>
+  <script src="corpus.js"></script>
+</body>
+</html>
