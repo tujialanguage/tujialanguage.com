@@ -41,7 +41,7 @@
 .kw mark { padding: 0 3px; background: #ffe58a; color: #111; font-weight: 700; }
 .pl { display: block; color: #111; font: 600 1.22rem/1.45 var(--tujia); overflow-wrap: anywhere; }
 .t1 { display: block; margin-top: 5px; color: #333; font-size: 1rem; line-height: 1.6; }
-:is(.t1,.pl) mark { padding: 0 2px; background: #ffe58a; color: #111; font-weight: 700; }
+:is(.t1,.t2,.pl) mark { padding: 0 2px; background: #ffe58a; color: #111; font-weight: 700; }
 .t2 { display: block; margin-top: 2px; color: #666; font-size: .9rem; line-height: 1.55; }
 .src { display: block; margin-top: 6px; color: #737373; font-size: .78rem; }
 .co-row.open :is(.kw,.pl,.t1,.t2,.src) { display: none; }
@@ -53,6 +53,7 @@
 .gl { display: flex; flex-wrap: wrap; gap: 10px 16px; margin: 14px 0; }
 .gl span { display: grid; font-size: .86rem; line-height: 1.4; color: #555; }
 .gl b { color: #111; font: 700 1rem/1.4 var(--tujia); }
+.gl .on b { background: #ffe58a; }
 .co-d .tr { margin: 8px 0 0; }
 .co-d dl { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 3px 16px; margin: 16px 0 0; font-size: .86rem; }
 .co-d dt { color: var(--muted); } .co-d dd { margin: 0; }

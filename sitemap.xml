@@ -1721,6 +1721,26 @@
 <priority>0.4</priority>
 </url>
 
+<url>
+<loc>https://tujialanguage.com/texts/folk-essays-01.html</loc>
+<priority>0.4</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/texts/folk-essays-02.html</loc>
+<priority>0.4</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/texts/folk-essays-03.html</loc>
+<priority>0.4</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/texts/folk-essays-04.html</loc>
+<priority>0.4</priority>
+</url>
+
 <!--words-->
 <url><loc>https://tujialanguage.com/dictionary/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/basic/</loc></url>

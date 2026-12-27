@@ -203,7 +203,7 @@
 </header>
 <section class="dictionary-hero">
   <div class="wrap">
-    <p class="eyebrow">37,142 searchable forms</p>
+    <p class="eyebrow">39,790 searchable forms</p>
     <h1>Tujia Dictionary</h1>
     <p>Search Northern Tujia by draft spelling, source transcription, English or Chinese. Southern and unclassified source records remain available as clearly labelled reference material.</p>
   </div>
@@ -305,7 +305,7 @@ function renderFwd(py, senses) {
   const orig = f.orig !== py ? `<span class="orig">(${esc(f.orig)})</span>` : '';
   const reference = senses.some(s => s.dialect === 'southern') ? `<span class="reference-note">${ui('draft spelling is for reference only','草案拼写仅供参考')}</span>` : '';
   const rows = senses.map(s => {
-    const pos  = s.pos  ? `<span class="pos">${esc(POS[s.pos]||s.pos)}</span>` : '';
+    const pos  = s.pos  ? `<span class="pos">${s.pos === 'loan' ? ui('Chinese loan', '汉语借词') : esc(POS[s.pos]||s.pos)}</span>` : '';
     const zh   = s.zh   ? `<span class="zh">/ ${esc(s.zh)}</span>` : '';
     const lang = languageBadge(s.lang);
     const dialect = dialectBadge(s.dialect);
@@ -326,7 +326,7 @@ function renderRev(key, items) {
     const meaning = !same && others[i] ? `<span class="zh">/ ${esc(others[i])}</span>` : '';
     const ipa  = s.ipa !== s.py ? `<span class="ipa">[${esc(s.ipa)}]</span>` : '';
     const orig = s.orig !== s.py ? `<span class="orig">(${esc(s.orig)})</span>` : '';
-    const pos  = s.pos  ? `<span class="pos">${esc(POS[s.pos]||s.pos)}</span>` : '';
+    const pos  = s.pos  ? `<span class="pos">${s.pos === 'loan' ? ui('Chinese loan', '汉语借词') : esc(POS[s.pos]||s.pos)}</span>` : '';
     const lang = languageBadge(s.lang);
     const dialect = dialectBadge(s.dialect);
     const reference = s.dialect === 'southern' ? `<span class="reference-note">${ui('reference spelling','参考拼写')}</span>` : '';

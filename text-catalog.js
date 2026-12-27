@@ -1942,6 +1942,36 @@ const textCatalog = [
       "8.90",
       "Meeting, visiting, working: 108 everyday sentences",
       "见面、做客、干活：日常用语一百零八句"
+    ],
+    [
+      "folk.html#essays",
+      "9",
+      "Essays",
+      "散文"
+    ],
+    [
+      "folk-essays-01.html",
+      "9.1",
+      "My thatched hut, my home",
+      "我的茅棚我的家"
+    ],
+    [
+      "folk-essays-02.html",
+      "9.2",
+      "Touching the sun",
+      "摸太阳"
+    ],
+    [
+      "folk-essays-03.html",
+      "9.3",
+      "The water of Xiche River",
+      "洗车河的水"
+    ],
+    [
+      "folk-essays-04.html",
+      "9.4",
+      "Reverie in Lianhua Cave",
+      "莲花洞畅想曲"
     ]
   ]
 ];

@@ -98,7 +98,10 @@
         const RISE = 5.5;   // seconds for the moon to come up
         // Livelier on phones, where the picture is small.
         const phone = matchMedia("(max-width: 650px)");
-        const GLIDE = 26;   // seconds for the ridges to go left, right and back, on larger screens
+        // Larger screens: the ridges travel left, right and back in GLIDE seconds. Their own ripples stay slower
+        // and lower than that, so the land seems to pass by and not to change its shape.
+        const GLIDE = 18, REACH = 1.35;
+        const moonSize = () => phone.matches ? 73 : 58;
         // Every visit is different: chance() picks new values each time the page loads.
         const chance = (from, to) => from + Math.random() * (to - from);
         // On phones every layer, far to near, moves on its own. roam: [distance, seconds, seconds]
@@ -140,11 +143,12 @@
               wave: wave * (1 + .4 * swing(swell, start[3])),
               pace
             };
-          } else move = { x: -layer.slide * swing(GLIDE, glideStart), y: 0, wave: 1, pace: 1 };
+          } else if (reduced.matches) move = { x: -layer.slide * swing(26, glideStart), y: 0, wave: .6, pace: .4 };
+          else move = { x: -layer.slide * REACH * swing(GLIDE, glideStart), y: 0, wave: .6, pace: .3 };
 
           // Keep most of the moon in view: a ridge that would climb past it sinks, gently, instead.
           if (layer.solid) {
-            const over = Math.max(moonY, 190) + 24 - crest(layer, move, MOON_X);
+            const over = (phone.matches ? Math.max(moonY, 190) + 24 : moonY + 40) - crest(layer, move, MOON_X);
             move.y += 10 * Math.log(1 + Math.exp(over / 10));
           }
           return move;
@@ -183,7 +187,7 @@
           const drift = (1 - left) * (phone.matches ? 2 : 1);
           ctx.fillStyle = "#ecebe6";
           ctx.beginPath();
-          ctx.arc(MOON_X - 40 * left + 6 * drift * Math.sin(time * .16), moonY + (360 - moonY) * left - 5 * drift * Math.sin(time * .23), 73, 0, 7);
+          ctx.arc(MOON_X - 40 * left + 6 * drift * Math.sin(time * .16), moonY + (360 - moonY) * left - 5 * drift * Math.sin(time * .23), moonSize(), 0, 7);
           ctx.fill();
 
           for (const layer of layers) {
@@ -219,9 +223,9 @@
         }
 
         function resize() {
-          // Moon radius 73 and drift 5; never lower than 215, where the ridge would hide it.
+          // Room for the moon's radius and its drift of 5; never lower than 215, where the ridge would hide it.
           const box = canvas.getBoundingClientRect();
-          if (box.width) moonY = Math.min(215, Math.max(phone.matches ? 162 : 150, (header.getBoundingClientRect().bottom + GAP() - box.top) * 1000 / box.width + 78));
+          if (box.width) moonY = Math.min(215, Math.max(phone.matches ? 162 : 135, (header.getBoundingClientRect().bottom + GAP() - box.top) * 1000 / box.width + moonSize() + 5));
           const ratio = Math.min(devicePixelRatio || 1, 2.5);
           const width = Math.round(canvas.clientWidth * ratio);
           if (!width || width === canvas.width) return;
@@ -306,6 +310,6 @@
   <footer class="site-footer">
     <div class="wrap"><span>© Tujia Language Project</span><span><a href="mailto:contact@tujialanguage.com">contact@tujialanguage.com</a></span></div>
   </footer>
-  <script src="language-switcher.js?v=d0ff9f94"></script>
+  <script src="language-switcher.js?v=df1547cf"></script>
 </body>
 </html>

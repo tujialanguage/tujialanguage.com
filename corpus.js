@@ -1,6 +1,6 @@
 (() => {
   const M = window.CORPUS_META, $ = s => document.querySelector(s);
-  const COL = 'k d o gz ge z e s pg pl t sp yr m inf'.split(' ');
+  const COL = 'k d o gz ge z e s pg pl t sp yr m inf al'.split(' ');
   const rows = [];
   for (const chunk of window.CORPUS_ROWS) for (const line of chunk.split('\n')) {
     if (!line) continue;
@@ -16,7 +16,7 @@
   const SY = "(?:hx|ng(?=[aeiou])|[bpmfdtnlgkhjqxzcsrywv])?[aeiou]+(?:ng|n(?![aeiou]))?";
   const SYL = new RegExp(SY + '[xvfr]', 'g'), LOOSE = new RegExp('(' + SY + ')([xvfr]?)(?=$|hx|ng|[bpmfdtnlgkhjqxzcsrywv])', 'y');
   const TYPE = {dict: ['Dictionary examples', '词典例句'], gram: ['Examples in grammars and textbooks', '语法书和课本例句'], survey: ['Survey sentences', '调查例句'],
-    talk: ['Recorded talk and stories', '录音讲述和对话'], story: ['Stories and legends', '故事传说'], song: ['Songs and rhymes', '歌谣'], lament: ['Laments', '哭嫁和丧事唱词'],
+    talk: ['Recorded talk and stories', '录音讲述和对话'], essay: ['Essays', '散文'], story: ['Stories and legends', '故事传说'], song: ['Songs and rhymes', '歌谣'], lament: ['Laments', '哭嫁和丧事唱词'],
     ritual: ['Ritual chants', '祭祀唱词'], saying: ['Proverbs', '谚语'], custom: ['Customs and crafts', '习俗和手艺'], play: ['Plays', '毛古斯戏和小戏'], modern: ['Modern songs, jokes and everyday talk', '现代歌、粗话和日常话']};
   const typeOf = r => r.k === 't' ? M.texts[r.t][2] : (M.sources[r.s][3] === 'dict' ? 'dict' : M.sources[r.s][3] === 'survey' ? 'survey' : 'gram');
   const CTY = {'龙山': 'Longshan', '永顺': 'Yongshun', '保靖': 'Baojing', '古丈': 'Guzhang'};
@@ -43,14 +43,35 @@
     return out.length ? out : null;
   }
   const same = (q, s) => q[1] ? q[0] === s : q[0] === s.slice(0, -1);
-  function findT(r, pats) {
+  function findT(r, pats, from = 0) {
     const y = sylls(r);
-    for (let i = 0; i < y.length; i++) for (const p of pats) {
+    for (let i = from; i < y.length; i++) for (const p of pats) {
       if (i + p.length > y.length) continue;
       let ok = true; for (let j = 0; j < p.length; j++) if (!same(p[j], y[i + j][0])) { ok = false; break; }
       if (ok) return [y[i][1], y[i + p.length - 1][2]];
     }
     return null;
+  }
+
+  // The three languages of a sentence are linked word by word: Tujia word, its Chinese, its English.
+  // Given the match in one language, spans() returns every match and its counterpart in the other two.
+  function links(r) {
+    if (r.L) return r.L;
+    const tk = []; for (const m of r.d.matchAll(/\S+/g)) { const p = m[0].search(/[a-z]/i), a = m.index + Math.max(0, p); tk.push([a, m.index + Math.max(p + 1, m[0].replace(/[^a-z]+$/i, '').length)]); }
+    const [z, e] = (r.al || '~').split('~').map(x => x ? x.split(';').map(k => { const [i, n, a, l] = k.split('.').map(Number); return {i, n: n || 1, a, b: a + l}; }) : []);
+    return r.L = {tk, z, e};
+  }
+  const most = (a, b, H) => H.some(h => Math.min(b, h[1]) - Math.max(a, h[0]) > (b - a) / 2);
+  function spans(r) {
+    const m = cur.mode, H = cur.find ? cur.find(r) : [], o = {d: [], z: [], e: []}; if (!H.length) return o;
+    const {tk, z, e} = links(r), on = new Set(), own = m === 'zh' ? z : e;
+    if (m === 'tj') { const G = [...z, ...e].filter(k => k.n > 1); tk.forEach(([a, b], i) => { if (most(a, b, H)) on.add(i); });
+      for (const k of G) if (![...Array(k.n)].every((_, j) => on.has(k.i + j)) && !most(tk[k.i][0], tk[k.i + k.n - 1][1], H)) k.skip = 1; else k.skip = 0; }
+    else for (const k of own) if (most(k.a, k.b, H)) for (let j = 0; j < k.n; j++) on.add(k.i + j);
+    const pick = K => K.filter(k => !(m === 'tj' && k.skip) && [...Array(k.n)].some((_, j) => on.has(k.i + j))).map(k => [k.a, k.b]);
+    o.z = m === 'zh' ? H : pick(z); o.e = m === 'en' ? H : pick(e); o.d = m === 'tj' ? H : [...on].filter(i => tk[i]).map(i => tk[i]);
+    for (const k in o) { o[k].sort((a, b) => a[0] - b[0]); o[k] = o[k].reduce((q, x) => { const l = q[q.length - 1]; if (l && x[0] <= l[1]) l[1] = Math.max(l[1], x[1]); else q.push([...x]); return q; }, []); }
+    return o;
   }
 
   // ---- state
@@ -68,7 +89,7 @@
     const q = /[\u3400-\u9fff]/.test(st.q) ? st.q.replace(/\s+/g, '') : st.q.trim(), F = rows.filter(r => (!st.type || typeOf(r) === st.type) && (!st.kind || r.k === st.kind) && (!st.cty || M.places[r.pl][2] === st.cty)
       && (!st.src || r.s === +st.src || r.m && r.m.split(';').some(x => x.split(',')[0] === st.src)) && (!st.yr || Math.floor(yearOf(r) / 10) * 10 === +st.yr));
     if (!q) { senses = []; return {mode: '', hits: F.map(r => [r, null])}; }
-    const mode = modeOf(); let hits = [];
+    const mode = modeOf(); let hits = [], find;
     if (mode === 'tj') {
       const p = parse(q); if (!p) { senses = []; return {mode, hits: []}; }
       const k = p.map(x => x[0]).join('');
@@ -76,16 +97,17 @@
       const pats = [p], seen = new Set([k]);
       senses.forEach((s, i) => { if (!st.off.has(i)) for (const f of s.forms) if (!seen.has(f)) { seen.add(f); const x = parse(f); if (x) pats.push(x); } });
       for (const r of F) { const h = findT(r, pats); if (h) hits.push([r, h]); }
+      find = r => { const o = [], y = sylls(r); let i = 0, h; while (o.length < 30 && (h = findT(r, pats, i))) { o.push(h); while (i < y.length && y[i][1] < h[1]) i++; } return o; };
     } else {
       senses = []; key = '';
-      if (mode === 'zh') for (const r of F) { const i = r.z.indexOf(q); if (i >= 0) hits.push([r, [i, i + q.length]]); }
-      else { const re = new RegExp('(^|[^a-z])(' + q.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?![a-z])', 'i'); for (const r of F) { const m = r.e && re.exec(r.e); if (m) { const a = m.index + m[1].length; hits.push([r, [a, a + m[2].length]]); } } }
+      if (mode === 'zh') { find = r => { const o = []; let i = -q.length; while ((i = r.z.indexOf(q, i + q.length)) >= 0) o.push([i, i + q.length]); return o; }; for (const r of F) { const i = r.z.indexOf(q); if (i >= 0) hits.push([r, [i, i + q.length]]); } }
+      else { const re = new RegExp('(^|[^a-z])(' + q.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?![a-z])', 'i'); const all = new RegExp(re.source, 'gi'); find = r => [...(r.e || '').matchAll(all)].map(m => [m.index + m[1].length, m.index + m[0].length]); for (const r of F) { const m = r.e && re.exec(r.e); if (m) { const a = m.index + m[1].length; hits.push([r, [a, a + m[2].length]]); } } }
     }
     const f = mode === 'zh' ? 'z' : mode === 'en' ? 'e' : 'd';
     if (st.sort === 'r') hits.sort((a, b) => cmp(a[0][f].slice(a[1][1]).replace(/^[\s,，]+/, ''), b[0][f].slice(b[1][1]).replace(/^[\s,，]+/, '')));
     if (st.sort === 'l') hits.sort((a, b) => cmp(a[0][f].slice(0, a[1][0]).trim().split(/\s+/).reverse().join(' '), b[0][f].slice(0, b[1][0]).trim().split(/\s+/).reverse().join(' ')));
     if (st.sort === 's') hits.sort((a, b) => a[0].d.length - b[0].d.length);
-    return {mode, hits};
+    return {mode, hits, find};
   }
   const cmp = (a, b) => a < b ? (a ? -1 : 1) : a > b ? (b ? 1 : -1) : 0;
   function group(k) {
@@ -99,32 +121,37 @@
 
   // ---- results
   let cur = {hits: []};
-  const mark = (s, h) => h ? esc(s.slice(0, h[0])) + '<mark>' + esc(s.slice(h[0], h[1])) + '</mark>' + esc(s.slice(h[1])) : esc(s);
+  const mark = (s, H, i = 0, k = s.length, f = x => x) => { let o = '', p = i; for (const [a, b] of H) { if (b <= i || a >= k) continue; o += esc(f(s.slice(p, Math.max(p, a)))) + '<mark>' + esc(f(s.slice(Math.max(a, i), Math.min(b, k)))) + '</mark>'; p = Math.min(b, k); } return o + esc(f(s.slice(p, k))); };
   function rowHtml([r, h], n) {
     const m = cur.mode, f = m === 'zh' ? 'z' : m === 'en' ? 'e' : 'd', s = r[f].replace(/ \/ /g, m === 'zh' ? '，' : ' ').replace(/([，；。！？、,;])，/g, '$1');
     const flat = x => x.replace(/ \/ /g, ' '), cut = (x, n) => { x = flat(x); return esc(x.length > n ? x.slice(0, n) + '…' : x); };
     // The Tujia sentence always leads. Under it: the translation (with the match marked), then the source.
     let top, tr;
-    // a piece of a sentence around the match, cut at word edges
-    const near = (x, [a, b], w, v) => { let i = a > w ? a - w : 0, k = Math.min(x.length, b + v); if (/[a-z]/i.test(x)) { while (i && i < a && !/\s/.test(x[i - 1])) i++; while (k < x.length && k > b && !/\s/.test(x[k])) k--; }
-      return (i ? '…' : '') + esc(flat(x.slice(i, a))) + '<mark>' + esc(x.slice(a, b)) + '</mark>' + esc(flat(x.slice(b, k))) + (k < x.length ? '…' : ''); };
-    if (h && m === 'tj' && !(st.sort === 'r' || st.sort === 'l')) { top = `<span class="pl">${near(r.d, h, 70, 90)}</span>`; tr = `<span class="t1">${cut(zh ? r.z : r.e || r.z, 130)}</span>`; }
+    // a piece of a sentence around the first marked word, cut at word edges; without one, around the same point in the sentence
+    const S = h ? spans(r) : null, at = h ? h[0] / r[f].length : 0;
+    const near = (x, H, w, v) => { let a, b; if (H.length) [a, b] = H[0]; else a = b = Math.round(at * x.length);
+      let i = a > w ? a - w : 0, k = Math.min(x.length, Math.max(b + v, i + w + v)); if (k === x.length) i = Math.max(0, Math.min(i, k - w - v));
+      if (/[a-z]/i.test(x)) { while (i && i < a && !/\s/.test(x[i - 1])) i++; while (k < x.length && k > b && !/\s/.test(x[k])) k--; }
+      while (i && i < x.length && /\d/.test(x[i]) && /\d/.test(x[i - 1])) i--;
+      return (i ? '…' : '') + mark(x, H, i, k, flat) + (k < x.length ? '…' : ''); };
+    const NZ = () => near(r.z, S.z, 26, 40), NE = () => near(r.e, S.e, 50, 90), tz1 = () => zh || !r.e ? NZ() : NE();
+    if (h && m === 'tj' && !(st.sort === 'r' || st.sort === 'l')) { top = `<span class="pl">${near(r.d, S.d, 70, 90)}</span>`; tr = `<span class="t1">${tz1()}</span>`; }
     else if (h && m === 'tj') { let [a, b] = h; if (s !== r[f]) { const w = r[f].slice(a, b); a = flat(r[f].slice(0, a)).length; b = a + w.length; }
-      top = `<span class="kw"><span><span>${esc(s.slice(Math.max(0, a - 120), a))}</span></span><mark>${esc(s.slice(a, b))}</mark><span>${esc(s.slice(b, b + 150))}</span></span>`; tr = `<span class="t1">${cut(zh ? r.z : r.e || r.z, 130)}</span>`; }
-    else if (h) { const t1 = `<span class="t1" lang="${m === 'zh' ? 'zh-Hans' : 'en'}">${m === 'zh' ? near(r.z, h, 26, 40) : near(r.e, h, 60, 90)}</span>`, o = m === 'zh' ? r.e : r.z;
-      top = `<span class="pl">${cut(r.d, 130)}</span>`; tr = t1 + (o ? `<span class="t2" lang="${m === 'zh' ? 'en' : 'zh-Hans'}">${cut(o, m === 'zh' ? 130 : 70)}</span>` : ''); }
+      top = `<span class="kw"><span><span>${esc(s.slice(Math.max(0, a - 120), a))}</span></span><mark>${esc(s.slice(a, b))}</mark><span>${esc(s.slice(b, b + 150))}</span></span>`; tr = `<span class="t1">${tz1()}</span>`; }
+    else if (h) { const t1 = `<span class="t1" lang="${m === 'zh' ? 'zh-Hans' : 'en'}">${m === 'zh' ? NZ() : NE()}</span>`, o = m === 'zh' ? r.e : r.z;
+      top = `<span class="pl">${near(r.d, S.d, 60, 80)}</span>`; tr = t1 + (o ? `<span class="t2" lang="${m === 'zh' ? 'en' : 'zh-Hans'}">${m === 'zh' ? NE() : NZ()}</span>` : ''); }
     else { top = `<span class="pl">${cut(r.d, 170)}</span>`; tr = `<span class="t1">${cut(zh ? r.z : r.e || r.z, 130)}</span>`; }
     return `<div class="co-row" data-n="${n}"><button type="button" aria-expanded="false">${top}${tr}<span class="src">${esc([short(r), place(r)].filter(Boolean).join(' · '))}</span></button></div>`;
   }
   const short = r => r.k === 't' ? title(r.t) : source(r.s);
   function origLabel(r) { return r.inf ? L('Written with Chinese characters in the book', '原书用汉字注音') : /[\u3400-\u9fff]/.test(r.o) ? L('Book', '原书') : /[ɑ-ʯⁿ⁰¹²³⁴⁵]/.test(r.o) ? L('Original IPA', '原书国际音标') : L('Original spelling', '原书写法'); }
   function body(r, h, big) {
-    const m = cur.mode, W = r.d.split(/\s+/), Z = r.gz ? r.gz.split(' ') : [], E = r.ge ? r.ge.split(' ') : [];
-    let s = `<p class="full">${m === 'tj' && h ? mark(r.d, h) : esc(r.d)}</p>`;
+    const S = h ? spans(r) : {d: [], z: [], e: []}, on = links(r).tk.map(([a, b]) => most(a, b, S.d)), W = r.d.split(/\s+/), Z = r.gz ? r.gz.split(' ') : [], E = r.ge ? r.ge.split(' ') : [];
+    let s = `<p class="full">${mark(r.d, S.d)}</p>`;
     if (r.o) s += `<p class="orig"><small>${origLabel(r)}</small>${esc(r.o)}</p>`;
     const g = zh || !E.length ? Z : E;
-    if (g.length && g.length === W.length) s += `<div class="gl">${W.map((w, i) => `<span><b>${esc(w.replace(/,$/, ''))}</b>${esc(g[i] === '_' ? '' : g[i].replace(/·/g, ' ')) || '&nbsp;'}</span>`).join('')}</div>`;
-    const tz = r.z && `<p class="tr" lang="zh-Hans" style="white-space:pre-line">${(m === 'zh' && h ? mark(r.z, h) : esc(r.z)).replace(/ \/ /g, '\n')}</p>`, te = r.e && `<p class="tr" lang="en" style="white-space:pre-line">${(m === 'en' && h ? mark(r.e, h) : esc(r.e)).replace(/ \/ /g, '\n')}</p>`;
+    if (g.length && g.length === W.length) s += `<div class="gl">${W.map((w, i) => `<span${on[i] ? ' class="on"' : ''}><b>${esc(w.replace(/,$/, ''))}</b>${esc(g[i] === '_' ? '' : g[i].replace(/·/g, ' ')) || '&nbsp;'}</span>`).join('')}</div>`;
+    const tz = r.z && `<p class="tr" lang="zh-Hans" style="white-space:pre-line">${mark(r.z, S.z).replace(/ \/ /g, '\n')}</p>`, te = r.e && `<p class="tr" lang="en" style="white-space:pre-line">${mark(r.e, S.e).replace(/ \/ /g, '\n')}</p>`;
     return s + (zh ? (tz || '') + (te || '') : (te || '') + (tz || ''));
   }
   function detail([r, h]) {
