@@ -1,6 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|kuov bav ruv sav||||头晕||50|315|1||||||
-e|nuov dev lir guof baif lir||||人晕厥亦晕厥||50|315|1||||||
-e|huiv jiv mef lav ongr kav taov liev rav lav||||飞机在晕厥上层飞||50|315|1||||||
+(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|huiv jiv mef lav ongr kav taov liev rav lav||||飞机在晕厥上层飞||50|315|1||||||
 e|env mef lav hxongr bav liev mef zer xief dav zer zer nar||||看这云头像有雨的样子||50|316|1||||||0..1.1;1.3.2.2;4..0.1;6.2.6.1;9.2.4.1~
 e|luof buf lav kav niev mef lav hxongr kiev kar||||过眼云烟||50|316|1||||||
 e|guof civ puv af sif qianf huaf naf buf tuv bov lav huv mer luf huof huof nier tir bor lar||||他读了不少新书,很有心得云云||50|316|1||||||0..0.1;1.4.5.2;7..4.1;8..3.1;9..1.1;15.3.12.2~
@@ -781,7 +779,7 @@ e|yanv ziv piev av liev dav xiv mor hxongf||||拔苗助长||50|368|1||||||5.4.2.
 e|guof kiuf ongr lar||||他住在哪儿？||50|368|1||||||0..0.1;2.2.2.1~
 e|naf pief paf liev||||住了一夜||50|368|1||||||0..2.1;1..3.1~
 e|zuv zuv bor||||站住||50|368|1||||||0.3.0.2~
-e|sar naf zef siv hxier guof guof anr gar sav bov luv||||一句话把他问住了||50|368|1||||||0..2.1;2..0.2;6..4.1;7.3.6.1~
+e|sar naf zef siv hxier guof guof anr gar sav bov luv||||一句话把他问住了||50|368|1||||||2..0.2;6..4.1;7.3.6.1~
 e|senr mor taf zif||||支持不住||50|368|1||||||
 e|guof ongr cuov niev cuov xief||||他有两栋住房||50|368|1||||||0..0.1;1..4.1;2..5.1~
 e|nuov yiuv ongr mar wor cuor xief||||寨上有六家住户||50|368|1||||||2..5.1;3..6.1~

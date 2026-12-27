@@ -93,7 +93,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 伴侣|afgof,afguof,afgov
 伴娘|zoxyexmax,zuovyevmav
 拌嘴|daxgox,davguov
-瓣|axpir,avpir
+瓣|axpir,avpir,hxaxpir
 帮办|daxxixmax,davxivmav
 帮厨|yerbanfmaxdaxxix,yerbanfmavdavxiv
 帮倒忙|sunxdaxxix,songvdavxiv
@@ -165,7 +165,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 闭塞|laxtaif,lavtaif
 蓖麻|rarkirsir,rarkiersir
 碧绿|xinfgax,xinfgav
-篦子|xiexzur,xievzur
+篦子|xiexzur,xievzur,xiexzuix
 壁虎|waxqir,wavqir
 壁画|hunxbaxkaxpux,hongvbavkavpuv
 臂膀|jiefsixpix,jiefsivpiev,jiefsivpev
@@ -1137,7 +1137,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 毁坏|defkaflafrix,defkaflavriv
 毁灭|huixxiexhoxmir,huivxievhuovmir
 毁损|rixsix,rivsiv
-会餐|pinrhorhar,pinrhuorhar,pinrhor
+会餐|pinrhorhar,pinrhuorhar,pinrhor,pienrhor
 会场|huifkaixzuf,huifkaivzuv
 会合|daxhox,davhuov
 会见|daxyir,davyir
@@ -2905,6 +2905,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 带；捎；邮寄|axdax,axdav,avdav
 顺带|axdax,avdav
 熟|axjiex,avjiev
+剩饭|axwux,hxaxwur
 冤枉|axhunxgaf,avhongvgaf
 多|axrix,axriv
 翻；绷脸；扭伤；传染|axrux,avruv,axrur
@@ -3015,7 +3016,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 不要脸|guftarhunf,guftarhongf
 洗脸水|gufwoxcer,gufwoxcex
 挂牵|guafqianx,guafqianv
-关心|guanxxinx,guanvxinv
+关心|guanxxinx,guanvxinv,gufxinx
 官司|guanxsix,guanvsiv
 （一）管|guanx,guanv
 秧鸡|guanrlanx,guanrlanv
@@ -3267,7 +3268,8 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 父子|bifbaxdier,bifbavdev,bifbavder
 小|bifbixkuix,bifbifkuiv,bifbivkuir
 毕业|bifniex,bifnief
-土话|bifzixsar,bifzivsar
+毕兹，土家|bifzix,bifjix
+土话|bifzixsar,bifzivsar,bifjixsar
 扁桶|bianxtunx,bianxtongr
 赢|biex,biev
 兵|binx,binv
@@ -3296,6 +3298,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 辣子|paxgux,pavguv
 叭沙叭沙|parsarparsar,parsaxparsax
 叭台叭台|partaixpartaix,partairpartair
+拨|par,paor
 汉语；汉话；汉语|pavsar,paxsar
 场|paox,paof
 泡|paox,paor,paof
@@ -3499,6 +3502,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 通知|tunxzix,tongvziv
 菌子|tunxsix,tongvsir,tongvsix
 动|tunr,tunv
+同学|tunrxiaor,tongrxior
 桐油|tunryiursersif,tongryoursersif,tongryoursersiv,tunryiursersix
 统|tunv,tongv
 开|tunf,tongf
@@ -3513,6 +3517,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 姓|jiaxkax,jiavkar
 嫁妆|jiafnianx,jiaflianr
 浇|jiaox,jiaov
+嚼|jiaor,yerjiaof
 （一）枝|jiex,jief
 过手|jieflaxkax,jieflavkav
 放工|jiefpox,jiefpov
@@ -3645,6 +3650,8 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 出息|cufxix,cufqix
 抽屉|cuixtir,cuivtir
 催|cuix,cuiv
+冲天楼，土家楼房|cunxtianxlur,congxtianxlour
+春天|cunxbanxtianx,cunxtianx
 重阳|cunryanr,congryanr
 手枪|cunfbif,congfbif
 （一）瓢|cex,cef
@@ -3805,10 +3812,11 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 像|daxzer,davzer
 一样|daxzer,davzer
 记着|defbov,diefbox
+烂的|defgavlav,diefdaxlax
 豆腐|devheiv,dievher,diexhev,dievhev,diexhex
 推豆腐|devheivbov,dievherbox
 不重视|defhovlavjiv,defhoflavjiv
-滚豆|dovbur,duovbur
+滚豆|dovbur,duovbur,doxbuflix
 尿|eivcer,evcex
 好吃|gafcav,gafcax
 一会儿|gavdongv,gavdongr
@@ -3936,6 +3944,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 搓|ror,ruor
 土|rov,ruov
 羊角|rovkev,rofkev
+小话|sarbiv,sarbixdiex
 丝布|saxcer,savcer
 鸭屎|savser,saxser
 不懂事|saftafxiv,sartafxiv
@@ -4163,6 +4172,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 属|niev,nier
 与|niev,lief
 魄力|rixdaixxir,rivdaivxir
+拈|anvkav,hxanxkax
 理|zanv,zanx
 菜油|caifyoursersif,caifyoursersiv,caifyiursersif
 菜子|caifzivbuflif,caifzivbufliv
@@ -4494,6 +4504,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 愚昧|qifqifhavtair,qifqivhavtaif
 口诀|goxloxjinx,guovluovjinv
 枯黄|yanxpaxgaxwanr,yanvpavgavwanr
+哭哭啼啼|zifzifbafhxiev,jifjixbafhxex
 迈|afzaf,afzav
 狂笑|seflaxhunxlaxnex,seflavhongvlavniev
 傀儡|kartirkuflif,kartivkuvliv
@@ -4735,6 +4746,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 掌舵|duofzav,dofzav
 丈人|karkier,karker
 枝条|afjiefsuafsuaf,afjievsuarsuav
+只|xivsiur,xixsouf
 趾骨|jirmirtivluvgav,jirmirtivluvgar
 窒息|sifsivartartif,sifsivartartiv
 种|nievnav,nievnar
@@ -4763,6 +4775,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 毒|dur,duf
 端饭|zivdivdiv,zirdixdir
 公狗|havleravbar,haflievaxbar,havlieravbax
+光溜溜|birlanvkuir,birlianxkuir
 回去|songvkovlur,sunvkoxlur
 嫁（出嫁）|covzuf,coxzux
 剪子|jianvjianv,jianvjianx
@@ -4776,6 +4789,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 流泪|bevcevdor,biercevdor
 骂人|lovlor,loxlor
 忙|huanvzanv,huanxzanx
+每年|lavlongvheivler,laxlongrhexlier
 米饭|sivlivzir,sixlixzir
 苗|yanvziv,yanvzix
 嗯|ngenr,ngenf
@@ -4789,6 +4803,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 树梢|karmongrdianvdianv,karmunrdianxdianx
 送东西|yerlef,yerlief
 天上|mefgar,miergav
+天天|lavnievhenvler,laxnierhexlier
 铜钱|tongrqianr,dongrqianr
 蜗牛|enfqivlavtevper,enfqivlaxtevper
 蜈蚣|wurgongrcongr,wurgunxcunr
@@ -4836,6 +4851,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 饱|mierjiaof,mierjiaox
 相吻|daxkuxruv,daxkufruv
 摆、放|poxbor,poxbox
+亮堂堂的|lianrtanxtanxnier,lianxtanrtanr
 屁|sercif,sercix
 板栗|sufsivbufliv,sufxixbuflix
 豆（黄豆）|qifbuv,qifbux
@@ -4866,14 +4882,25 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 稳重|jinxjinxzirzir,jienxjienxzirzir
 感到孤独、无话说；孤独寂寞、无话说|murgarmursar,murgaxmursar
 到处都是|mefhaxwuxrax,miefhaxwuxrax
+掰开|pixqir,bixqir
 合伙|cexhuox,cexhox
 远处的人|laxhxexcaoxsox,laxhxercaorsox
+姐姐|hxafdax,hxaftax
 阴处|meflaix,mieflaix
 肩膀|befsixkex,piefsixkex
+为什么|qianflair,qiaflair
+声音|hxafrex,hxafzex
 婆婆|hxaxmax,hxaxmar
+乱七八糟|wuxtongrkaxxir,muxtongxkarxir
 牛屎虫|hxaofsertiexper,hxaofsertiexpier
 喊天叫地|mefongrgenxtianx,miefongrgenxtianx
 硬硬的|kixqirlaxcax,kixqirlaxcar,kixjixlaxcax
+虫虫|diexqirdiexpier,tiexqirtiexper
+肠子|mierbiflax,merbiflax
+晚上|lanrcaixmor,lanrcaix
+开口|kaixkoux,kiaxkoux
+参差不齐|biexzongxbiextar,biexzongxbiextarlair
+哭嫁|zoxsarjif,zoxsar
 蒿子|kirxix,kivxix
 切菜|haxcevsov,haxcexsox
 树根|karmongrjiflav,karmongrjixlax
@@ -5042,7 +5069,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 刚才|muxmor,mufmor
 高兴|lixsix,livsiv
 告状|tax,tav
-哥哥|arkox,arkov,afkov
+哥哥|arkox,arkov,afkov,hxarkox
 工作|sarrix,sarriv
 狗|havlier,havler,hafliev
 购买|pux,puv
@@ -5766,7 +5793,7 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 我们|angfnix,anfniv,anfnif,anfnix
 孩子|baix,baiv
 掉、掉落|bivlier,bivler
-土家族|bifzixkar,bifzivkar
+土家族|bifzixkar,bifzivkar,bifjixkar
 孩子|boxlir,bovlir
 右边|buxjiex,buvjier
 纸|cixkextax,civkeivtar,cixkextar
@@ -5809,13 +5836,13 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 胸膛|lixkoxcunx,lifkovcongv,lixkoxcongr
 中间、中心|loflix,lorliv,lofliv
 尸体|luovseftux,lovseftuv
-去年|longxdongxbair,longrdongvbair,longvdongvbaiv,longvdongvbair,nongxdongxbair
+去年|longxdongxbair,longrdongvbair,longvdongvbaiv,longvdongvbair,nongxdongxbair,longrduxbair
 大麦|longxmongv,longvmongv
 吐痰|longxserpif,longvserpif
 骑马|mavjiv,mavjix
 乳房|mangrper,manrpier,manrper
 兔子|maortaof,maoftaov,maortaov
-云|meflaxongr,meflafongr,meflavunr,mieflaxongr
+云|meflaxongr,meflafongr,meflavunr,mieflaxongr,merlaxsongr
 梦|murzir,murjir
 玩笑 / 调侃|niexcir,nievcir
 婶婶|niexyexarniex,nieryevarniex
@@ -6210,4 +6237,14 @@ window.CORPUS_VARIANTS=String.raw`哀悼|pofgafrix,pofgafriv
 年轻的|niafqinx,nianrqinx
 稻草|daofcaox,laofcaox
 镰刀|liardaor,liaordaor
-银行（指存钱的地方）|ninrhanr,ienfhanr`;
+银行（指存钱的地方）|ninrhanr,ienfhanr
+母亲|arniex,hxarniex
+父亲|arbax,hxarbax
+新的（那个）|afxix,hxafxix
+学生|xifsenx,xiaofsenx
+夹起（用筷子夹食物）|anxkax,hxanxkar
+文化|wengrhuaf,wenrhuaf
+好好地|cairmox,carmox
+醒来|niefsix,niefxix
+劈柴刀|suxkux,soxkux
+经常|jinxdor,jinxdair`;

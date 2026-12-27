@@ -1,6 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|par puv jir sor nif lanr qiv cair gof jir tor lianv dir|pʰa²¹ pʰu⁵³ tɕi²¹ so²¹ ȵi³⁵ lan²¹ tɕʰi⁵³ tsʰai²¹ ko³⁵ tɕi²¹ tʰo²¹ lian⁵³ ti²¹|||爷爷脚冷,你晚上把他脚沤热一下||48|87|25||||||2..2.1;3..3.1;4..5.1;5.3.6.2;8..9.1;9..10.1;11..13.1;12..14.1~
-e|ngaf nier cor xiev nief zov jir tar lar bov lar|ŋa³⁵ ȵie²¹ tsʰo²¹ ɕe⁵³ ȵie³⁵ tso⁵³ tɕi²¹ tʰa²¹ la²¹ po⁵³ la²¹|||我的鞋子放在床下面||48|87|25||||||0..0.1;1..1.1;2.2.2.1;6.2.7.2~
-e|gof jir tir kev gar hav cix civ af div xir|ko³⁵ tɕi²¹ tʰi²¹ kʰe⁵³ ka²¹ xa⁵³ tsʰi⁵⁵ tsʰi⁵³ a³⁵ ti⁵³ ɕi²¹|||他能在膝盖上(把纸放在膝盖上)写字||48|87|25||||||0..0.1;6.3.15.2~
+(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|gof jir tir kev gar hav cix civ af div xir|ko³⁵ tɕi²¹ tʰi²¹ kʰe⁵³ ka²¹ xa⁵³ tsʰi⁵⁵ tsʰi⁵³ a³⁵ ti⁵³ ɕi²¹|||他能在膝盖上(把纸放在膝盖上)写字||48|87|25||||||0..0.1;6.3.15.2~
 e|laf jiv nier jir tir kov xiv xir taif|la³⁵ tɕi⁵³ ȵie²¹ tɕi²¹ tʰi²¹ kʰo⁵³ ɕi⁵³ ɕi²¹ tʰai³⁵|||麂子的蹄子很锋利||48|87|25||||||0.2.0.2;6..6.2~
 e|ngaf lar tev par puv bov jir tor|ŋa³⁵ la²¹ tʰe⁵³ pʰa²¹ pʰu⁵³ po⁵³ tɕi²¹ tʰo²¹|||把爷爷的脚弄热||48|88|25||||||6..4.1~
 e|nif nier jir tongr gar hav lav gar pir laor|ȵi³⁵ ȵie²¹ tɕi²¹ tʰoŋ²¹ ka²¹ xa⁵³ la⁵³ ka²¹ pʰi²¹ lau²¹|||你的脚跟开了皲裂||48|88|25||||||0..0.1;1..1.1;2..2.1;3..3.1;6.2.6.2~
@@ -916,7 +914,7 @@ e|nif ngaf bor sar gav zev lir|ȵi³⁵ ŋa³⁵ po²¹ sa²¹ ka⁵³ tse⁵³ 
 e|mef mer, laiv ngaf nif niv mor sef lav hur|me³⁵ me²¹, lai⁵³ ŋa³⁵ ȵi³⁵ ȵi⁵³ mo²¹ se³⁵ la⁵³ xu²¹|||哎呀!我今天找你找得死去活来||48|164|25||||||0.2.0.2;2..4.2;3..3.1;4..7.1;5..8.1~
 e|ngaf nier nif kox ar bax, ngaf nif qianf dev def bov lar|ŋa³⁵ ȵie²¹ ȵi³⁵ kʰo⁵⁵ a²¹ pa⁵⁵, ŋa³⁵ ȵi³⁵ tɕʰan³⁵ te⁵³ te³⁵ po⁵³ la²¹|||我的好姑父,我时刻记住你啦!哭嫁歌||48|164|25||||||0..0.1;1..1.1;6..6.1;7..11.1;10..9.2~
 e|ngaf nier nif kox ar niev, sef ngaf qiv mor yif zav or tuv tuf ler tar ler|ŋa³⁵ ȵie²¹ ȵi³⁵ kʰo⁵⁵ a²¹ ȵie⁵³, se³⁵ ŋa³⁵ tɕʰi⁵³ mo²¹ i³⁵ tsa⁵³ o²¹ tʰu⁵³ tʰu³⁵ le²¹ tʰa²¹ le²¹|||我的姑姑呀,你们怎么不把我往天坑里倒啊。哭嫁歌||48|164|25||||||0..0.1;1..1.1;2.4.2.2;6..6.2;7..12.1;8.2.8.2;12.2.16.1;14..17.1~
-e|nif ongr bor lor ngaf nif bor ar cev tuif|ȵi³⁵ oŋ²¹ po²¹ lo²¹ ŋa³⁵ ȵi³⁵ po²¹ a²¹ tsʰe⁵³ tʰui³⁵|||你请坐,我给你去倒茶||48|164|25||||||0.4.0.3;4..4.1;5..6.1~
+e|nif ongr bor lor ngaf nif bor ar cev tuif|ȵi³⁵ oŋ²¹ po²¹ lo²¹ ŋa³⁵ ȵi³⁵ po²¹ a²¹ tsʰe⁵³ tʰui³⁵|||你请坐,我给你去倒茶||48|164|25||||||0.4.0.3;4..4.1;5..6.1;9..8.1~
 e|nif ongr ler, ngaf eif hur|ȵi³⁵ oŋ²¹ le²¹, ŋa³⁵ ei³⁵ xu²¹|||你慢坐,我去了||48|164|25||||||0..0.1;1..2.1;2..1.1;3..4.1~
 e|dev biv ar sar gar nif ruv gav longv xief|te⁵³ pi⁵³ a²¹ sa²¹ ka²¹ ȵi³⁵ ʑu⁵³ ka⁵³ loŋ⁵³ ɕe³⁵|||对门岩坎上有几只寒鸡||48|164|25||||||2.2.2.2;7..6.1;8..7.1~
 e|anf niav hur ser siv haif|an³⁵ ȵia⁵³ xu²¹ se²¹ si⁵³ xai³⁵|||我们俩打油||48|165|25||||||0..0.2~
@@ -1869,7 +1867,7 @@ e|anf puf wuf kav bir laov tir|an³⁵ pʰu³⁵ u³⁵ kʰa⁵³ pi²¹ lau⁵�
 e|gaif lav wuf lav dav zer eif tav tir|kai³⁵ la⁵³ u³⁵ la⁵³ ta⁵³ tse²¹ ei³⁵ tʰa⁵³ tʰi²¹|||这路像牛路不好走||48|243|25||||||0..0.1;1..1.1;2..3.1;3..4.1;4.2.2.1;6..7.1~
 e|gaif kar ganr guv der wuf lanf kuv riv caf|kai³⁵ kʰa²¹ kan²¹ ku⁵³ te²¹ u³⁵ lan³⁵ kʰu⁵³ ʑi⁵³ tsʰa³⁵|||这根柴弯弯的好做牛枷档||48|243|25||||||0..0.1;1..2.1;2.3.3.3;5.3.8.3;8..7.1;9..6.1~
 e|gof wuf luv gar hor bor lov har|ko³⁵ u³⁵ lu⁵³ ka²¹ xo²¹ po²¹ lo⁵³ xa²¹|||他拿牛骨头打人||48|243|25||||||0..0.1;1.3.2.3;4..1.1;6..6.1;7..5.1~
-e|anf wuf nir gar bif biv longv liaor|an³⁵ u³⁵ ȵi²¹ ka²¹ pi³⁵ pi⁵³ loŋ⁵³ liau²¹|||我家的母牛生了牛崽||48|243|25||||||1.3.3.2;4.2.8.1~
+e|anf wuf nir gar bif biv longv liaor|an³⁵ u³⁵ ȵi²¹ ka²¹ pi³⁵ pi⁵³ loŋ⁵³ liau²¹|||我家的母牛生了牛崽||48|243|25||||||1.3.3.2~
 e|hanv zov gar siv nir gar wur nier wur nier, laov buf dov|xan⁵³ tso⁵³ ka²¹ si⁵³ ȵi²¹ ka²¹ u²¹ ȵie²¹ u²¹ ȵie²¹, lau⁵³ pu³⁵ to⁵³|||火铺上蚂蚁成群结队的很多很多,要杀除一下||48|243|25||||||0.3.0.3;6.4.5.4;10..18.2;11..16.1;12..15.1~
 e|gof sov tir wuf qiv qiv liaor lov taof|ko³⁵ so⁵³ tʰi²¹ u³⁵ tɕʰi⁵³ tɕʰi⁵³ liau²¹ lo⁵³ tʰau³⁵|||他浑身都冰冷的了已经死了||48|243|25||||||0..0.1;1.2.1.2;3.3.4.2~
 e|wuf ser tev per lav kuv wuf ser rof lav|u³⁵ se²¹ tʰe⁵³ pʰe²¹ la⁵³ kʰu⁵³ u³⁵ se²¹ ʑo³⁵ la⁵³|||牛屎虫在滚牛屎||48|244|25||||||6..5.1;7..6.1~
@@ -6997,4 +6995,6 @@ e|nuov lianv por||||两拨人||50|80|1||||||1..0.1~
 e|sur ar||||拨刺||50|80|1||||||
 e|sif huiv xiaov huaf zaf qiv rir||||拨弄是非||50|80|1||||||4.3.0.2~
 e|guof kar zur bif huor lier miv tanr wof tuf bur cif paor||||他用小棍拨弄火盆里的炭||50|80|1||||||0..0.1;1.2.3.1;3..2.1;4.2.1.1;6..6.1;8.2.8.1;12..4.2~
-e|pof longf bav bav||||大饽饽||50|80|1||||||0.2.1.2~`);
+e|pof longf bav bav||||大饽饽||50|80|1||||||0.2.1.2~
+e|buv pov zuv||||船泊港||50|80|1||||||0..0.1~
+e|taf mongv lav gar qiv sir||||勃然而起||50|80|1||||||0.4.0.2~`);

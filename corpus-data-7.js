@@ -1,6 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|buv pov zuv||||船泊港||50|80|1||||||0..0.1~
-e|taf mongv lav gar qiv sir||||勃然而起||50|80|1||||||0.4.0.2~
-e|siv ziv mor tuov liv luov||||狮子搏兔||50|81|1||||||0..0.1;1..1.1~
+(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|siv ziv mor tuov liv luov||||狮子搏兔||50|81|1||||||0..0.1;1..1.1~
 e|mef qif rif riv||||脉搏||50|81|1||||||
 e|av ruv taf||||反驳||50|81|1||||||
 e|huav ziv huav tav||||斑驳||50|81|1||||||
@@ -3946,7 +3944,7 @@ e|tuv xif nanf banf zaf qiv ngaof||||念不惯而绕嘴||50|82|1||||||4.3.4.2~
 e|sar jianf||||惹事||50|82|1||||||0..1.1;1..0.1~
 e|env bor lir pir qif civ duv xif lanf||||这孩子脾气大,不好惹||50|82|1||||||0..0.1;3..3.1;4..4.1;5..5.1~
 e|nuov bor luof buf siuv cir||||惹人注意||50|82|1||||||
-e|sar naf zef gaov mor huf niv duov hav hav hav mor niev||||一句话把大家惹得哈哈大笑||50|82|1||||||0..2.1;2..0.2;5.2.4.2;12..10.2~
+e|sar naf zef gaov mor huf niv duov hav hav hav mor niev||||一句话把大家惹得哈哈大笑||50|82|1||||||2..0.2;5.2.4.2;12..10.2~
 e|cer saf giv||||热水||50|82|1||||||0..1.1~
 e|zir luov huor huif bov lav niev||||饭还热||50|82|1||||||0..0.1;1.3.2.1~
 e|saf giv saf saiv zuv gaf daov huv||||(趁)热时吃得了||50|82|1||||||0.4.3.1;5..5.1~
@@ -6997,4 +6995,6 @@ e|yef genf gir||||越来越热||50|315|1||||||
 e|env gav niev aiv yav gir niev||||这几天越发热些||50|315|1||||||0..0.1;3.2.3.2~
 e|gaov gav car kuv zav lav kav||||越过高山||50|315|1||||||3.2.3.1~
 e|wenr jianf bav||||阅文件||50|315|1||||||0..1.1;1..2.1~
-e|wenr jianf bav bor tuv||||阅读文件||50|315|1||||||0..2.1;1..3.1;2..0.1;4..1.1~`);
+e|wenr jianf bav bor tuv||||阅读文件||50|315|1||||||0..2.1;1..3.1;2..0.1;4..1.1~
+e|kuov bav ruv sav||||头晕||50|315|1||||||
+e|nuov dev lir guof baif lir||||人晕厥亦晕厥||50|315|1||||||`);
