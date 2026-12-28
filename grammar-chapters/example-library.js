@@ -5,8 +5,11 @@
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const punct = w => w.replace(/^[^\p{L}ʔʕ]+|[^\p{L}\p{N}\p{M}⁰-⁹¹²³]+$/gu, "");
 
-  function item(x) {
-    const z = zh(), row = el("div", "xm"), neg = new Set(x.n), dq = new Set(x.w);
+  // The words to mark depend on the list: a sentence may show "not" in one list and "go" in another.
+  const focus = (x, types) => Array.isArray(x.n) ? x.n : x.n[(types.find(t => x.t.includes(t)) || "").split(".")[0]] || Object.values(x.n)[0];
+
+  function item(x, types) {
+    const z = zh(), row = el("div", "xm"), neg = new Set(focus(x, types)), dq = new Set(x.w);
     if (x.a) { const b = el("button", "pl", "▶"); b.type = "button"; b.dataset.a = x.a; b.setAttribute("aria-label", z ? "播放" : "Play"); row.append(b); }
     if (x.g) {
       const il = el("div", "il");
@@ -59,7 +62,7 @@
       input.oninput = () => { st.q = input.value.trim(); st.shown = step; st.place = -1; fill(box); };
     }
     const typing = input && document.activeElement === input;
-    out.replaceChildren(...(input ? [input] : []), bar, ...list.slice(0, st.shown).map(item));
+    out.replaceChildren(...(input ? [input] : []), bar, ...list.slice(0, st.shown).map(x => item(x, types)));
     if (typing) input.focus();
     if (list.length > st.shown) {
       const b = el("button", "next", zh() ? `再列 ${Math.min(step, list.length - st.shown)} 条（还有 ${list.length - st.shown} 条）` : `Show ${Math.min(step, list.length - st.shown)} more (${list.length - st.shown} left)`);

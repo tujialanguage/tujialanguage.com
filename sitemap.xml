@@ -62,11 +62,6 @@
 </url>
 
 <url>
-<loc>https://tujialanguage.com/grammar-chapters/noun-phrases.html</loc>
-<priority>0.7</priority>
-</url>
-
-<url>
 <loc>https://tujialanguage.com/grammar-chapters/case-markers.html</loc>
 <priority>0.7</priority>
 </url>
@@ -77,7 +72,12 @@
 </url>
 
 <url>
-<loc>https://tujialanguage.com/grammar-chapters/direction-modality.html</loc>
+<loc>https://tujialanguage.com/grammar-chapters/direction.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/modality.html</loc>
 <priority>0.7</priority>
 </url>
 
@@ -93,6 +93,21 @@
 
 <url>
 <loc>https://tujialanguage.com/grammar-chapters/word-order.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/noun-phrases.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/verb-phrases.html</loc>
+<priority>0.7</priority>
+</url>
+
+<url>
+<loc>https://tujialanguage.com/grammar-chapters/negative-sentences.html</loc>
 <priority>0.7</priority>
 </url>
 
@@ -1805,7 +1820,6 @@
 <url><loc>https://tujialanguage.com/dictionary/axdix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/axgar/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/axhongx/</loc></url>
-<url><loc>https://tujialanguage.com/dictionary/axhunx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/axjiex/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/axkoux/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/axliex/</loc></url>
@@ -2049,7 +2063,7 @@
 <url><loc>https://tujialanguage.com/dictionary/garhaf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/gav/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/gax/</loc></url>
-<url><loc>https://tujialanguage.com/dictionary/gaxgunx/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/gaxgongx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/geix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/ger/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/gercif/</loc></url>
@@ -2161,6 +2175,7 @@
 <url><loc>https://tujialanguage.com/dictionary/hxiif/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/hxir/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/hxix/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/hxongx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/hxuef/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/jiaf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/jiafmex/</loc></url>
@@ -2230,8 +2245,8 @@
 <url><loc>https://tujialanguage.com/dictionary/karkor/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/karmongr/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/karmongrtafpav/</loc></url>
-<url><loc>https://tujialanguage.com/dictionary/karmunr/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/karsongr/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/kartongf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/kartongr/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/karxier/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/karzur/</loc></url>
@@ -2346,6 +2361,7 @@
 <url><loc>https://tujialanguage.com/dictionary/leiv/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lenf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lenfsaix/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/lerpongf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lianx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/liaxganx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lief/</loc></url>
@@ -2364,6 +2380,7 @@
 <url><loc>https://tujialanguage.com/dictionary/liux/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/liv/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lix/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/lixkoxcongx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lixkoxlof/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lixkuoxlix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/lixlir/</loc></url>
@@ -2383,6 +2400,7 @@
 <url><loc>https://tujialanguage.com/dictionary/longx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/longxdongxbair/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/longxdongxbaix/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/longxgux/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/longxkoxlix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/longxser/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/longxtongx/</loc></url>
@@ -2522,6 +2540,7 @@
 <url><loc>https://tujialanguage.com/dictionary/nix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/nixbix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/nixbux/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/nongx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/ongf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/ongr/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/ongx/</loc></url>
@@ -2655,7 +2674,9 @@
 <url><loc>https://tujialanguage.com/dictionary/riv/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/rix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/rof/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/rongf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/rongv/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/rongx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/ruanf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/ruanxguxlixmarmax/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/rur/</loc></url>
@@ -2696,6 +2717,7 @@
 <url><loc>https://tujialanguage.com/dictionary/sercif/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/sergurlix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/serkex/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/serper/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/sersif/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/serzor/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/sex/</loc></url>
@@ -2745,11 +2767,13 @@
 <url><loc>https://tujialanguage.com/dictionary/soflif/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/soflix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/songf/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/songfgaf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/songfgax/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/songr/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/songx/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/songxkox/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/songxkuox/</loc></url>
+<url><loc>https://tujialanguage.com/dictionary/songxtur/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/souf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/sourdaf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/soux/</loc></url>
@@ -2771,7 +2795,6 @@
 <url><loc>https://tujialanguage.com/dictionary/sufsuxzif/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/sufxixbuflix/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/suif/</loc></url>
-<url><loc>https://tujialanguage.com/dictionary/sunf/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/suovtir/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/suox/</loc></url>
 <url><loc>https://tujialanguage.com/dictionary/suoxcer/</loc></url>

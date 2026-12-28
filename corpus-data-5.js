@@ -1,12 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|xivcerhor cexzix tongx liex divgar hxif niex aix lav bifkuix anf gox lur liaor|ɕi⁵³tsʰɤ²¹xo²¹ tsʰɤ⁵⁵tsɿ⁵⁵ tʰũ⁵⁵ liɛ⁵⁵ ti⁵³ka²¹ ɣɨ³⁵ niɛ⁵⁵ ai⁵⁵ la⁵³ pi³⁵kʰuei⁵⁵ ã³⁵ ko⁵⁵ lu²¹ liau²¹|||洗车河通车后，我们把以前走的那条小路卖了||38|104|3||||||0..0.3;4..11.1;5..12.1;7..14.1;8..17.1;9..16.1;10..7.2;12..18.1~
-e|baixdiex sar cairmof rur tax, ngaf yerrix dox laxmuf liaox|pai⁵⁵tiɛ⁵⁵ sa²¹ tsʰai²¹mo³⁵ zu²¹ tʰa⁵⁵, ŋa³⁵ jiɛ²¹zɿ⁵⁵ to⁵⁵ la⁵⁵mu³⁵ liau⁵⁵|||孩子不好好听话，我做工夫都找不到路了||38|104|3||||||2..3.2;3..5.1;5..8.1;6..9.2;7..12.1;8..13.4~
-e|ngaf ger gafcix xief, tuanr nif dor laxniix|ŋa³⁵ kɤ²¹ ka³⁵tsʰɿ⁵⁵ ɕiɛ³⁵, tʰuã²¹ ni³⁵ to²¹ la⁵⁵niɪ⁵⁵|||我这里有吃的，钱你自己去找门路||38|104|3||||||0..0.1;1..1.2;2..4.2;4..7.1;5..8.1;6..9.2~
-e|nif qivmor gox dux mor zix liaox zarzaxhuax laxtaiflaxnix|ni³⁵ tɕʰi⁵³mo²¹ ko⁵⁵ tu⁵⁵ mo²¹ tsɿ⁵⁵ liau⁵⁵ tsa²¹tsa⁵⁵xua⁵⁵ la⁵⁵tʰai³⁵la⁵⁵ni⁵⁵|||你怎么把她逗哭了？真的是没事找事||38|104|3||||||0..0.1;1..1.2;8..12.4~
-e|dox banfyexlanrganr yex liaox, anf laxnixzovtaof|to⁵⁵ pã³⁵jiɛ⁵⁵lã²¹kã²¹ jiɛ⁵⁵ liau⁵⁵, ã³⁵ la⁵⁵ni⁵⁵tso⁵³tʰaiu³⁵|||都走到半路上了，我们迷路了||38|104|3||||||0..0.1;1..3.3;2..2.1;4..8.2~
-e|ngaf bex huafcaix xir dief lax, lafnixzovtaif|ŋa³⁵ pɤ⁵⁵ xua³⁵tsʰai⁵⁵ ɕi²¹ tiɛ³⁵ la⁵⁵, la³⁵ni⁵⁵tso⁵³tʰai³⁵|||我也想发财，（但）找不到门路||38|104|3||||||0..0.1;1..1.1;2..3.2;4..2.1~
-e|kanrkux jinfkix laxbiflaxsaix, pirhair daf box hxif tix|kʰã²¹kʰu⁵⁵ tɕĩ³⁵kʰɨ⁵⁵ la⁵⁵pi³⁵la⁵⁵sai⁵⁵, pʰi²¹xai²¹ ta³⁵ po⁵⁵ ɣɨ³⁵ tʰi⁵⁵|||山里全是小里小路，穿皮鞋不能走||38|105|3||||||0..0.2;2..6.2;3..10.2;4..9.1;6..14.1;7..12.2~
-e|gev lir aix yerhxefmav nier laxbiflaxsaix qianf jiaof|kɤ⁵³ li²¹ ai⁵⁵ jiɛ²¹ɣɤ³⁵ma⁵³ niɛ²¹ la⁵⁵pi³⁵la⁵⁵sai⁵⁵ tɕʰiã³⁵ tɕiɛu³⁵|||他们说已有了一点儿那小偷的线里线索||38|105|3||||||0..0.2;1..2.1;2..9.1;3..10.2;5..15.2;6..6.2~
-e|anf ger qiex rix dox laxtaif, tuanr nix koxkix|ã³⁵ kɤ²¹ tɕʰiɛ⁵⁵ zɿ⁵⁵ to⁵⁵ la⁵⁵tʰai³⁵, tʰuã²¹ ni⁵⁵ kʰo⁵⁵kʰɨ⁵⁵|||我们这里做什么都没有门路，钱难找||38|105|3||||||0..0.2;1..2.2;2..5.2;3..4.1;4..7.1;5..8.4;6..13.1;7..15.1;8..14.1~
+(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|anf ger qiex rix dox laxtaif, tuanr nix koxkix|ã³⁵ kɤ²¹ tɕʰiɛ⁵⁵ zɿ⁵⁵ to⁵⁵ la⁵⁵tʰai³⁵, tʰuã²¹ ni⁵⁵ kʰo⁵⁵kʰɨ⁵⁵|||我们这里做什么都没有门路，钱难找||38|105|3||||||0..0.2;1..2.2;2..5.2;3..4.1;4..7.1;5..8.4;6..13.1;7..15.1;8..14.1~
 e|mefzer civ xir henv liaox, sanv tuv bor dox laxtaif|mɤ³⁵tsɤ²¹ tsʰɿ⁵³ ɕi²¹ xẽ⁵³ liau⁵⁵, sã⁵³ tʰu⁵³ po²¹ to⁵⁵ la⁵⁵tʰai³⁵|||雨太大了，打伞都没有用||38|105|3||||||0..0.1;1..2.1;5..6.1;6..5.1;8..7.1~
 e|nif hxenf laxtaif, cer yif tiaox dox kex hixcex|ni³⁵ ɣẽ³⁵ la⁵⁵tʰai³⁵, tsʰɤ²¹ ji³⁵ tʰiau⁵⁵ to⁵⁵ kʰɤ⁵⁵ xɨ⁵⁵tsʰɤ⁵⁵|||你实在是没有用，一担水都挑不起||38|105|3||||||0..0.1;3..10.1;6..11.1;7..12.1;8..13.2~
 e|lax lax niex jiev lier|la⁵⁵ la⁵⁵ niɛ⁵⁵ tɕiɛ⁵³ liɛ²¹|||赶了一天路||38|105|3||||||0..4.1;1..2.1;2..3.1;3..0.1~
@@ -53,12 +45,12 @@ e|partair laxdir, qierbif jioux bievlir mor pir liaor|pʰa²¹tʰai²¹ la⁵⁵
 e|lafdongx bav|la³⁵tũ⁵⁵ pa⁵³|||看一下||38|107|3||||||0..1.2;1..0.1~
 e|lafdongx hiv|la³⁵tũ⁵⁵ xɨ⁵³|||休息一下||38|107|3||||||0..2.2;1..0.2~
 e|anf cuv lafdongx ongr xief|ã³⁵ tsʰu⁵³ la³⁵tũ⁵⁵ wũ²¹ ɕiɛ³⁵|||到我家坐一下来||38|107|3||||||2..4.2;3..3.1~
-e|aix laftux mefzer yif paox zer liex lafdongxliex ongr diuf|ai⁵⁵ la³⁵tʰu⁵⁵ mɤ³⁵tsɤ²¹ ji³⁵ pʰau⁵⁵ tsɤ²¹ liɛ⁵⁵ la³⁵tũ⁵⁵liɛ⁵⁵ wũ²¹ tiu³⁵|||那南瓜下了一场雨后一下就长起来了||38|108|3||||||0..0.1;1..1.2;2..7.1;3..5.1;4..6.1;9..14.2~
-e|mefzer lafdongxliex taof|mɤ³⁵tsɤ²¹ la³⁵tũ⁵⁵liɛ⁵⁵ tʰaiu³⁵|||雨一下就没有了||38|108|3||||||0..0.1;2..4.3~
-e|gaif cexzix loxlioux tenr daf, lafdongxliex jirsouv yex niex xix|kai³⁵ tsʰɤ⁵⁵tsɿ⁵⁵ lo⁵⁵liou⁵⁵ tʰẽ²¹ ta³⁵, la³⁵tũ⁵⁵liɛ⁵⁵ tɕi²¹sou⁵³ jiɛ⁵⁵ niɛ⁵⁵ ɕi⁵⁵|||这车子中间没停，是一下到吉首的||38|108|3||||||0..0.1;1..1.2;4..5.1;6..12.2;7..11.1~
-e|ngaf youfaoryanf tux box dax, lafdongxliex xiaovxiaor tux box xix|ŋa³⁵ jiou³⁵au²¹jiã³⁵ tʰu⁵⁵ po⁵⁵ ta⁵⁵, la³⁵tũ⁵⁵liɛ⁵⁵ ɕiau⁵³ɕiau²¹ tʰu⁵⁵ po⁵⁵ ɕi⁵⁵|||我没有读过幼儿园，是一下读小学的||38|108|3||||||0..0.1;2..3.1;4..1.2;7..12.1~
-e|gof gox yer lafdongxliex gaf jix liaox|ko³⁵ ko⁵⁵ jiɛ²¹ la³⁵tũ⁵⁵liɛ⁵⁵ ka³⁵ tɕi⁵⁵ liau⁵⁵|||他把饭一下吃光了||38|108|3||||||0..0.1;4..5.1~
-e|gaif haxcex nif lafdongxliex hor lier, ngax bor ar taxdour|kai³⁵ xa⁵⁵tsʰɤ⁵⁵ ni³⁵ la³⁵tũ⁵⁵liɛ⁵⁵ xo²¹ liɛ²¹, ŋa⁵⁵ po²¹ a²¹ tʰa⁵⁵tou²¹|||这些菜你一下拿去，不要给我留了||38|108|3||||||0..0.2;1..2.1;2..3.1;4..6.1;6..12.1~
+e|aix laftux mefzer yif paox zer liex lafdongxliex ongr diuf|ai⁵⁵ la³⁵tʰu⁵⁵ mɤ³⁵tsɤ²¹ ji³⁵ pʰau⁵⁵ tsɤ²¹ liɛ⁵⁵ la³⁵tũ⁵⁵liɛ⁵⁵ wũ²¹ tiu³⁵|||那南瓜下了一场雨后一下就长起来了||38|108|3||||||0..0.1;1..1.2;2..7.1;3..5.1;4..6.1;7..9.2;9..14.2~
+e|mefzer lafdongxliex taof|mɤ³⁵tsɤ²¹ la³⁵tũ⁵⁵liɛ⁵⁵ tʰaiu³⁵|||雨一下就没有了||38|108|3||||||0..0.1;1..1.2;2..4.3~
+e|gaif cexzix loxlioux tenr daf, lafdongxliex jirsouv yex niex xix|kai³⁵ tsʰɤ⁵⁵tsɿ⁵⁵ lo⁵⁵liou⁵⁵ tʰẽ²¹ ta³⁵, la³⁵tũ⁵⁵liɛ⁵⁵ tɕi²¹sou⁵³ jiɛ⁵⁵ niɛ⁵⁵ ɕi⁵⁵|||这车子中间没停，是一下到吉首的||38|108|3||||||0..0.1;1..1.2;4..5.1;5..9.2;6..12.2;7..11.1~
+e|ngaf youfaoryanf tux box dax, lafdongxliex xiaovxiaor tux box xix|ŋa³⁵ jiou³⁵au²¹jiã³⁵ tʰu⁵⁵ po⁵⁵ ta⁵⁵, la³⁵tũ⁵⁵liɛ⁵⁵ ɕiau⁵³ɕiau²¹ tʰu⁵⁵ po⁵⁵ ɕi⁵⁵|||我没有读过幼儿园，是一下读小学的||38|108|3||||||0..0.1;2..3.1;4..1.2;5..10.2;7..12.1~
+e|gof gox yer lafdongxliex gaf jix liaox|ko³⁵ ko⁵⁵ jiɛ²¹ la³⁵tũ⁵⁵liɛ⁵⁵ ka³⁵ tɕi⁵⁵ liau⁵⁵|||他把饭一下吃光了||38|108|3||||||0..0.1;3..3.2;4..5.1~
+e|gaif haxcex nif lafdongxliex hor lier, ngax bor ar taxdour|kai³⁵ xa⁵⁵tsʰɤ⁵⁵ ni³⁵ la³⁵tũ⁵⁵liɛ⁵⁵ xo²¹ liɛ²¹, ŋa⁵⁵ po²¹ a²¹ tʰa⁵⁵tou²¹|||这些菜你一下拿去，不要给我留了||38|108|3||||||0..0.2;1..2.1;2..3.1;3..4.2;4..6.1;6..12.1~
 e|lav laxjir laxjir hxif dox, yer laf zex laf zex gaf dox|la⁵³ la⁵⁵tɕi²¹ la⁵⁵tɕi²¹ ɣɨ³⁵ to⁵⁵, jiɛ²¹ la³⁵ tsɤ⁵⁵ la³⁵ tsɤ⁵⁵ ka³⁵ to⁵⁵|||路要一脚一脚走，饭要一口一口吃||38|108|3||||||0..0.1;1..4.2;2..2.2;3..6.1;4..9.1;6..12.1;7..13.1;8..10.1;9..11.1;10..14.1~
 e|nif laxjir diex liex gof zaor|ni³⁵ la⁵⁵tɕi²¹ tiɛ⁵⁵ liɛ⁵⁵ ko³⁵ tsau²¹|||你晚了一脚，他已经走了||38|108|3||||||0..0.1;1..3.2;4..6.1;5..9.2~
 e|gaif cerlar gaix kuanx taif, nif lax jir liex jioux afzax dioux|kai³⁵ tsʰɤ²¹la²¹ kai⁵⁵ kʰuã⁵⁵ tʰai³⁵, ni³⁵ la⁵⁵ tɕi²¹ liɛ⁵⁵ tɕiou⁵⁵ a³⁵tsa⁵⁵ tiu⁵⁵|||这沟没有多宽，你跨一脚就过来了||38|108|3||||||0..0.1;1..1.1;2..4.1;3..5.1;4..2.2;5..7.1;6..9.1;7..10.1;10..8.1~
@@ -92,7 +84,7 @@ e|korhar nier cuv laftax|kʰo²¹xa²¹ niɛ²¹ tsʰu⁵³ la³⁵tʰa⁵⁵|||
 e|lafbuxlaflaix|la³⁵pu⁵⁵la³⁵lai⁵⁵|||几个||38|110|3||||||
 e|lafmongxlaflaix|la³⁵mũ⁵⁵la³⁵lai⁵⁵|||几棵||38|110|3||||||
 e|gaif cefsix laf zix lafbuxlaflaix lanx longxkaxlax|kai³⁵ tsʰɤ³⁵sɿ⁵⁵ la³⁵ tsɿ⁵⁵ la³⁵pu⁵⁵la³⁵lai⁵⁵ lã⁵⁵ lũ⁵⁵kʰa⁵⁵la⁵⁵|||这袋橘子只有个巴个是烂的||38|110|3||||||0..0.1;1..2.2;5..4.2~
-e|ngaf sixsix caf niex, lafmongxlaflaix lanx sixsix congrngar|ŋa³⁵ sɿ⁵⁵sɿ⁵⁵ tsʰa³⁵ niɛ⁵⁵, la³⁵mũ⁵⁵la³⁵lai⁵⁵ lã⁵⁵ sɿ⁵⁵sɿ⁵⁵ tsʰũ²¹ŋa²¹|||我牙齿还好，只颗巴颗是虫牙||38|110|3||||||0..0.1;1..1.2;2..4.1~
+e|ngaf sixsix caf niex, lafmongxlaflaix lanx sixsix congrngar|ŋa³⁵ sɿ⁵⁵sɿ⁵⁵ tsʰa³⁵ niɛ⁵⁵, la³⁵mũ⁵⁵la³⁵lai⁵⁵ lã⁵⁵ sɿ⁵⁵sɿ⁵⁵ tsʰũ²¹ŋa²¹|||我牙齿还好，只颗巴颗是虫牙||38|110|3||||||0..0.1;1..1.2;2..4.1;6..12.1;7..11.1~
 e|gaif carzirkarmongr lafmongxlaflaix manvzir daf|kai³⁵ tsʰa²¹tsɿ²¹kʰa²¹mũ²¹ la³⁵mũ⁵⁵la³⁵lai⁵⁵ mã⁵³tsɿ²¹ ta³⁵|||这些油茶树（有）蔸巴蔸不怎么结||38|110|3||||||0..0.2;1..2.3~
 e|anf lovbir yer banf dox hux, lafmongxlaflaix dianf axhongxaxcaix|ã³⁵ lo⁵³pi²¹ jiɛ²¹ pã³⁵ to⁵⁵ xu⁵⁵, la³⁵mũ⁵⁵la³⁵lai⁵⁵ tiã³⁵ a⁵⁵xũ⁵⁵a⁵⁵tsʰai⁵⁵|||我儿子可以做饭了，（不过）餐巴餐有点儿夹生||38|110|3||||||1..1.2;4.2.3.2~
 e|gof safqix arsir lafzixlaflaix xief|ko³⁵ sa³⁵tɕʰi⁵⁵ a²¹sɿ²¹ la³⁵tsɿ⁵⁵la³⁵lai⁵⁵ ɕiɛ³⁵|||她有根巴根白头发||38|110|3||||||1..6.2;2..5.1~
@@ -171,7 +163,7 @@ e|gaix sixbax sefqix bavcaf dax, nif daf box laoxgargar|kai⁵⁵ sɿ⁵⁵pa⁵
 e|tuanr dianf cenr bor dor, laoxgaxdiex gofsix zux div|tʰuã²¹ tiã³⁵ tsʰẽ²¹ po²¹ to²¹, lau⁵⁵ka⁵⁵tiɛ⁵⁵ ko³⁵sɿ⁵⁵ tsu⁵⁵ ti⁵³|||要存点儿钱，老人家去世时需要||38|114|3||||||0..4.1;4..0.1;5..6.3;8..13.1~
 e|gof laoxlaoxseixseix, loxzux sarnix tax|ko³⁵ lau⁵⁵lau⁵⁵sei⁵⁵sei⁵⁵, lo⁵⁵tsu⁵⁵ sa²¹ni⁵⁵ tʰa⁵⁵|||他老老实实的，从来不惹事||38|114|3||||||0..0.1;1..1.4;2..7.2;3..10.2~
 e|anf cuv anf laoxbaxsir sarguanv dar, sar xief anx arniex sevliif dox|ã³⁵ tsʰu⁵³ ã³⁵ lau⁵⁵pa⁵⁵sɿ²¹ sa²¹kuã⁵³ ta²¹, sa²¹ ɕiɛ³⁵ ã⁵⁵ a²¹niɛ⁵⁵ sɤ⁵³liɪ³⁵ to⁵⁵|||我们家我老把式不管事，有事要去问我妈||38|114|3||||||0..0.2;1..2.1;3..4.3;4..8.2;6..12.1;7..11.1;11..13.1~
-e|nif bifniex gax longx liaox wor ngaf zixgex laovpaircongx|ni³⁵ pi³⁵niɛ⁵⁵ ka⁵⁵ lũ⁵⁵ liau⁵⁵ wo²¹ ŋa³⁵ tsɿ⁵⁵kɤ⁵⁵ lau⁵³pʰai²¹tsʰũ⁵⁵|||你毕业几年了啊？在我面前充老牌||38|115|3||||||0..0.1;1..1.2;2..3.1;3..4.1;6..9.1;7..10.2~
+e|nif bifniex gax longx liaox wor ngaf zixgex laovpaircongx|ni³⁵ pi³⁵niɛ⁵⁵ ka⁵⁵ lũ⁵⁵ liau⁵⁵ wo²¹ ŋa³⁵ tsɿ⁵⁵kɤ⁵⁵ lau⁵³pʰai²¹tsʰũ⁵⁵|||你毕业几年了啊？在我面前充老牌||38|115|3||||||0..0.1;1..1.2;2..3.1;3..4.1;6..9.1;7..10.2;8..12.3~
 e|loxrix laoxsix nianxdir dor, lovcax tix|lo⁵⁵zɿ⁵⁵ lau⁵⁵sɿ⁵⁵ niã⁵⁵ti²¹ to²¹, lo⁵³tsʰa⁵⁵ tʰi⁵⁵|||做人要老实一点儿，不能撒谎||38|115|3||||||1..3.2;2..5.2;3..2.1;5..9.2~
 e|gaif bovlir laoxsix, loxzux lox dax daxgox tax|kai³⁵ po⁵³li²¹ lau⁵⁵sɿ⁵⁵, lo⁵⁵tsu⁵⁵ lo⁵⁵ ta⁵⁵ ta⁵⁵ko⁵⁵ tʰa⁵⁵|||这孩子老实，从来不和别人吵架||38|115|3||||||0..0.1;1..1.2;2..3.2;3..6.2;4..11.1;6..12.2;7..10.1~
 e|arniex zivsir laoxdaxlaoxsirlav wor wuv diur|a²¹niɛ⁵⁵ tsɿ⁵³sɿ²¹ lau⁵⁵ta⁵⁵lau⁵⁵sɿ²¹la⁵³ wo²¹ wu⁵³ tiu²¹|||母亲扯来了老哒老实的一背猪草||38|115|3||||||0..0.2;3..10.2~
@@ -239,7 +231,7 @@ e|sanx lenrsif haof|sã⁵⁵ lẽ²¹sɿ³⁵ xau³⁵|||三零四号||38|119|3
 e|lafbux lafbux ganv liex jiouf lenr|la³⁵pu⁵⁵ la³⁵pu⁵⁵ kã⁵³ liɛ⁵⁵ tɕiou³⁵ lẽ²¹|||一减一等于零||38|119|3||||||
 e|suvjiav ngaf lenrgongx lax six har liaor|su⁵³tɕia⁵³ ŋa³⁵ lẽ²¹kũ⁵⁵ la⁵⁵ sɿ⁵⁵ xa²¹ liau²¹|||暑假，我打了一个月零工||38|119|3||||||0..0.2;1..3.1;4..6.3;5..4.1~
 e|ngaf nix bor tuanr gav xir lief, nif lenrsuirsiv caf|ŋa³⁵ ni⁵⁵ po²¹ tʰuã²¹ ka⁵³ ɕi²¹ liɛ³⁵, ni³⁵ lẽ²¹suei²¹sɿ⁵³ tsʰa³⁵|||我给你几块钱，你好用零碎||38|119|3||||||0..0.1;3..5.1;7..2.1;9..8.1~
-e|laiv lenvcanr, nif gaixsanx qiev riix|lai⁵³ lẽ⁵³tsʰã²¹, ni³⁵ kai⁵⁵sã⁵⁵ tɕʰiɛ⁵³ zɿɪ⁵⁵|||今天冷场，你上街去做什么？||38|119|3||||||0..0.2;1..2.2;2..5.1;4..10.2~
+e|laiv lenvcanr, nif gaixsanx qiev riix|lai⁵³ lẽ⁵³tsʰã²¹, ni³⁵ kai⁵⁵sã⁵⁵ tɕʰiɛ⁵³ zɿɪ⁵⁵|||今天冷场，你上街去做什么？||38|119|3||||||0..0.2;1..2.2;2..5.1;4..10.2;5..9.1~
 e|tixkux woftux niex sersir lenf liex tuf dix taxtiux|tʰi⁵⁵kʰu⁵⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ sɤ²¹sɿ²¹ lẽ³⁵ liɛ⁵⁵ tʰu³⁵ ti⁵⁵ tʰa⁵⁵tʰiu⁵⁵|||坛子里的油凌了，已倒不出来了||38|119|3||||||0..0.2;1..2.1;6..9.1;7..11.2~
 e|lav lenf liaox, cexzix dox hxif tiux|la⁵³ lẽ³⁵ liau⁵⁵, tsʰɤ⁵⁵tsɿ⁵⁵ to⁵⁵ ɣɨ³⁵ tʰiu⁵⁵|||路凌了，车子都不能开了||38|119|3||||||0..0.1;3..4.2;4..6.1;6..7.2~
 e|gaif sifpongx hxextax lenf|kai³⁵ sɿ³⁵pʰũ⁵⁵ ɣɤ⁵⁵tʰa⁵⁵ lẽ³⁵|||这青菜叶子嫩||38|120|3||||||0..0.1;1..1.2;2..3.2~
@@ -295,8 +287,8 @@ e|baoxbux sirkarcar huanx liex, liv laox pif dox|pau⁵⁵pu⁵⁵ sɿ²¹kʰa²
 e|nif hanf cur bor qiev riix livdongrgarqievlir liaor qiev dor havtaof|ni³⁵ xã³⁵ tsʰu²¹ po²¹ tɕʰiɛ⁵³ zɿɪ⁵⁵ li⁵³tũ²¹ka²¹tɕʰiɛ⁵³li²¹ liau²¹ tɕʰiɛ⁵³ to²¹ xa⁵³tʰaiu³⁵|||你那么发愁干什么？进地洞了就什么都不知道了||38|123|3||||||0..0.1;1..1.2;4..6.2;8..14.2;10..17.3~
 e|gof dif liex lax six dox livtirdar daof|ko³⁵ ti³⁵ liɛ⁵⁵ la⁵⁵ sɿ⁵⁵ to⁵⁵ li⁵³tʰi²¹ta²¹ tau³⁵|||他病了一个月都没有下地了||38|123|3||||||0..0.1;4..3.3;5..6.1;6..9.2;7..7.2~
 e|gaif bovlir gofdor lav hxif tax, gof livtirdar tax|kai³⁵ po⁵³li²¹ ko³⁵to²¹ la⁵³ ɣɨ³⁵ tʰa⁵⁵, ko³⁵ li⁵³tʰi²¹ta²¹ tʰa⁵⁵|||这孩子不肯自己走路，他不肯下地||38|123|3||||||0..0.1;1..1.2;2..5.2;3..8.1;4..7.1;6..10.1;7..13.2~
-e|kouf cair livongr liaor niefzox dox qivqir lar|kʰou³⁵ tsʰai²¹ li⁵³wũ²¹ liau²¹ niɛ³⁵tso⁵⁵ to⁵⁵ tɕʰi⁵³tɕʰi²¹ la²¹|||哪里地震了？床都在动||38|123|3||||||0..0.1;1..1.1;4..6.1;5..7.1;7..8.1~
-e|lixhongx gax niex gav lier ngaf jief niex cix paofzix laxbiex qiv liaor|li⁵⁵xũ⁵⁵ ka⁵⁵ niɛ⁵⁵ ka⁵³ liɛ²¹ ŋa³⁵ tɕiɛ³⁵ niɛ⁵⁵ tsʰɿ⁵⁵ pʰau³⁵tsɿ⁵⁵ la⁵⁵piɛ⁵⁵ tɕʰi⁵³ liau²¹|||挖了几天生土，我一双手（磨）起了一些泡||38|123|3||||||1..2.1;2..3.1;3..0.1;5..7.1~
+e|kouf cair livongr liaor niefzox dox qivqir lar|kʰou³⁵ tsʰai²¹ li⁵³wũ²¹ liau²¹ niɛ³⁵tso⁵⁵ to⁵⁵ tɕʰi⁵³tɕʰi²¹ la²¹|||哪里地震了？床都在动||38|123|3||||||0..0.1;1..1.1;2..2.2;4..6.1;5..7.1;7..8.1~
+e|lixhongx gax niex gav lier ngaf jief niex cix paofzix laxbiex qiv liaor|li⁵⁵xũ⁵⁵ ka⁵⁵ niɛ⁵⁵ ka⁵³ liɛ²¹ ŋa³⁵ tɕiɛ³⁵ niɛ⁵⁵ tsʰɿ⁵⁵ pʰau³⁵tsɿ⁵⁵ la⁵⁵piɛ⁵⁵ tɕʰi⁵³ liau²¹|||挖了几天生土，我一双手（磨）起了一些泡||38|123|3||||||0..4.2;1..2.1;2..3.1;3..0.1;5..7.1~
 e|gev aoxcair lixqixlixhongx poxlax, laxniexhexhex gaiv lier dox gav jir hixcex|kɤ⁵³ au⁵⁵tsʰai²¹ li⁵⁵tɕʰi⁵⁵li⁵⁵xũ⁵⁵ pʰo⁵⁵la⁵⁵, la⁵⁵niɛ⁵⁵xɤ⁵⁵xɤ⁵⁵ kaɪ⁵³ liɛ²¹ to⁵⁵ ka⁵³ tɕi²¹ xɨ⁵⁵tsʰɤ⁵⁵|||他们那里生里生土多，天天去挖都挖不完||38|123|3||||||0..0.2;1..2.2;3..8.1;7..14.1;8..13.1;9..17.1~
 e|gaif paof pox xix civ, livrivrir lar|kai³⁵ pʰau³⁵ pʰo⁵⁵ ɕi⁵⁵ tsʰɿ⁵³, li⁵³zɿ⁵³zɿ²¹ la²¹|||这炮放得大，地皮（都）在震动||38|123|3||||||0..0.1;2..2.1;4..4.1;6..11.1~
 e|sifcuanx livrivrir lier lov lafbiex sef liaox|sɿ³⁵tsʰuã⁵⁵ li⁵³zɿ⁵³zɿ²¹ liɛ²¹ lo⁵³ la³⁵piɛ⁵⁵ sɤ³⁵ liau⁵⁵|||四川地震死了一些人||38|123|3||||||1..2.2;3..8.1;4..6.2;5..4.2~
@@ -316,7 +308,7 @@ e|ngaf aix maxkoxcir diex yir liaor livsef|ŋa³⁵ ai⁵⁵ ma⁵⁵kʰo⁵⁵t
 e|gof hanf lifbaxlifhanf, kexwox rix huavhuav|ko³⁵ xã³⁵ li³⁵pa⁵⁵li³⁵xã³⁵, kʰɤ⁵⁵wo⁵⁵ zɿ⁵⁵ xua⁵³xua⁵³|||他壮得像公老虎，干力气活儿是一把好手||38|124|3||||||0..0.1;2..1.6;4..8.1~
 e|gof mergaf liex lofcixkuxlix dox lif diux|ko³⁵ mɤ²¹ka³⁵ liɛ⁵⁵ lo³⁵tsʰɿ⁵⁵kʰu⁵⁵li⁵⁵ to⁵⁵ li³⁵ tiu⁵⁵|||他气得眼珠都鼓出来了||38|124|3||||||0..0.1;3..3.2;4..5.1;6..8.2~
 e|gaif pif niex gaofcair qivmor gaov liaox dianf lifgaxlax|kai³⁵ pʰi³⁵ niɛ⁵⁵ kau³⁵tsʰai²¹ tɕʰi⁵³mo²¹ kau⁵³ liau⁵⁵ tiã³⁵ li³⁵ka⁵⁵la⁵⁵|||这墙壁的这里怎么弄的？有点儿凸凸的||38|124|3||||||0..0.1;1..1.2;3..4.2;4..6.2;8..14.2~
-e|nif qiongv hanf lifnianx kaxpeix tax corxier rix hufnix dox hxex|ni³⁵ tɕʰiũ⁵³ xã³⁵ li³⁵niã⁵⁵ kʰa⁵⁵pʰei⁵⁵ tʰa⁵⁵ tsʰo²¹ɕiɛ²¹ zɿ⁵⁵ xu³⁵ni⁵⁵ to⁵⁵ ɣɤ⁵⁵|||你怎么这么力量？织花、做鞋全都会||38|124|3||||||0..0.1;2..3.2;3..5.2;4..9.1;6..12.1;7..11.1;8..14.1;10..15.1~
+e|nif qiongv hanf lifnianx kaxpeix tax corxier rix hufnix dox hxex|ni³⁵ tɕʰiũ⁵³ xã³⁵ li³⁵niã⁵⁵ kʰa⁵⁵pʰei⁵⁵ tʰa⁵⁵ tsʰo²¹ɕiɛ²¹ zɿ⁵⁵ xu³⁵ni⁵⁵ to⁵⁵ ɣɤ⁵⁵|||你怎么这么力量？织花、做鞋全都会||38|124|3||||||0..0.1;1..1.2;2..3.2;3..5.2;4..9.1;6..12.1;7..11.1;8..14.1;10..15.1~
 e|gaif biouf liflax, qiev rix dox suaftanx|kai³⁵ piou³⁵ li³⁵la⁵⁵, tɕʰiɛ⁵³ zɿ⁵⁵ to⁵⁵ sua³⁵tʰã⁵⁵|||女孩儿厉辣，做什么都利索||38|125|3||||||3..7.2;4..6.1;5..9.1~
 e|anf loxyoux longrbair sar poxlax, refhur bur lifhur liaor|ã³⁵ lo⁵⁵jiou⁵⁵ lũ²¹pai²¹ sa²¹ pʰo⁵⁵la⁵⁵, zɤ³⁵xu²¹ pu²¹ li³⁵xu²¹ liau²¹|||我们寨上今年事情多，喝喜酒（喝）不利乎了||38|125|3||||||0..0.2;1..2.2;2..4.2;3..6.2;4..8.1~
 e|gaif ganxniex afnix luifsenx wuaifsenx hufnix anf cuv gaov lar, ngaf lax hxir lanr zaoxhux buf lifhur liaor|kai³⁵ kã⁵⁵niɛ⁵⁵ a³⁵ni⁵⁵ luei³⁵sẽ⁵⁵ wuai³⁵sẽ⁵⁵ xu³⁵ni⁵⁵ ã³⁵ tsʰu⁵³ kau⁵³ la²¹, ŋa³⁵ la⁵⁵ ɣɨ²¹ lã²¹ tsau⁵⁵xu⁵⁵ pu³⁵ li³⁵xu²¹ liau²¹|||这段时间我内孙外孙全在我家里，我一个人照顾不利乎了||38|125|3||||||0..0.1;3..5.2;8.2.10.1;10..15.1;11..16.1;12..17.1~
@@ -331,14 +323,14 @@ e|sifzixbuflix axjiex liaox mor gaf caixxir|sɿ³⁵tsɿ⁵⁵pu³⁵li⁵⁵ a�
 e|gof gaifdixdiex xix liaox mer ngouf siiv|ko³⁵ kai³⁵ti⁵⁵tiɛ⁵⁵ ɕi⁵⁵ liau⁵⁵ mɤ²¹ ŋou³⁵ sɿɪ⁵³|||他如果听到了这些（话）的话，将会气死||38|126|3||||||0..0.1;1..6.2;2..3.1~
 e|bexliexsix axjiex liaox|pɤ⁵⁵liɛ⁵⁵sɿ⁵⁵ a⁵⁵tɕiɛ⁵⁵ liau⁵⁵|||梨子熟了||38|126|3||||||0..0.1;1..2.1~
 e|gaif bovlir longrbair qif suix liaox|kai³⁵ po⁵³li²¹ lũ²¹pai²¹ tɕʰi³⁵ suei⁵⁵ liau⁵⁵|||这孩子今年七岁了||38|126|3||||||0..0.1;1..1.2;2..3.2~
-e|yif dianvzongx liaox, sef ongvgar gaf dax niex|ji³⁵ tiã⁵³tsũ⁵⁵ liau⁵⁵, sɤ³⁵ wũ⁵³ka²¹ ka³⁵ ta⁵⁵ niɛ⁵⁵|||一点钟了，你们还没吃中饭？||38|126|3||||||3..5.2;4..10.2;5..9.1;6..8.1;7..7.1~
+e|yif dianvzongx liaox, sef ongvgar gaf dax niex|ji³⁵ tiã⁵³tsũ⁵⁵ liau⁵⁵, sɤ³⁵ wũ⁵³ka²¹ ka³⁵ ta⁵⁵ niɛ⁵⁵|||一点钟了，你们还没吃中饭？||38|126|3||||||1..1.2;3..5.2;4..10.2;5..9.1;6..8.1;7..7.1~
 e|gaif corxier nif daf tax mex ngaf jiour suxsux liaox|kai³⁵ tsʰo²¹ɕiɛ²¹ ni³⁵ ta³⁵ tʰa⁵⁵ mɤ⁵⁵ ŋa³⁵ tɕiou²¹ su⁵⁵su⁵⁵ liau⁵⁵|||这鞋你不穿的话我就收了||38|126|3||||||0..0.1;1..1.1;2..2.1;6..7.1;8..9.1~
 e|gof zaov lier lax jir hxif box lax mex gof cexzix jiev dor liaox|ko³⁵ tsau⁵³ liɛ²¹ la⁵⁵ tɕi²¹ ɣɨ³⁵ po⁵⁵ la⁵⁵ mɤ⁵⁵ ko³⁵ tsʰɤ⁵⁵tsɿ⁵⁵ tɕiɛ⁵³ to²¹ liau⁵⁵|||他早来一步的话就赶上车了||38|126|3||||||0..0.1;1.2.1.1;3..3.1;4..4.1;11..8.1~
 e|ngaf benvlair cerzav tax nier xif, qinrnier youf zax liaox|ŋa³⁵ pẽ⁵³lai²¹ tsʰɤ²¹tsa⁵³ tʰa⁵⁵ niɛ²¹ ɕi³⁵, tɕʰĩ²¹niɛ²¹ jiou³⁵ tsa⁵⁵ liau⁵⁵|||我本来是不洗澡的，后来（还是）又洗了||38|126|3||||||0..0.1;1..1.2;2..5.2;4..12.1;6..9.2;7..15.1;8..16.1~
 e|gof niex minrzif ngaf gaif sirjier dief dox liaox|ko³⁵ niɛ⁵⁵ mĩ²¹tsɿ³⁵ ŋa³⁵ kai³⁵ sɿ²¹tɕiɛ²¹ tiɛ³⁵ to⁵⁵ liau⁵⁵|||我这时候想到他的名字了||38|126|3||||||0..6.1;1..7.1;2..8.2;3..0.1;4..1.1;5..2.1;6..4.1~
 e|muxnier liaoxkoxqix|mu⁵⁵niɛ²¹ liau⁵⁵kʰo⁵⁵tɕʰi⁵⁵|||竹子颠颠||38|126|3||||||0..0.2~
 e|sirtirmif banf zux laf dongx liaor pier dor|sɿ²¹tʰi²¹mi³⁵ pã³⁵ tsu⁵⁵ la³⁵ tũ⁵⁵ liau²¹ pʰiɛ²¹ to²¹|||炒蕨菜时要先焯一下||38|126|3||||||0..1.2;3..7.1;4..8.1;7..4.1~
-e|gaif sar gof riix xir ngaf liaof box xix|kai³⁵ sa²¹ ko³⁵ zɿɪ⁵⁵ ɕi²¹ ŋa³⁵ liau³⁵ po⁵⁵ ɕi⁵⁵|||我料到这件事他能做成的||38|126|3||||||0..3.1;1..5.1;2..6.1;4..7.1~
+e|gaif sar gof riix xir ngaf liaof box xix|kai³⁵ sa²¹ ko³⁵ zɿɪ⁵⁵ ɕi²¹ ŋa³⁵ liau³⁵ po⁵⁵ ɕi⁵⁵|||我料到这件事他能做成的||38|126|3||||||0..3.1;1..5.1;2..6.1;3..8.1;4..7.1~
 e|aox laof liex, ngaf liaofliaox yifganv lanr nief liaox|au⁵⁵ lau³⁵ liɛ⁵⁵, ŋa³⁵ liau³⁵liau⁵⁵ ji³⁵kã⁵³ lã²¹ niɛ³⁵ liau⁵⁵|||那里非常吵，我只略略睡了一会儿||38|126|3||||||0..0.2;3..6.1;4..8.2;5..12.3;7..10.1~
 e|ngaf gox corxier diefkaxlax hurpar tuf liaof lur|ŋa³⁵ ko⁵⁵ tsʰo²¹ɕiɛ²¹ tiɛ³⁵kʰa⁵⁵la⁵⁵ xu²¹pʰa²¹ tʰu³⁵ liau³⁵ lu²¹|||我把烂鞋撂到河里去了||38|126|3||||||0..0.1;2..3.1;4..6.1;7..8.2~
 e|rarnirgar axliex liex liaox|za²¹ni²¹ka²¹ a⁵⁵liɛ⁵⁵ liɛ⁵⁵ liau⁵⁵|||母鸡生蛋了||38|126|3||||||0..0.2~
@@ -365,7 +357,7 @@ e|nif laofzix liex enrqief lox|ni³⁵ lau³⁵tsɿ⁵⁵ liɛ⁵⁵ ẽ²¹tɕ�
 e|nif qiaor gaf liex af, ngaf qiaor bartif liex hxiif|ni³⁵ tɕʰiau²¹ ka³⁵ liɛ⁵⁵ a³⁵, ŋa³⁵ tɕʰiau²¹ pa²¹tʰi³⁵ liɛ⁵⁵ ɣɨɪ³⁵|||你从桥上过，我从桥下走||38|127|3||||||0..0.1;1..2.1;5..6.1;6..8.1;9..10.1~
 e|gof sirborxif gar liex baxliex dier gof xinxxinxlanx|ko³⁵ sɿ²¹po²¹ɕi³⁵ ka²¹ liɛ⁵⁵ pa⁵⁵liɛ⁵⁵ tiɛ²¹ ko³⁵ ɕĩ⁵⁵ɕĩ⁵⁵lã⁵⁵|||从她长相上看起来她心肠歹毒||38|127|3||||||
 e|gaif ruanf niex caoxkouv liex bavlur gaif ruanf zuifdix ongx sextongx xiaof|kai³⁵ zuã³⁵ niɛ⁵⁵ tsʰau⁵⁵kʰou⁵³ liɛ⁵⁵ pa⁵³lu²¹ kai³⁵ zuã³⁵ tsuei³⁵ti⁵⁵ wũ⁵⁵ sɤ⁵⁵tʰũ⁵⁵ ɕiɛu³⁵|||从这牛的牙口看起来它至少有五岁了||38|127|3||||||0..1.1;8..10.2;10..14.1~
-e|gof lir xir liex riix|ko³⁵ li²¹ ɕi²¹ liɛ⁵⁵ zɿɪ⁵⁵|||照她讲的去做||38|127|3||||||1..2.1;2..3.1~
+e|gof lir xir liex riix|ko³⁵ li²¹ ɕi²¹ liɛ⁵⁵ zɿɪ⁵⁵|||照她讲的去做||38|127|3||||||1..2.1;2..3.1;4..5.1~
 e|hanf rix liex caf|xã³⁵ zɿ⁵⁵ liɛ⁵⁵ tsʰa³⁵|||照这样做好||38|127|3||||||0..1.2;1..3.1;3..4.1~
 e|gof longxduxbaiv berjinx yex liex|ko³⁵ lũ⁵⁵tu⁵⁵pai⁵³ pɤ²¹tɕĩ⁵⁵ jiɛ⁵⁵ liɛ⁵⁵|||他去年到过北京||38|127|3||||||0..0.1;1..1.2;2..5.2;3..3.1~
 e|ngaf ongxgar gaf liex|ŋa³⁵ wũ⁵⁵ka²¹ ka³⁵ liɛ⁵⁵|||我吃过午饭||38|127|3||||||0..0.1;1..3.2;2..1.1~
@@ -419,7 +411,7 @@ e|bovlir loxyoux gercif lur|po⁵³li²¹ lo⁵⁵jiou⁵⁵ kɤ²¹tsʰɿ³⁵ 
 e|gaif havlier loxbev, nif zaoxhux box dox|kai³⁵ xa⁵³liɛ²¹ lo⁵⁵pɤ⁵³, ni³⁵ tsau⁵⁵xu⁵⁵ po⁵⁵ to⁵⁵|||这狗凶，你要当心||38|130|3||||||0..0.1;1..1.1;2..2.1;3..4.1;4..6.2;6..5.1~
 e|aix kaxpeix lax yer anf loxzux yir bor daf|ai⁵⁵ kʰa⁵⁵pʰei⁵⁵ la⁵⁵ jiɛ²¹ ã³⁵ lo⁵⁵tsu⁵⁵ ji²¹ po²¹ ta³⁵|||那种花我们从来没见过||38|130|3||||||0..0.1;1..2.1;4..3.2;5..5.2;6..8.1;7..9.1;8..7.1~
 e|gaif sar ngaf loxzux lir xif xiv bor daf|kai³⁵ sa²¹ ŋa³⁵ lo⁵⁵tsu⁵⁵ li²¹ ɕi³⁵ ɕi⁵³ po²¹ ta³⁵|||这件事我从来没有听说过||38|130|3||||||0..0.1;1..2.1;2..3.1;3..4.2;4..9.1;6..8.1;8..6.2~
-e|lov loxongx liaox, lofbux caxhox liaox|lo⁵³ lo⁵⁵wũ⁵⁵ liau⁵⁵, lo³⁵pu⁵⁵ tsʰa⁵⁵xo⁵⁵ liau⁵⁵|||人老了，眼睛不好了||38|130|3||||||0..0.1;3..4.2~
+e|lov loxongx liaox, lofbux caxhox liaox|lo⁵³ lo⁵⁵wũ⁵⁵ liau⁵⁵, lo³⁵pu⁵⁵ tsʰa⁵⁵xo⁵⁵ liau⁵⁵|||人老了，眼睛不好了||38|130|3||||||0..0.1;1..1.1;3..4.2~
 e|gof cix cairmox tux tax liex gex arbax gox lor lier|ko³⁵ tsʰɿ⁵⁵ tsʰai²¹mo⁵⁵ tʰu⁵⁵ tʰa⁵⁵ liɛ⁵⁵ kɤ⁵⁵ a²¹pa⁵⁵ ko⁵⁵ lo²¹ liɛ²¹|||他不好好读书，他爸爸骂他了||38|130|3||||||0..0.1;2..2.2;3..4.1;7..8.2;8..11.1;9..10.1~
 e|gof hanf mef dix, nif gox lorcir taif|ko³⁵ xã³⁵ mɤ³⁵ ti⁵⁵, ni³⁵ ko⁵⁵ lo²¹tsʰɿ²¹ tʰai³⁵|||他这么听话，你没有骂他的理由||38|130|3||||||0..0.1;1..1.2;2.2.3.2;4..6.1;5..10.1;7..7.2~
 e|laiv mef caf, anf dax wovtar gavdongr loir yax|lai⁵³ mɤ³⁵ tsʰa³⁵, ã³⁵ ta⁵⁵ wo⁵³tʰa²¹ ka⁵³tũ²¹ loɪ²¹ jia⁵⁵|||今天天气好，我们到外面去逛一会儿吧||38|130|3||||||0..0.2;1..2.2;2..4.1;3..6.2;5..9.2;6..13.3~
@@ -448,7 +440,7 @@ e|ngaf lovyirtif niex yer rix dax, ngaf qiev gev|ŋa³⁵ lo⁵³ji²¹tʰi³⁵
 e|bioufdiex korhar kar cuv tax hxiif xix caf niex, gof lovyirtif|piou³⁵tiɛ⁵⁵ kʰo²¹xa²¹ kʰa²¹ tsʰu⁵³ tʰa⁵⁵ ɣɨɪ³⁵ ɕi⁵⁵ tsʰa³⁵ niɛ⁵⁵, ko³⁵ lo⁵³ji²¹tʰi³⁵|||女孩子们最好别去阔下家，他见不得人||38|131|3||||||1..8.2;3..10.1;4..6.1;7..5.1;9..12.1;10..13.4~
 e|lov hefbar niexpuxzux hxexcexbor, nif hxenf lovyef|lo⁵³ xɤ³⁵pa²¹ niɛ⁵⁵pʰu⁵⁵tsu⁵⁵ ɣɤ⁵⁵tsʰɤ⁵⁵po²¹, ni³⁵ ɣẽ³⁵ lo⁵³jiɛ³⁵|||那么大的人还尿床，你硬是丑人||38|131|3||||||0..4.1;1..0.3;4..9.1;5..10.1;6..12.2~
 e|nif lovgir lier, zenx yif zenx har dor|ni³⁵ lo⁵³kɨ²¹ liɛ²¹, tsẽ⁵⁵ ji³⁵ tsẽ⁵⁵ xa²¹ to²¹|||你发烧得厉害，要打一针||38|131|3||||||0..0.1;1..1.2;6..8.1;7..7.1~
-e|ngaf laiv lovgirlovsax, hongxxirlanf mor seif|ŋa³⁵ lai⁵³ lo⁵³kɨ²¹lo⁵³sa⁵⁵, xũ⁵⁵ɕi²¹lã³⁵ mo²¹ sɤɪ³⁵|||我今天作寒作冷的，不舒服得很||38|131|3||||||0..0.1;1..1.2~
+e|ngaf laiv lovgirlovsax, hongxxirlanf mor seif|ŋa³⁵ lai⁵³ lo⁵³kɨ²¹lo⁵³sa⁵⁵, xũ⁵⁵ɕi²¹lã³⁵ mo²¹ sɤɪ³⁵|||我今天作寒作冷的，不舒服得很||38|131|3||||||0..0.1;1..1.2;3..9.3~
 e|gaif sar gof dor rix mor cof box xix, gof ar lovguaifgaxlax|kai³⁵ sa²¹ ko³⁵ to²¹ zɿ⁵⁵ mo²¹ tsʰo³⁵ po⁵⁵ ɕi⁵⁵, ko³⁵ a²¹ lo⁵³kuai³⁵ka⁵⁵la⁵⁵|||这事是他自己做错的，他还怪人翻天的||38|132|3||||||0..0.1;1..1.1;2..3.1;3..4.2;4..6.1;9..10.1;11..12.4~
 e|nif gaif cov wor kixdairdair, lovgev|ni³⁵ kai³⁵ tsʰo⁵³ wo²¹ kʰɨ⁵⁵tai²¹tai²¹, lo⁵³kɤ⁵³|||你这屋子黑黢黢的，怕人||38|132|3||||||0..0.1;1..1.1;2..2.2;5..9.2~
 e|jinv bovlirhar tif, aixtax gaxniexlier loxkuaixtaox|tɕĩ⁵³ po⁵³li²¹xa²¹ tʰi³⁵, ai⁵⁵tʰa⁵⁵ ka⁵⁵niɛ⁵⁵liɛ²¹ lo⁵⁵kʰuai⁵⁵tʰau⁵⁵|||不能老是打胎，不然今后挎不上伢了||38|132|3||||||3..7.2;4..9.2~
@@ -476,8 +468,8 @@ e|bovlirdier lovcav tix, sifhuax lir dor|po⁵³li²¹tiɛ²¹ lo⁵³tsʰa⁵³
 e|lovcav nier sar anf rix tix|lo⁵³tsʰa⁵³ niɛ²¹ sa²¹ ã³⁵ zɿ⁵⁵ tʰi⁵⁵|||骗人的事我们不能做||38|134|3||||||0..0.2;2..3.1;3..4.2;4..8.1;5..6.2~
 e|loxqixloxcax nier bovlirdier nier sar xinf tix|lo⁵⁵tɕʰi⁵⁵lo⁵⁵tsʰa⁵⁵ niɛ²¹ po⁵³li²¹tiɛ²¹ niɛ²¹ sa²¹ ɕĩ³⁵ tʰi⁵⁵|||扯谎骗人的孩子的话不能信||38|134|3||||||0..0.4;4..8.1;5..11.1;6..9.2~
 e|nif lov hanf civ, qivmor cer yif tiaox dox kev hircef|ni³⁵ lo⁵³ xã³⁵ tsʰɿ⁵³, tɕʰi⁵³mo²¹ tsʰɤ²¹ ji³⁵ tʰiau⁵⁵ to⁵⁵ kʰɤ⁵³ xɨ²¹tsʰɤ³⁵|||你个子这么大，怎么一担水都挑不起？||38|134|3||||||0..0.1;2..3.2;3..5.1;4..7.2;5..11.1;8..12.1;9..13.1~
-e|gaofcair lovhongxhongx, ngaf cixcix bav mor daif tix|kau³⁵tsʰai²¹ lo⁵³xũ⁵⁵xũ⁵⁵, ŋa³⁵ tsʰɿ⁵⁵tsʰɿ⁵⁵ pa⁵³ mo²¹ taɪ³⁵ tʰi⁵⁵|||这里人哄哄的，我看不进书||38|134|3||||||0..0.2;2..7.1;3..11.1;4..8.1~
-e|canrganv lovhongxhongx, nif bovlir cov bor qiev riix|tsʰã²¹kã⁵³ lo⁵³xũ⁵⁵xũ⁵⁵, ni³⁵ po⁵³li²¹ tsʰo⁵³ po²¹ tɕʰiɛ⁵³ zɿɪ⁵⁵|||赶集人哄哄的，你带孩子去干什么？||38|134|3||||||2..7.1;3..9.2;6..13.2~
+e|gaofcair lovhongxhongx, ngaf cixcix bav mor daif tix|kau³⁵tsʰai²¹ lo⁵³xũ⁵⁵xũ⁵⁵, ŋa³⁵ tsʰɿ⁵⁵tsʰɿ⁵⁵ pa⁵³ mo²¹ taɪ³⁵ tʰi⁵⁵|||这里人哄哄的，我看不进书||38|134|3||||||0..0.2;1..2.3;2..7.1;3..11.1;4..8.1~
+e|canrganv lovhongxhongx, nif bovlir cov bor qiev riix|tsʰã²¹kã⁵³ lo⁵³xũ⁵⁵xũ⁵⁵, ni³⁵ po⁵³li²¹ tsʰo⁵³ po²¹ tɕʰiɛ⁵³ zɿɪ⁵⁵|||赶集人哄哄的，你带孩子去干什么？||38|134|3||||||1..2.3;2..7.1;3..9.2;6..13.2~
 e|gof lovrix henx, gof dor caif tir dor tartif|ko³⁵ lo⁵³zɿ⁵⁵ xẽ⁵⁵, ko³⁵ to²¹ tsʰai³⁵ tʰi²¹ to²¹ tʰa²¹tʰi³⁵|||他喜欢害人，（但）他自己也得不到好处||38|134|3||||||0..0.1;1..3.2;3..9.1;4..10.2;5..16.2~
 e|gof bovlir gav hxir longx dor lovrix buvcer|ko³⁵ po⁵³li²¹ ka⁵³ ɣɨ²¹ lũ⁵⁵ to²¹ lo⁵³zɿ⁵⁵ pu⁵³tsʰɤ²¹|||她生了几个孩子都没有成器||38|135|3||||||1..5.2;2..3.2;4..1.1;6..10.2;7..8.2~
 e|longrbair savbif pix box xix jinfkix lovrix liaox|lũ²¹pai²¹ sa⁵³pi³⁵ pʰɨ⁵⁵ po⁵⁵ ɕi⁵⁵ tɕĩ³⁵kʰɨ⁵⁵ lo⁵³zɿ⁵⁵ liau⁵⁵|||今年买的小鸭全都成器了||38|135|3||||||0..0.2;2..2.1;5..7.1;6..8.2~
@@ -519,7 +511,7 @@ e|ngaf lofbux dif, laxniexlaxniex dor lofbuxserhurtarhurtar|ŋa³⁵ lo³⁵pu�
 e|gaif biouf lax niex sixbax gav qier aflix, ngaf gox yir liaor lofbuxdif|kai³⁵ piou³⁵ la⁵⁵ niɛ⁵⁵ sɿ⁵⁵pa⁵⁵ ka⁵³ tɕʰiɛ²¹ a³⁵li⁵⁵, ŋa³⁵ ko⁵⁵ ji²¹ liau²¹ lo³⁵pu⁵⁵ti³⁵|||这女孩一天换几身衣服，我看到她了（就）眼睛痛||38|137|3||||||0..0.1;2..3.1;3..4.1;4..8.2;7..5.1;8..11.1~
 e|ngaf tafbuxjief lofbuxtafpaxkixsix, xinx cairxir xief|ŋa³⁵ tʰa³⁵pu⁵⁵tɕiɛ³⁵ lo³⁵pu⁵⁵tʰa³⁵pʰa⁵⁵kʰɨ⁵⁵sɿ⁵⁵, ɕĩ⁵⁵ tsʰai²¹ɕi²¹ ɕiɛ³⁵|||我左边眼睛皮子跳，兴许有财喜||38|137|3||||||0..0.1;3..9.2~
 e|ngaf gaif yifxianx dox lofbuxtafpaxpaorpaorcir, xinx sexzox laox baiv|ŋa³⁵ kai³⁵ ji³⁵ɕiã⁵⁵ to⁵⁵ lo³⁵pu⁵⁵tʰa³⁵pʰa⁵⁵pʰau²¹pʰau²¹tsʰɿ²¹, ɕĩ⁵⁵ sɤ⁵⁵tso⁵⁵ lau⁵⁵ pai⁵³|||我这一向都眼睛皮子泡泡的，兴许要去看下医生||38|137|3||||||0..0.1;1..1.1;2..2.2;3..15.1;5..13.2;8..17.1~
-e|loxongx liaor, lofbuxtafsexhev liaor, kaxpeix tax corxier rix dox yir daof|lo⁵⁵wũ⁵⁵ liau²¹, lo³⁵pu⁵⁵tʰa³⁵sɤ⁵⁵xɤ⁵³ liau²¹, kʰa⁵⁵pʰei⁵⁵ tʰa⁵⁵ tsʰo²¹ɕiɛ²¹ zɿ⁵⁵ to⁵⁵ ji²¹ tau³⁵|||人老了，眼睛戳刺了，织花做鞋都已看不见了||38|137|3||||||4..11.1;6..13.1;7..12.1;8..14.1;9..18.1;10..17.1~
+e|loxongx liaor, lofbuxtafsexhev liaor, kaxpeix tax corxier rix dox yir daof|lo⁵⁵wũ⁵⁵ liau²¹, lo³⁵pu⁵⁵tʰa³⁵sɤ⁵⁵xɤ⁵³ liau²¹, kʰa⁵⁵pʰei⁵⁵ tʰa⁵⁵ tsʰo²¹ɕiɛ²¹ zɿ⁵⁵ to⁵⁵ ji²¹ tau³⁵|||人老了，眼睛戳刺了，织花做鞋都已看不见了||38|137|3||||||0..1.1;4..11.1;6..13.1;7..12.1;8..14.1;9..18.1;10..17.1~
 e|aix boxlir lofbuxtaif, lov enrzouf rafcex lief xix dox havtaif|ai⁵⁵ po⁵⁵li²¹ lo³⁵pu⁵⁵tʰai³⁵, lo⁵³ ẽ²¹tsɿu³⁵ za³⁵tsʰɤ⁵⁵ liɛ³⁵ ɕi⁵⁵ to⁵⁵ xa⁵³tʰai³⁵|||那孩子没有眼睛，人来了茶水都不知道送||38|137|3||||||0..0.1;1..1.2;3..8.1;4..9.2;5..11.1;6..17.1;8..13.1;9..14.3~
 e|gof lofbuxtaif, bioufdiex bor cixcixpar tax|ko³⁵ lo³⁵pu⁵⁵tʰai³⁵, piou³⁵tiɛ⁵⁵ po²¹ tsʰɿ⁵⁵tsʰɿ⁵⁵pʰa²¹ tʰa⁵⁵|||他没有眼光，不肯供女孩子上学||38|137|3||||||0..0.1;1..1.4~
 e|ngaf gaif banx lofbux dif, lofbuxtievtieryirgev|ŋa³⁵ kai³⁵ pã⁵⁵ lo³⁵pu⁵⁵ ti³⁵, lo³⁵pu⁵⁵tʰiɛ⁵³tʰiɛ²¹ji²¹kɤ⁵³|||我这段时间眼睛痛，眼睛怕见亮||38|137|3||||||0..0.1;1..1.1;3..5.2;4..7.1;5..9.5~
@@ -595,14 +587,14 @@ e|gof jief gar nier cifgax longx liaox, ref dor diuf|ko³⁵ tɕiɛ³⁵ ka²¹ 
 e|gaif kar wox liex cairmox gax longx liaox, longx jiv liaor|kai³⁵ kʰa²¹ wo⁵⁵ liɛ⁵⁵ tsʰai²¹mo⁵⁵ ka⁵⁵ lũ⁵⁵ liau⁵⁵, lũ⁵⁵ tɕi⁵³ liau²¹|||这柴火背了好几年了，全烂了||38|141|3||||||0..0.1;1..1.2;2..3.1;5..6.1;6..7.1~
 e|bexliexsix longxgaxlax tuxtux liex laf liex|pɤ⁵⁵liɛ⁵⁵sɿ⁵⁵ lũ⁵⁵ka⁵⁵la⁵⁵ tʰu⁵⁵tʰu⁵⁵ liɛ⁵⁵ la³⁵ liɛ⁵⁵|||把烂梨子挑出来扔掉||38|142|3||||||0..2.1~
 e|cefsix longxgaxlax gav bur lanr senf|tsʰɤ³⁵sɿ⁵⁵ lũ⁵⁵ka⁵⁵la⁵⁵ ka⁵³ pu²¹ lã²¹ sẽ³⁵|||只剩几个烂烂的橘子||38|142|3||||||2..2.2~
-e|gaif sir longxgaxlaxcenrcenr liaor, duvbir bir mor manx liaox|kai³⁵ sɿ²¹ lũ⁵⁵ka⁵⁵la⁵⁵tsʰẽ²¹tsʰẽ²¹ liau²¹, tu⁵³pi²¹ pɨ²¹ mo²¹ mã⁵⁵ liau⁵⁵|||这肉烂兮兮的了，蛆生满了||38|142|3||||||0..0.1;1..1.1;4..8.1~
-e|gaif sir longxpergaf, havlier dox gaf tax|kai³⁵ sɿ²¹ lũ⁵⁵pʰɤ²¹ka³⁵, xa⁵³liɛ²¹ to⁵⁵ ka³⁵ tʰa⁵⁵|||这肉烂烂的，狗都不吃||38|142|3||||||0..0.1;1..1.1;3..6.1;4..7.1;5..9.1;6..8.1~
-e|kar longxpergaf wuf xixlanx mor seif|kʰa²¹ lũ⁵⁵pʰɤ²¹ka³⁵ wu³⁵ ɕi⁵⁵lã⁵⁵ mo²¹ sɤɪ³⁵|||烂烂的柴火难烧死了||38|142|3||||||0..3.2;3..5.1~
-e|gaif rar longxpergafcenrcenr, xinx sef liex laxxier xiaof|kai³⁵ za²¹ lũ⁵⁵pʰɤ²¹ka³⁵tsʰẽ²¹tsʰẽ²¹, ɕĩ⁵⁵ sɤ³⁵ liɛ⁵⁵ la⁵⁵ɕiɛ²¹ ɕiɛu³⁵|||这鸡烂兮兮的，兴许死有一段时间了||38|142|3||||||0..0.1;1..1.1;3..7.2;4..9.1~
-e|karkorlaoxsanx woftux kartongr longxpergafcenrcenr koufcair yir lar|kʰa²¹kʰo²¹lau⁵⁵sã⁵⁵ wo³⁵tʰu⁵⁵ kʰa²¹tʰũ²¹ lũ⁵⁵pʰɤ²¹ka³⁵tsʰẽ²¹tsʰẽ²¹ kʰou³⁵tsʰai²¹ ji²¹ la²¹|||那深山老林里到处都看见烂兮兮的木头||38|142|3||||||0..1.4;1..5.1;5..9.2~
+e|gaif sir longxgaxlaxcenrcenr liaor, duvbir bir mor manx liaox|kai³⁵ sɿ²¹ lũ⁵⁵ka⁵⁵la⁵⁵tsʰẽ²¹tsʰẽ²¹ liau²¹, tu⁵³pi²¹ pɨ²¹ mo²¹ mã⁵⁵ liau⁵⁵|||这肉烂兮兮的了，蛆生满了||38|142|3||||||0..0.1;1..1.1;2..2.3;4..8.1~
+e|gaif sir longxpergaf, havlier dox gaf tax|kai³⁵ sɿ²¹ lũ⁵⁵pʰɤ²¹ka³⁵, xa⁵³liɛ²¹ to⁵⁵ ka³⁵ tʰa⁵⁵|||这肉烂烂的，狗都不吃||38|142|3||||||0..0.1;1..1.1;2..2.2;3..6.1;4..7.1;5..9.1;6..8.1~
+e|kar longxpergaf wuf xixlanx mor seif|kʰa²¹ lũ⁵⁵pʰɤ²¹ka³⁵ wu³⁵ ɕi⁵⁵lã⁵⁵ mo²¹ sɤɪ³⁵|||烂烂的柴火难烧死了||38|142|3||||||0..3.2;1..0.2;3..5.1~
+e|gaif rar longxpergafcenrcenr, xinx sef liex laxxier xiaof|kai³⁵ za²¹ lũ⁵⁵pʰɤ²¹ka³⁵tsʰẽ²¹tsʰẽ²¹, ɕĩ⁵⁵ sɤ³⁵ liɛ⁵⁵ la⁵⁵ɕiɛ²¹ ɕiɛu³⁵|||这鸡烂兮兮的，兴许死有一段时间了||38|142|3||||||0..0.1;1..1.1;2..2.3;3..7.2;4..9.1~
+e|karkorlaoxsanx woftux kartongr longxpergafcenrcenr koufcair yir lar|kʰa²¹kʰo²¹lau⁵⁵sã⁵⁵ wo³⁵tʰu⁵⁵ kʰa²¹tʰũ²¹ lũ⁵⁵pʰɤ²¹ka³⁵tsʰẽ²¹tsʰẽ²¹ kʰou³⁵tsʰai²¹ ji²¹ la²¹|||那深山老林里到处都看见烂兮兮的木头||38|142|3||||||0..1.4;1..5.1;3..11.3;5..9.2~
 e|gof enrqief longx liaox, mefongr dox xiv dar|ko³⁵ ẽ²¹tɕʰiɛ³⁵ lũ⁵⁵ liau⁵⁵, mɤ³⁵wũ²¹ to⁵⁵ ɕi⁵³ ta²¹|||他耳朵聋了，打雷都听不见||38|142|3||||||0..0.1;1..1.2;4..6.2;5..8.1~
-e|gof longxtuxlongxpaix, gox dax sar lir jinxsenrhuif|ko³⁵ lũ⁵⁵tʰu⁵⁵lũ⁵⁵pʰai⁵⁵, ko⁵⁵ ta⁵⁵ sa²¹ li²¹ tɕĩ⁵⁵sẽ²¹xuei³⁵|||他聋头聋脑的，跟他说话费神||38|142|3||||||0..0.1;2..8.1;4..10.1;5..9.1;6..11.2~
-e|gof dafbinflaoxgax tir lier longxkexxirxir liaor|ko³⁵ ta³⁵pĩ³⁵lau⁵⁵ka⁵⁵ tʰi²¹ liɛ²¹ lũ⁵⁵kʰɤ⁵⁵ɕi²¹ɕi²¹ liau²¹|||他得了一场大病后瘦骨嶙峋的了||38|142|3||||||0..0.1;1..5.2~
+e|gof longxtuxlongxpaix, gox dax sar lir jinxsenrhuif|ko³⁵ lũ⁵⁵tʰu⁵⁵lũ⁵⁵pʰai⁵⁵, ko⁵⁵ ta⁵⁵ sa²¹ li²¹ tɕĩ⁵⁵sẽ²¹xuei³⁵|||他聋头聋脑的，跟他说话费神||38|142|3||||||0..0.1;1..1.4;2..8.1;4..10.1;5..9.1;6..11.2~
+e|gof dafbinflaoxgax tir lier longxkexxirxir liaor|ko³⁵ ta³⁵pĩ³⁵lau⁵⁵ka⁵⁵ tʰi²¹ liɛ²¹ lũ⁵⁵kʰɤ⁵⁵ɕi²¹ɕi²¹ liau²¹|||他得了一场大病后瘦骨嶙峋的了||38|142|3||||||0..0.1;1..5.2;4..8.4~
 e|enrqief woftux cer qievlir liaor gaov mor gar bor dor, aixtax longxsuxziif|ẽ²¹tɕʰiɛ³⁵ wo³⁵tʰu⁵⁵ tsʰɤ²¹ tɕʰiɛ⁵³li²¹ liau²¹ kau⁵³ mo²¹ ka²¹ po²¹ to²¹, ai⁵⁵tʰa⁵⁵ lũ⁵⁵su⁵⁵tsɿɪ³⁵|||耳朵里进水了要弄干，不然耳朵会灌脓||38|142|3||||||0..0.2;1..2.1;2..4.1;9..6.1;10..10.2~
 e|rar sox longr|za²¹ so⁵⁵ lũ²¹|||三只鸡||38|143|3||||||0..2.1;1..0.1;2..1.1~
 e|lafjix niex longr|la³⁵tɕi⁵⁵ niɛ⁵⁵ lũ²¹|||两头麂子||38|143|3||||||0..2.2;1..0.1;2..1.1~
@@ -615,15 +607,15 @@ e|tar rev longr|tʰa²¹ zɤ⁵³ lũ²¹|||四座塔||38|143|3||||||
 e|loxyoux niex longr|lo⁵⁵jiou⁵⁵ niɛ⁵⁵ lũ²¹|||两个寨子||38|143|3||||||0..2.2;1..0.1;2..1.1~
 e|cenrsif sox longr|tsʰẽ²¹sɿ³⁵ so⁵⁵ lũ²¹|||三个城市||38|143|3||||||0..2.2;1..0.1~
 e|gof longrbair biouf pox pif ar sar niex longr kax lur|ko³⁵ lũ²¹pai²¹ piou³⁵ pʰo⁵⁵ pʰɨ³⁵ a²¹ sa²¹ niɛ⁵⁵ lũ²¹ kʰa⁵⁵ lu²¹|||她今年已做了两桩事：娶媳妇、嫁女||38|143|3||||||1..1.2;4..11.2;6..8.1~
-e|woxzux longr|wo⁵⁵tsu⁵⁵ lũ²¹|||蛇年||38|143|3||||||
+e|woxzux longr|wo⁵⁵tsu⁵⁵ lũ²¹|||蛇年||38|143|3||||||0..0.1;1..1.1~
 e|niex longr sox longr|niɛ⁵⁵ lũ²¹ so⁵⁵ lũ²¹|||两三年||38|143|3||||||2..1.1;3..2.1~
 e|longrbair longr caf dax, xianx liex jinv mefzer, qinrnier youf jinv largar|lũ²¹pai²¹ lũ²¹ tsʰa³⁵ ta⁵⁵, ɕiã⁵⁵ liɛ⁵⁵ tɕĩ⁵³ mɤ³⁵tsɤ²¹, tɕʰĩ²¹niɛ²¹ jiou³⁵ tɕĩ⁵³ la²¹ka²¹|||今年年成不好，先前老是下雨，后面又老是天旱||38|143|3||||||0..0.2;1..2.2;2..5.1;3..4.1;7..11.2;9..16.1;11..19.2~
 e|longr caf mex gaif sirtier lax ker lifbux sir tiaox haif xir|lũ²¹ tsʰa³⁵ mɤ⁵⁵ kai³⁵ sɿ²¹tʰiɛ²¹ la⁵⁵ kʰɤ²¹ li³⁵pu⁵⁵ sɿ²¹ tʰiau⁵⁵ xaɪ³⁵ ɕi²¹|||年成好的话，这丘田能打十担稻谷||38|143|3||||||0..0.2;1..2.1;3..6.1;4..8.1;6..7.1;7..13.2;11..10.1~
-e|cixkax sanxsirpaix anf mivtanrlur yerlor bor ongr bor, miv dongrdongr tuv bor, longrkav|tsʰɿ⁵⁵kʰa⁵⁵ sã⁵⁵sɿ²¹pʰai⁵⁵ ã³⁵ mi⁵³tʰã²¹lu²¹ jiɛ²¹lo²¹ po²¹ wũ²¹ po²¹, mi⁵³ tũ²¹tũ²¹ tʰu⁵³ po²¹, lũ²¹kʰa⁵³|||过年三十夜，我们围着火坑坐着，烤着旺旺的火，守年||38|143|3||||||0..0.2;2..6.2;6..12.1;7..13.1;8..20.1~
+e|cixkax sanxsirpaix anf mivtanrlur yerlor bor ongr bor, miv dongrdongr tuv bor, longrkav|tsʰɿ⁵⁵kʰa⁵⁵ sã⁵⁵sɿ²¹pʰai⁵⁵ ã³⁵ mi⁵³tʰã²¹lu²¹ jiɛ²¹lo²¹ po²¹ wũ²¹ po²¹, mi⁵³ tũ²¹tũ²¹ tʰu⁵³ po²¹, lũ²¹kʰa⁵³|||过年三十夜，我们围着火坑坐着，烤着旺旺的火，守年||38|143|3||||||0..0.2;2..6.2;6..12.1;7..13.1;8..20.1;12..22.2~
 e|rar gox daofcaov biflax liex longr lier|za²¹ ko⁵⁵ tau³⁵tsʰau⁵³ pi³⁵la⁵⁵ liɛ⁵⁵ lũ²¹ liɛ²¹|||鸡把稻草抓得很乱||38|143|3||||||0..0.1;3..4.1~
 e|gof safqix longr bor lar|ko³⁵ sa³⁵tɕʰi⁵⁵ lũ²¹ po²¹ la²¹|||她头发乱着的||38|143|3||||||1..1.2~
 e|longrcexsox nier longrdenrwuv xir caf|lũ²¹tsʰɤ⁵⁵so⁵⁵ niɛ²¹ lũ²¹tẽ²¹wu⁵³ ɕi²¹ tsʰa³⁵|||龙车人的舞龙灯舞得好||38|143|3||||||2..4.3;3..8.1;4..9.1~
-e|anf ger duanxwuvtiefbax kax zux longrcuanrpar xif xinx box lax|ã³⁵ kɤ²¹ tuã⁵⁵wu⁵³tʰiɛ³⁵pa⁵⁵ kʰa⁵⁵ tsu⁵⁵ lũ²¹tsʰuã²¹pʰa²¹ ɕi³⁵ ɕĩ⁵⁵ po⁵⁵ la⁵⁵|||我们这里过大端午时兴划龙船||38|143|3||||||0..0.2;1..2.2~
+e|anf ger duanxwuvtiefbax kax zux longrcuanrpar xif xinx box lax|ã³⁵ kɤ²¹ tuã⁵⁵wu⁵³tʰiɛ³⁵pa⁵⁵ kʰa⁵⁵ tsu⁵⁵ lũ²¹tsʰuã²¹pʰa²¹ ɕi³⁵ ɕĩ⁵⁵ po⁵⁵ la⁵⁵|||我们这里过大端午时兴划龙船||38|143|3||||||0..0.2;1..2.2;5..10.3~
 e|ngaf loxzux zanfzix guaf tax, longr bor sifsix ar xirlanf|ŋa³⁵ lo⁵⁵tsu⁵⁵ tsã³⁵tsɿ⁵⁵ kua³⁵ tʰa⁵⁵, lũ²¹ po²¹ sɿ³⁵sɿ⁵⁵ a²¹ ɕi²¹lã³⁵|||我从来不挂蚊帐，（觉得）笼着（蚊帐）呼吸困难||38|143|3||||||0..0.1;1..1.2;2..5.2;7..18.2~
 e|baoxzix nianv longr|pau⁵⁵tsɿ⁵⁵ niã⁵³ lũ²¹|||两笼包子||38|143|3||||||1..0.1~
 e|rar yif longr|za²¹ ji³⁵ lũ²¹|||一笼鸡||38|143|3||||||0..2.1;1..0.1~
@@ -637,17 +629,17 @@ e|jiefmixtirkoftax hxerbar longv bor caxhox|tɕiɛ³⁵mi⁵⁵tʰi²¹kʰo³⁵
 e|safqix hxerbar longv bor bavcaf|sa³⁵tɕʰi⁵⁵ ɣɤ²¹pa²¹ lũ⁵³ po²¹ pa⁵³tsʰa³⁵|||长头发养着好看||38|144|3||||||0..1.2;1..0.1;2..3.1;4..5.2~
 e|mefzer liex cer longf liaox|mɤ³⁵tsɤ²¹ liɛ⁵⁵ tsʰɤ²¹ lũ³⁵ liau⁵⁵|||下雨后水浑了||38|144|3||||||0..0.2;2..3.1;3..4.1~
 e|nif cer tax longf, loxdiex bartir sixbax zaf lax|ni³⁵ tsʰɤ²¹ tʰa⁵⁵ lũ³⁵, lo⁵⁵tiɛ⁵⁵ pa²¹tʰi²¹ sɿ⁵⁵pa⁵⁵ tsa³⁵ la⁵⁵|||你别把水（弄）浑，别人在下面洗衣服||38|144|3||||||0..0.1;1..3.1;2..1.1;3..7.1;4..9.2;5..12.2;6..15.2~
-e|cer longfguxdier lax sux|tsʰɤ²¹ lũ³⁵ku⁵⁵tiɛ²¹ la⁵⁵ su⁵⁵|||一碗浑水||38|144|3||||||0..3.1;2..0.1;3..1.1~
+e|cer longfguxdier lax sux|tsʰɤ²¹ lũ³⁵ku⁵⁵tiɛ²¹ la⁵⁵ su⁵⁵|||一碗浑水||38|144|3||||||0..3.1;1..2.1;2..0.1;3..1.1~
 e|gaif cer longfguxdier, qivmor sixbax zaif xir|kai³⁵ tsʰɤ²¹ lũ³⁵ku⁵⁵tiɛ²¹, tɕʰi⁵³mo²¹ sɿ⁵⁵pa⁵⁵ tsaɪ³⁵ ɕi²¹|||这水浑浑的，怎么能洗衣服？||38|144|3||||||0..0.1;1..1.1;2..3.2;3..6.2;4..10.2;6..8.1~
-e|gaif cer longfguxdiergaflax, tax hur guf|kai³⁵ tsʰɤ²¹ lũ³⁵ku⁵⁵tiɛ²¹ka³⁵la⁵⁵, tʰa⁵⁵ xu²¹ ku³⁵|||这水是浑的，别喝了||38|144|3||||||0..0.1;1..1.1~
-e|gaif cer tanrtanx niex cer ruanf cerzax liex longfguxdierkuairkuair liaor|kai³⁵ tsʰɤ²¹ tʰã²¹tʰã⁵⁵ niɛ⁵⁵ tsʰɤ²¹ zuã³⁵ tsʰɤ²¹tsa⁵⁵ liɛ⁵⁵ lũ³⁵ku⁵⁵tiɛ²¹kʰuai²¹kʰuai²¹ liau²¹|||这水塘的水水牛洗过澡后浑刮刮的了||38|144|3||||||0..0.1;1..4.1;4..1.1;5..5.2~
-e|gaif cer longfguxdiercenrcenr, ngaf hur gev|kai³⁵ tsʰɤ²¹ lũ³⁵ku⁵⁵tiɛ²¹tsʰẽ²¹tsʰẽ²¹, ŋa³⁵ xu²¹ kɤ⁵³|||这水浑沉沉的，我不敢喝||38|144|3||||||0..0.1;1..1.1;3..7.1~
+e|gaif cer longfguxdiergaflax, tax hur guf|kai³⁵ tsʰɤ²¹ lũ³⁵ku⁵⁵tiɛ²¹ka³⁵la⁵⁵, tʰa⁵⁵ xu²¹ ku³⁵|||这水是浑的，别喝了||38|144|3||||||0..0.1;1..1.1;2..3.1~
+e|gaif cer tanrtanx niex cer ruanf cerzax liex longfguxdierkuairkuair liaor|kai³⁵ tsʰɤ²¹ tʰã²¹tʰã⁵⁵ niɛ⁵⁵ tsʰɤ²¹ zuã³⁵ tsʰɤ²¹tsa⁵⁵ liɛ⁵⁵ lũ³⁵ku⁵⁵tiɛ²¹kʰuai²¹kʰuai²¹ liau²¹|||这水塘的水水牛洗过澡后浑刮刮的了||38|144|3||||||0..0.1;1..4.1;4..1.1;5..5.2;8..11.3~
+e|gaif cer longfguxdiercenrcenr, ngaf hur gev|kai³⁵ tsʰɤ²¹ lũ³⁵ku⁵⁵tiɛ²¹tsʰẽ²¹tsʰẽ²¹, ŋa³⁵ xu²¹ kɤ⁵³|||这水浑沉沉的，我不敢喝||38|144|3||||||0..0.1;1..1.1;2..2.3;3..7.1~
 e|gaif zirhxer lafbiex tixkux tur longf jix taxtiux|kai³⁵ tsɿ²¹ɣɤ²¹ la³⁵piɛ⁵⁵ tʰi⁵⁵kʰu⁵⁵ tʰu²¹ lũ³⁵ tɕi⁵⁵ tʰa⁵⁵tʰiu⁵⁵|||这些米坛子里不能全装下？||38|144|3||||||0..0.2;1..2.1;3..3.2;7..6.2~
 e|nif sav mer sunrzir lax pix longf box lox|ni³⁵ sa⁵³ mɤ²¹ suẽ²¹tsɿ²¹ la⁵⁵ pʰi⁵⁵ lũ³⁵ po⁵⁵ lo⁵⁵|||你冷的话笼一件毛衣吧||38|144|3||||||0..0.1;1..1.1;3..7.2;4..5.1;5..6.1~
 e|gof sixbaxjiefjiex woftux longf box, xinx sav lier|ko³⁵ sɿ⁵⁵pa⁵⁵tɕiɛ³⁵tɕiɛ⁵⁵ wo³⁵tʰu⁵⁵ lũ³⁵ po⁵⁵, ɕĩ⁵⁵ sa⁵³ liɛ²¹|||他把手笼在衣袖里，兴许很冷||38|144|3||||||0..0.1;1..5.2;2..7.1;5..9.2;6..12.1~
 e|ngaf zaovhuanr gaf dax, lifax lier maxgir lier|ŋa³⁵ tsau⁵³xuã²¹ ka³⁵ ta⁵⁵, li³⁵a⁵⁵ liɛ²¹ ma⁵⁵kɨ²¹ liɛ²¹|||我没吃早饭，饿得很心慌||38|145|3||||||0..0.1;1..3.2;2..2.1;3..1.1;4..6.1;6..9.2~
 e|aix lanrcanr gaox gaxcax gar zuxzux bor gev, ngaf zuxzux liex jiour maxgir|ai⁵⁵ lã²¹tsʰã²¹ kau⁵⁵ ka⁵⁵tsʰa⁵⁵ ka²¹ tsu⁵⁵tsu⁵⁵ po²¹ kɤ⁵³, ŋa³⁵ tsu⁵⁵tsu⁵⁵ liɛ⁵⁵ tɕiou²¹ ma⁵⁵kɨ²¹|||那高处站着怕，我站了就心慌||38|145|3||||||0..0.1;5..3.1;7..5.1;8..7.1;9..8.1;12..11.2~
-e|cixtux liex qiev riix, nif dor maxmur laox div|tsʰɿ⁵⁵tʰu⁵⁵ liɛ⁵⁵ tɕʰiɛ⁵³ zɿɪ⁵⁵, ni³⁵ to²¹ ma⁵⁵mu²¹ lau⁵⁵ ti⁵³|||读书后要去做什么，你自己要（有）个数||38|145|3||||||0..0.2;2..6.2;4..9.1;5..10.2;8..12.1~
+e|cixtux liex qiev riix, nif dor maxmur laox div|tsʰɿ⁵⁵tʰu⁵⁵ liɛ⁵⁵ tɕʰiɛ⁵³ zɿɪ⁵⁵, ni³⁵ to²¹ ma⁵⁵mu²¹ lau⁵⁵ ti⁵³|||读书后要去做什么，你自己要（有）个数||38|145|3||||||0..0.2;2..6.2;3..5.1;4..9.1;5..10.2;8..12.1~
 e|gaif sar rix rix tix ngaf dor mavmurxief|kai³⁵ sa²¹ zɿ⁵⁵ zɿ⁵⁵ tʰi⁵⁵ ŋa³⁵ to²¹ ma⁵³mu²¹ɕiɛ³⁵|||这事能不能做我自己有数||38|145|3||||||0..0.1;1..1.1;3..5.1;4..3.2;5..7.2;6..6.1;7..9.2~
 e|gaif cov lax six woftux suf jiv dor ngaf mavmurtaif|kai³⁵ tsʰo⁵³ la⁵⁵ sɿ⁵⁵ wo³⁵tʰu⁵⁵ su³⁵ tɕi⁵³ to²¹ ŋa³⁵ ma⁵³mu²¹tʰai³⁵|||这房子要一个月内修完我没有数||38|145|3||||||0..0.1;1..1.2;3..4.3;5..8.1;6..9.1;7..3.1;8..10.1~
 e|gof maxparguaf liex gefwuaix nianrqinx niex|ko³⁵ ma⁵⁵pʰa²¹kua³⁵ liɛ⁵⁵ kɤ³⁵wuai⁵⁵ niã²¹tɕʰĩ⁵⁵ niɛ⁵⁵|||他刮了胡子，（显得）格外年轻些||38|145|3||||||0..0.1;3..10.2;4..12.2~
@@ -660,7 +652,7 @@ e|anf cox taxniex niex karkor marrarmarrar|ã³⁵ tsʰo⁵⁵ tʰa⁵⁵niɛ⁵
 e|aix cixkixtax gar cixcix af liex martarhur|ai⁵⁵ tsʰɿ⁵⁵kʰɨ⁵⁵tʰa⁵⁵ ka²¹ tsʰɿ⁵⁵tsʰɿ⁵⁵ a³⁵ liɛ⁵⁵ ma²¹tʰa²¹xu²¹|||那纸上字写得密密麻麻的||38|146|3||||||0..0.1;1..1.1;3..3.1;4..4.1;6..6.4~
 e|gof guf gar bursir zir lier marzirmartar|ko³⁵ ku³⁵ ka²¹ pu²¹sɿ²¹ tsɿ²¹ liɛ²¹ ma²¹tsɿ²¹ma²¹tʰa²¹|||他脸上长青春痘后麻子麻它的||38|146|3||||||0..0.1;1..1.1;2..2.1;6..8.4~
 e|nix marhuanr liaor|ni⁵⁵ ma²¹xuã²¹ liau²¹|||麻烦你了||38|146|3||||||0..2.1;1..0.2~
-e|gaif sar ngaf dor riix xir, loxdiex marhuanf tax|kai³⁵ sa²¹ ŋa³⁵ to²¹ zɿɪ⁵⁵ ɕi²¹, lo⁵⁵tiɛ⁵⁵ ma²¹xuã³⁵ tʰa⁵⁵|||这事我自己可以做，不去麻烦别人||38|146|3||||||0..0.1;1..1.1;2..3.2;3..2.1;5..5.2;6..13.2~
+e|gaif sar ngaf dor riix xir, loxdiex marhuanf tax|kai³⁵ sa²¹ ŋa³⁵ to²¹ zɿɪ⁵⁵ ɕi²¹, lo⁵⁵tiɛ⁵⁵ ma²¹xuã³⁵ tʰa⁵⁵|||这事我自己可以做，不去麻烦别人||38|146|3||||||0..0.1;1..1.1;2..3.2;3..2.1;4..7.1;5..5.2;6..13.2~
 e|afnix par pux margaf liex qiev dor havtaof|a³⁵ni⁵⁵ pʰa²¹ pʰu⁵⁵ ma²¹ka³⁵ liɛ⁵⁵ tɕʰiɛ⁵³ to²¹ xa⁵³tʰaiu³⁵|||我爷爷糊涂后什么都不知道了||38|146|3||||||1.2.1.2;3..3.2;5..6.2;7..9.3~
 e|gof niex jir marlarmarlar kixsix lier|ko³⁵ niɛ⁵⁵ tɕi²¹ ma²¹la²¹ma²¹la²¹ kʰɨ⁵⁵sɿ⁵⁵ liɛ²¹|||她的脚在麻拉麻拉地抖||38|146|3||||||2..2.1;3..4.4~
 e|aix kaftixkoxlox kifkix tix bor daf, marlaixmarlaix|ai⁵⁵ kʰa³⁵tʰi⁵⁵kʰo⁵⁵lo⁵⁵ kʰɨ³⁵kʰɨ⁵⁵ tʰi⁵⁵ po²¹ ta³⁵, ma²¹lai⁵⁵ma²¹lai⁵⁵|||那饭提篮没挂好，要掉要掉的||38|146|3||||||0..0.1;2..5.1;5..4.1;6..8.4~
@@ -689,7 +681,7 @@ e|huaxjiaox zef maf, haxcex tuf peiv dianf laf|xua⁵⁵tɕiau⁵⁵ tsɤ³⁵ m
 e|livtir guxdux xir jioux liaox, jir mafgaxlax|li⁵³tʰi²¹ ku⁵⁵tu⁵⁵ ɕi²¹ tɕiou⁵⁵ liau⁵⁵, tɕi²¹ ma³⁵ka⁵⁵la⁵⁵|||在地上蹲久了，脚麻麻的||38|148|3||||||0..1.2;5..7.1;6..8.2~
 e|gaif rof sir gaf liex zef mafgaxlax, kenvdenf coxbux laf box lax|kai³⁵ zo³⁵ sɿ²¹ ka³⁵ liɛ⁵⁵ tsɤ³⁵ ma³⁵ka⁵⁵la⁵⁵, kʰẽ⁵³tẽ³⁵ tsʰo⁵⁵pu⁵⁵ la³⁵ po⁵⁵ la⁵⁵|||这羊肉吃了口麻麻的，肯定是放了花椒||38|148|3||||||0..0.1;1..1.1;2..2.1;3..3.1;5..5.1;6..6.2;7..10.2;8..15.2;9..13.1~
 e|gaif zirhxer maifxianxxief, tiefbax tiefbax|kai³⁵ tsɿ²¹ɣɤ²¹ mai³⁵ɕiã⁵⁵ɕiɛ³⁵, tʰiɛ³⁵pa⁵⁵ tʰiɛ³⁵pa⁵⁵|||这米有卖相，（颗粒）大大的||38|148|3||||||0..0.1;1..1.1;3..10.1;4..11.2~
-e|gaif befcaix hxextax tiexperdongrgaf poxlax, maifxianx dianf dox taif|kai³⁵ pɤ³⁵tsʰai⁵⁵ ɣɤ⁵⁵tʰa⁵⁵ tʰiɛ⁵⁵pʰɤ²¹tũ²¹ka³⁵ pʰo⁵⁵la⁵⁵, mai³⁵ɕiã⁵⁵ tiã³⁵ to⁵⁵ tʰai³⁵|||这白菜叶子虫眼多，一点儿卖相都没有||38|148|3||||||0..0.1;2..3.2;4..7.1;5..12.2;6..9.2;7..14.1;8..15.2~
+e|gaif befcaix hxextax tiexperdongrgaf poxlax, maifxianx dianf dox taif|kai³⁵ pɤ³⁵tsʰai⁵⁵ ɣɤ⁵⁵tʰa⁵⁵ tʰiɛ⁵⁵pʰɤ²¹tũ²¹ka³⁵ pʰo⁵⁵la⁵⁵, mai³⁵ɕiã⁵⁵ tiã³⁵ to⁵⁵ tʰai³⁵|||这白菜叶子虫眼多，一点儿卖相都没有||38|148|3||||||0..0.1;2..3.2;3..5.2;4..7.1;5..12.2;6..9.2;7..14.1;8..15.2~
 e|korhar sar lir maox, nif mer tax dief|kʰo²¹xa²¹ sa²¹ li²¹ mau⁵⁵, ni³⁵ mɤ²¹ tʰa⁵⁵ tiɛ³⁵|||阔下说话莽，你别往心里去||38|149|3||||||0..0.2;1..3.1;2..2.1;4..6.1;5..9.2;6..7.1~
 e|gof nianrqix wor, sar lir yerrix huanf maoxgaxlax|ko³⁵ niã²¹tɕʰi⁵⁵ wo²¹, sa²¹ li²¹ jiɛ²¹zɿ⁵⁵ xuã³⁵ mau⁵⁵ka⁵⁵la⁵⁵|||他年轻啊，说话做事总是莽莽的||38|149|3||||||0..0.1;3..6.1;4..5.1;5..7.2;6..9.2;7..11.2~
 e|ngaf qiev rix dox maor, loxzux bifxix dax|ŋa³⁵ tɕʰiɛ⁵³ zɿ⁵⁵ to⁵⁵ mau²¹, lo⁵⁵tsu⁵⁵ pi³⁵ɕi⁵⁵ ta⁵⁵|||我做什么都毛，从来不仔细||38|149|3||||||0..0.1;1..2.2;2..1.1;3..4.1;5..7.2;6..10.2~
@@ -737,11 +729,11 @@ e|gaif kaxpeix manfmanx|kai³⁵ kʰa⁵⁵pʰei⁵⁵ mã³⁵mã⁵⁵|||这�
 e|sirtor manfmanx|sɿ²¹tʰo²¹ mã³⁵mã⁵⁵|||大蒜瓣瓣||38|152|3||||||0..0.2;1..2.2~
 e|cenrzir manfmanx|tsʰẽ²¹tsɿ²¹ mã³⁵mã⁵⁵|||柚子瓣瓣||38|152|3||||||1..2.2~
 e|diexhix meir sir lar huf, meirdaorhux rix dox hux|tiɛ⁵⁵xɨ⁵⁵ mei²¹ sɿ²¹ la²¹ xu³⁵, mei²¹tau²¹xu⁵⁵ zɿ⁵⁵ to⁵⁵ xu⁵⁵|||豆腐开始长霉了，可以做霉豆腐了||38|152|3||||||0..0.2;5..11.3;6..10.1;7.2.8.2~
-e|mef yifxianx zer liex cuv cixpeix meir jir liaox|mɤ³⁵ ji³⁵ɕiã⁵⁵ tsɤ²¹ liɛ⁵⁵ tsʰu⁵³ tsʰɿ⁵⁵pʰei⁵⁵ mei²¹ tɕi²¹ liau⁵⁵|||下了一向雨，屋子里的书全都霉了||38|152|3||||||1..2.2;4..6.2;5..10.1~
+e|mef yifxianx zer liex cuv cixpeix meir jir liaox|mɤ³⁵ ji³⁵ɕiã⁵⁵ tsɤ²¹ liɛ⁵⁵ tsʰu⁵³ tsʰɿ⁵⁵pʰei⁵⁵ mei²¹ tɕi²¹ liau⁵⁵|||下了一向雨，屋子里的书全都霉了||38|152|3||||||0..4.1;1..2.2;4..6.2;5..10.1~
 e|ngaf laiv jief meir, pair caif laf bux dox zuax tir daf|ŋa³⁵ lai⁵³ tɕiɛ³⁵ mei²¹, pʰai²¹ tsʰai³⁵ la³⁵ pu⁵⁵ to⁵⁵ tsua⁵⁵ tʰi²¹ ta³⁵|||我今天手气霉，一张好牌都没抓到||38|152|3||||||0..0.1;1..1.2;2..3.2;4..10.1;5..9.1;8..11.1;9..13.1;11..12.1~
-e|jiv mefzer, savzuf daf niex sixbax dox meirsirdongvdongv liaox|tɕi⁵³ mɤ³⁵tsɤ²¹, sa⁵³tsu³⁵ ta³⁵ niɛ⁵⁵ sɿ⁵⁵pa⁵⁵ to⁵⁵ mei²¹sɿ²¹tũ⁵³tũ⁵³ liau⁵⁵|||老是下雨，冬天穿过的衣服都长霉翻天的了||38|152|3||||||1..2.2;2..5.2;5..10.2;6..12.1~
+e|jiv mefzer, savzuf daf niex sixbax dox meirsirdongvdongv liaox|tɕi⁵³ mɤ³⁵tsɤ²¹, sa⁵³tsu³⁵ ta³⁵ niɛ⁵⁵ sɿ⁵⁵pa⁵⁵ to⁵⁵ mei²¹sɿ²¹tũ⁵³tũ⁵³ liau⁵⁵|||老是下雨，冬天穿过的衣服都长霉翻天的了||38|152|3||||||1..2.2;2..5.2;5..10.2;6..12.1;7..13.4~
 e|qievlier meirhuvmeirsir liaor, nif tax gaf gux|tɕʰiɛ⁵³liɛ²¹ mei²¹xu⁵³mei²¹sɿ²¹ liau²¹, ni³⁵ tʰa⁵⁵ ka³⁵ ku⁵⁵|||糍粑霉乎霉天的了，你别吃了||38|152|3||||||0..0.2;1..2.4;3..9.1;4..10.1;5..11.1~
-e|gaif mivtanrlongr miv cairmof yifbanx lof daox, koxlaix gar nier sirlarrur dox meirhuvhuv liaox|kai³⁵ mi⁵³tʰã²¹lũ²¹ mi⁵³ tsʰai²¹mo³⁵ ji³⁵pã⁵⁵ lo³⁵ tau⁵⁵, kʰo⁵⁵lai⁵⁵ ka²¹ niɛ²¹ sɿ²¹la²¹zu²¹ to⁵⁵ mei²¹xu⁵³xu⁵³ liau⁵⁵|||这火坑上已好一阵子没烧火了，炕上的腊肉都霉乎乎的了||38|153|3||||||0..0.1;2..1.1;4..5.4;8..15.1;9..16.1;10..17.2;11..19.1;12..20.3~
+e|gaif mivtanrlongr miv cairmof yifbanx lof daox, koxlaix gar nier sirlarrur dox meirhuvhuv liaox|kai³⁵ mi⁵³tʰã²¹lũ²¹ mi⁵³ tsʰai²¹mo³⁵ ji³⁵pã⁵⁵ lo³⁵ tau⁵⁵, kʰo⁵⁵lai⁵⁵ ka²¹ niɛ²¹ sɿ²¹la²¹zu²¹ to⁵⁵ mei²¹xu⁵³xu⁵³ liau⁵⁵|||这火坑上已好一阵子没烧火了，炕上的腊肉都霉乎乎的了||38|153|3||||||0..0.1;1..1.2;2..11.1;4..5.4;8..15.1;9..16.1;10..17.2;11..19.1;12..20.3~
 e|ngaf arbax bor cofzix mex renf liaox hongr, mergur tuf meivhur daf|ŋa³⁵ a²¹pa⁵⁵ po²¹ tsʰo³⁵tsɿ⁵⁵ mɤ⁵⁵ zẽ³⁵ liau⁵⁵ xũ²¹, mɤ²¹ku²¹ tʰu³⁵ mei⁵³xu²¹ ta³⁵|||我虽然向父亲认了错，但心里不服气||38|153|3||||||0..0.1;1..4.2;5..6.1;10..14.2~
 e|kof nianx menr|kʰo³⁵ niã⁵⁵ mẽ²¹|||两门课||38|153|3||||||
 e|souvnir yif menr|sou⁵³ni²¹ ji³⁵ mẽ²¹|||一门手艺||38|153|3||||||0..2.2~
@@ -820,7 +812,7 @@ e|gof ngax dax sevlir daf jiouf ngaf niex karmongr tav, ngaf mievraf henr|ko³�
 e|aix rofbix mier mier mofhur lar|ai⁵⁵ zo³⁵pi⁵⁵ miɛ²¹ miɛ²¹ mo³⁵xu²¹ la²¹|||那小羊在咩咩地叫||38|158|3||||||0..0.1;1..1.2;5..3.1~
 e|parpux muvnier mier lar, gof wor suiv|pʰa²¹pʰu⁵⁵ mu⁵³niɛ²¹ miɛ²¹ la²¹, ko³⁵ wo²¹ suɪ⁵³|||爷爷在篾竹子，他将要织背篓||38|158|3||||||0..0.2;1..4.2;3..2.1;4..7.1;5..11.2;6..10.1~
 e|miv dav daof, laox mief|mi⁵³ ta⁵³ tau³⁵, lau⁵⁵ miɛ³⁵|||火已熄了，吹（燃）一下||38|159|3||||||0..0.1;4..5.1~
-e|qianxqir mief|tɕʰiã⁵⁵tɕʰi²¹ miɛ³⁵|||吹唢呐||38|159|3||||||
+e|qianxqir mief|tɕʰiã⁵⁵tɕʰi²¹ miɛ³⁵|||吹唢呐||38|159|3||||||1..0.1~
 e|tieftiex ngaf diex mief xix sour daf, gof dor mief xix|tʰiɛ³⁵tʰiɛ⁵⁵ ŋa³⁵ tiɛ⁵⁵ miɛ³⁵ ɕi⁵⁵ sou²¹ ta³⁵, ko³⁵ to²¹ miɛ³⁵ ɕi⁵⁵|||灯不是我灭的，是它自己灭的||38|159|3||||||1..3.1;5..2.1;6..1.1;7.2.9.2~
 e|nief hux, aix tieftiex mief box|niɛ³⁵ xu⁵⁵, ai⁵⁵ tʰiɛ³⁵tʰiɛ⁵⁵ miɛ³⁵ po⁵⁵|||要睡了，把那灯灭了||38|159|3||||||0..1.1;1..0.1;2..5.1~
 e|gaif bovlir cixtux henx, anf loxyoux minryifzuf liaox|kai³⁵ po⁵³li²¹ tsʰɿ⁵⁵tʰu⁵⁵ xẽ⁵⁵, ã³⁵ lo⁵⁵jiou⁵⁵ mĩ²¹ji³⁵tsu³⁵ liau⁵⁵|||这孩子读书厉害，在我们寨上出名了||38|159|3||||||0..0.1;1..1.2;2..3.2;4..9.2;5..11.2;6..13.2~
@@ -876,7 +868,7 @@ e|gof laf pex mursarlievliev, xiaov qiev gaov lar|ko³⁵ la³⁵ pʰɤ⁵⁵ mu
 e|gof niex murqirmursar nif bex xif|ko³⁵ niɛ⁵⁵ mu²¹tɕʰi²¹mu²¹sa²¹ ni³⁵ pɤ⁵⁵ ɕi³⁵|||她的梦里梦话你也信？||38|163|3||||||2..4.2;3..6.1;4..7.1~
 e|ngaf paivlanr anf parpux dax murdaxyir lier|ŋa³⁵ pʰai⁵³lã²¹ ã³⁵ pʰa²¹pʰu⁵⁵ ta⁵⁵ mu²¹ta⁵⁵ji²¹ liɛ²¹|||我昨晚梦见了我爷爷||38|163|3||||||0..0.1;1..1.2;3..7.2;5..3.2~
 e|ngaf paixlanr murzir lar|ŋa³⁵ pʰai⁵⁵lã²¹ mu²¹tsɿ²¹ la²¹|||我昨晚一直在做梦||38|163|3||||||0..0.1;1..1.2;2..6.2;3..5.1~
-e|cuxzongx dox tux box dax, jiouf dafxiaor tux cax, nif murzir lar huf|tsʰu⁵⁵tsũ⁵⁵ to⁵⁵ tʰu⁵⁵ po⁵⁵ ta⁵⁵, tɕiou³⁵ ta³⁵ɕiau²¹ tʰu⁵⁵ tsʰa⁵⁵, ni³⁵ mu²¹tsɿ²¹ la²¹ xu³⁵|||初中都没上，就想上大学，你在做梦||38|163|3||||||1..2.1;4..3.1;6..9.2;9..12.1;10..14.2;11..13.1~
+e|cuxzongx dox tux box dax, jiouf dafxiaor tux cax, nif murzir lar huf|tsʰu⁵⁵tsũ⁵⁵ to⁵⁵ tʰu⁵⁵ po⁵⁵ ta⁵⁵, tɕiou³⁵ ta³⁵ɕiau²¹ tʰu⁵⁵ tsʰa⁵⁵, ni³⁵ mu²¹tsɿ²¹ la²¹ xu³⁵|||初中都没上，就想上大学，你在做梦||38|163|3||||||0..0.2;1..2.1;4..3.1;6..9.2;9..12.1;10..14.2;11..13.1~
 e|korhar nianrjir suanv, murxinr xief|kʰo²¹xa²¹ niã²¹tɕi²¹ suã⁵³, mu²¹ɕĩ²¹ ɕiɛ³⁵|||阔下年纪小，（但）有心计||38|163|3||||||0..0.2;1..2.2;2..4.1;3..10.2~
 e|gongxcenr hef bar, zixgex murxinr taif liex qivmor rix xix caf|kũ⁵⁵tsʰẽ²¹ xɤ³⁵ pa²¹, tsɿ⁵⁵kɤ⁵⁵ mu²¹ɕĩ²¹ tʰai³⁵ liɛ⁵⁵ tɕʰi⁵³mo²¹ zɿ⁵⁵ ɕi⁵⁵ tsʰa³⁵|||这么大的工程，前面没有计划怎么做得好？||38|163|3||||||1..0.2;2..2.1;3..7.2;4..11.2;5..9.2;7..13.2;8..15.1;9..16.1;10..17.1~
 e|murxinrqiv mor caf liex zaif rix|mu²¹ɕĩ²¹tɕʰi⁵³ mo²¹ tsʰa³⁵ liɛ⁵⁵ tsai³⁵ zɿ⁵⁵|||计划好了再去做||38|163|3||||||0..0.2;2..2.1;4..4.1;5..6.1~
@@ -929,7 +921,7 @@ e|muflanx mer hufnix niex kax cax liaox|mu³⁵lã⁵⁵ mɤ²¹ xu³⁵ni⁵⁵
 e|gof songxkox liaox mer nif gox laf dongx zef|ko³⁵ sũ⁵⁵kʰo⁵⁵ liau⁵⁵ mɤ²¹ ni³⁵ ko⁵⁵ la³⁵ tũ⁵⁵ tsɤ³⁵|||她回来了嚜你告诉她一下||38|166|3||||||1..1.1;4..5.1;6..9.1;7..10.1;8..6.2~
 e|nif lifax liaox mer gaf piex|ni³⁵ li³⁵a⁵⁵ liau⁵⁵ mɤ²¹ ka³⁵ pʰiɛ⁵⁵|||你饿了嚜先吃||38|166|3||||||0..0.1;4..5.1~
 e|afnix mer gox horlier bafbaovjix, gof afnix qifqix lox suanf dax|a³⁵ni⁵⁵ mɤ²¹ ko⁵⁵ xo²¹liɛ²¹ pa³⁵pau⁵³tɕi⁵⁵, ko³⁵ a³⁵ni⁵⁵ tɕʰi³⁵tɕʰi⁵⁵ lo⁵⁵ suã³⁵ ta⁵⁵|||我们嚜拿他当宝贝，他却没把我们算人||38|166|3||||||0..0.2;2..4.1;3..3.1;5..9.1;6..13.2;8..16.1;9..15.1;10..11.1~
-e|mef mer ongr xir civ, mef gav bur lanf zer daf|mɤ³⁵ mɤ²¹ wũ²¹ ɕi²¹ tsʰɿ⁵³, mɤ³⁵ ka⁵³ pu²¹ lã³⁵ tsɤ²¹ ta³⁵|||雷嚜打得大，但没下几滴雨||38|166|3||||||3..2.1;4..4.1;10..7.1~
+e|mef mer ongr xir civ, mef gav bur lanf zer daf|mɤ³⁵ mɤ²¹ wũ²¹ ɕi²¹ tsʰɿ⁵³, mɤ³⁵ ka⁵³ pu²¹ lã³⁵ tsɤ²¹ ta³⁵|||雷嚜打得大，但没下几滴雨||38|166|3||||||3..2.1;4..4.1;5..11.1;10..7.1~
 e|sifhuax lir mer nif dor bex rix mor caf box dax|sɿ³⁵xua⁵⁵ li²¹ mɤ²¹ ni³⁵ to²¹ pɤ⁵⁵ zɿ⁵⁵ mo²¹ tsʰa³⁵ po⁵⁵ ta⁵⁵|||说实话嚜你自己也没有做好||38|166|3||||||0..1.2;3..4.1;4..5.2;5..7.1;6..10.1;8..11.1;10..8.2~
 e|laofzix mer ngaf youf kar woiv dor|lau³⁵tsɿ⁵⁵ mɤ²¹ ŋa³⁵ jiou³⁵ kʰa²¹ woɪ⁵³ to²¹|||明天嚜我又要去背柴火||38|166|3||||||0..0.2;2..3.1;3..4.1;4..8.2;6..5.1~
 e|gaif bovlir merxier, wuf laox kav dor kax tix|kai³⁵ po⁵³li²¹ mɤ²¹ɕiɛ²¹, wu³⁵ lau⁵⁵ kʰa⁵³ to²¹ kʰa⁵⁵ tʰi⁵⁵|||这孩子只晓得吃饭，守一头牛都守不了||38|166|3||||||0..0.1;1..1.2;5..9.1;7..14.1~
@@ -937,7 +929,6 @@ e|gof zaor liex sox longx merdif liaox|ko³⁵ tsau²¹ liɛ⁵⁵ so⁵⁵ lũ�
 e|anf yer gaif zux sir aof dianv merdif yex lax hux|ã³⁵ jiɛ²¹ kaɪ³⁵ tsu⁵⁵ sɿ²¹ au³⁵ tiã⁵³ mɤ²¹ti³⁵ jiɛ⁵⁵ la⁵⁵ xu⁵⁵|||我们去吃饭时将近到十二点了||38|166|3||||||0..0.2;7..6.2;8..8.1~
 e|ngaf sifsir merdif hxif lax hux|ŋa³⁵ sɿ³⁵sɿ²¹ mɤ²¹ti³⁵ ɣɨ³⁵ la⁵⁵ xu⁵⁵|||我将近四十（岁）了||38|166|3||||||0..0.1;1..3.2;2..1.2~
 e|ngaf mertar liex gof laiv enrziif|ŋa³⁵ mɤ²¹tʰa²¹ liɛ⁵⁵ ko³⁵ lai⁵³ ẽ²¹tsɿɪ³⁵|||我预感他今天会来||38|166|3||||||0..0.1;1..1.2;3..3.1;4..4.2~
-e|mef gar meflaxongr xief|mɤ³⁵ ka²¹ mɤ³⁵la⁵⁵wũ²¹ ɕiɛ³⁵|||天上有云||38|166|3||||||0..0.1;1..1.1;2..3.1~
 e|laix mef hanf caf daox|lai⁵⁵ mɤ³⁵ xã³⁵ tsʰa³⁵ tau⁵⁵|||今天天不怎么好了||38|166|3||||||0..0.2;1..2.1;3..6.1~
 e|mef nif qivmor lox hanf qiax|mɤ³⁵ ni³⁵ tɕʰi⁵³mo²¹ lo⁵⁵ xã³⁵ tɕʰia⁵⁵|||天！你怎么这么欺负人？||38|166|3||||||0..0.1;1..2.1;2..3.2;3..9.1;4..5.2;5..7.2~
 e|mefyiflaxbiev lier biev|mɤ³⁵ji³⁵la⁵⁵piɛ⁵³ liɛ²¹ piɛ⁵³|||不停地闪电||38|166|3||||||0..3.2~
@@ -952,14 +943,14 @@ e|ngaf mefbax bor nief henv|ŋa³⁵ mɤ³⁵pa⁵⁵ po²¹ niɛ³⁵ xẽ⁵³
 e|ngaf mefbaxhuanxtianx yif gaox genxkex liex sergurlix dox dif liaox|ŋa³⁵ mɤ³⁵pa⁵⁵xuã⁵⁵tʰiã⁵⁵ ji³⁵ kau⁵⁵ kẽ⁵⁵kʰɤ⁵⁵ liɛ⁵⁵ sɤ²¹ku²¹li⁵⁵ to⁵⁵ ti³⁵ liau⁵⁵|||我翻天摔了一跤，屁股都（摔）疼了||38|167|3||||||0..0.1;1..1.2;6..8.2;7..10.1~
 e|hurpar tuf yaof laf liex songf mefbaxhuanxtianx jiv liaor|xu²¹pʰa²¹ tʰu³⁵ jiau³⁵ la³⁵ liɛ⁵⁵ sũ³⁵ mɤ³⁵pa⁵⁵xuã⁵⁵tʰiã⁵⁵ tɕi⁵³ liau²¹|||河里洒农药了，鱼全都翻天了||38|167|3||||||0..0.1;2..4.1;5..7.1;6..10.2~
 e|mefbianf lur, lifbux lanrlanf tiux|mɤ³⁵piã³⁵ lu²¹, li³⁵pu⁵⁵ lã²¹lã³⁵ tʰiu⁵⁵|||变天了，稻谷不能晒了||38|167|3||||||0..0.2;2..4.2;3..8.1;4..6.2~
-e|mef gax niex zer liaor, laiv mefpoxliaox sixlanx zaf caf|mɤ³⁵ ka⁵⁵ niɛ⁵⁵ tsɤ²¹ liau²¹, lai⁵³ mɤ³⁵pʰo⁵⁵liau⁵⁵ sɿ⁵⁵lã⁵⁵ tsa³⁵ tsʰa³⁵|||下几天雨了，今天开天了好洗被子||38|167|3||||||1..1.1;2..2.1;5..6.2;7..13.2;8..12.1;9..11.1~
+e|mef gax niex zer liaor, laiv mefpoxliaox sixlanx zaf caf|mɤ³⁵ ka⁵⁵ niɛ⁵⁵ tsɤ²¹ liau²¹, lai⁵³ mɤ³⁵pʰo⁵⁵liau⁵⁵ sɿ⁵⁵lã⁵⁵ tsa³⁵ tsʰa³⁵|||下几天雨了，今天开天了好洗被子||38|167|3||||||0..3.1;1..1.1;2..2.1;5..6.2;7..13.2;8..12.1;9..11.1~
 e|nif tax cur, lovbirdiex bifkuixzux huanf mefsaxsixsax|ni³⁵ tʰa⁵⁵ tsʰu²¹, lo⁵³pi²¹tiɛ⁵⁵ pi³⁵kʰuei⁵⁵tsu⁵⁵ xuã³⁵ mɤ³⁵sa⁵⁵sɿ⁵⁵sa⁵⁵|||你别担心，男孩子家小时候总是天话地话的||38|167|3||||||0..0.1;1..1.1;4..9.3;5..12.2;6..14.4~
 e|sufsux jivjiev lar huf, mefsavlivsav liaor|su³⁵su⁵⁵ tɕi⁵³tɕiɛ⁵³ la²¹ xu³⁵, mɤ³⁵sa⁵³li⁵³sa⁵³ liau²¹|||开始飞雪了，天冷地冷的了||38|167|3||||||0..3.1;1..2.1~
 e|gaif yivzav mefsenxlivsenx, livpix yir daf|kai³⁵ ji⁵³tsa⁵³ mɤ³⁵sẽ⁵⁵li⁵³sẽ⁵⁵, li⁵³pʰi⁵⁵ ji²¹ ta³⁵|||这天坑天深地深的，看不见底||38|167|3||||||0..0.1;2..3.4;4..11.1;5..10.1~
 e|mefsur sur dar niex|mɤ³⁵su²¹ su²¹ ta²¹ niɛ⁵⁵|||天亮没亮？||38|167|3||||||0..0.2;1..3.1;2..2.1~
 e|aix baixdiex larkor bifniex jiv liaor jiour sef cuv mefsur liaor|ai⁵⁵ pai⁵⁵tiɛ⁵⁵ la²¹kʰo²¹ pi³⁵niɛ⁵⁵ tɕi⁵³ liau²¹ tɕiou²¹ sɤ³⁵ tsʰu⁵³ mɤ³⁵su²¹ liau²¹|||那些孩子们明年全都毕业了，你们家就天亮了||38|167|3||||||0..0.1;1..2.3;2..5.2;3..9.2;7..13.2;8..15.1;9..17.2~
 e|cuv woftux ngaf lanxlanxhexlier mefsurlaoxgax liaox mor zuf laxniex|tsʰu⁵³ wo³⁵tʰu⁵⁵ ŋa³⁵ lã⁵⁵lã⁵⁵xɤ⁵⁵liɛ²¹ mɤ³⁵su²¹lau⁵⁵ka⁵⁵ liau⁵⁵ mo²¹ tsu³⁵ la⁵⁵niɛ⁵⁵|||在家里我每天早上都睡到天大亮的了才起来||38|167|3||||||2..3.1;4..11.3;7..17.2;8..16.1~
-e|mefdongrgafsur liex anf dax jiouf hxiif|mɤ³⁵tũ²¹ka³⁵su²¹ liɛ⁵⁵ ã³⁵ ta⁵⁵ tɕiou³⁵ ɣɨɪ³⁵|||天见亮了我们就走||38|168|3||||||2..4.2;5..7.1~
+e|mefdongrgafsur liex anf dax jiouf hxiif|mɤ³⁵tũ²¹ka³⁵su²¹ liɛ⁵⁵ ã³⁵ ta⁵⁵ tɕiou³⁵ ɣɨɪ³⁵|||天见亮了我们就走||38|168|3||||||0..0.3;2..4.2;5..7.1~
 e|ngaf nix cax mer meftaxcerdorsax dox|ŋa³⁵ ni⁵⁵ tsʰa⁵⁵ mɤ²¹ mɤ³⁵tʰa⁵⁵tsʰɤ²¹to²¹sa⁵⁵ to⁵⁵|||我骗你的话要遭雷劈||38|168|3||||||0..0.1;1..2.1;5..5.1~
 e|gof lav hxif koxbax qixdux dox meftaixbox xix|ko³⁵ la⁵³ ɣɨ³⁵ kʰo⁵⁵pa⁵⁵ tɕʰi⁵⁵tu⁵⁵ to⁵⁵ mɤ³⁵tʰai⁵⁵po⁵⁵ ɕi⁵⁵|||他走路头什么时候都是朝上的||38|168|3||||||0..0.1;1..2.1;2..1.1;3..3.1;4..4.4;5..8.1~
 e|guf meftaix box bav bor|ku³⁵ mɤ³⁵tʰai⁵⁵ po⁵⁵ pa⁵³ po²¹|||脸朝上看着！||38|168|3||||||0..0.1;3..3.1;4..4.1~
@@ -969,7 +960,7 @@ e|gaif bovlir sarrur tav, ngaf gox dax mefjier|kai³⁵ po⁵³li²¹ sa²¹zu²
 e|gof dif liex, mefjiersixrax mor mofhux|ko³⁵ ti³⁵ liɛ⁵⁵, mɤ³⁵tɕiɛ²¹sɿ⁵⁵za⁵⁵ mo²¹ mo³⁵xu⁵⁵|||他疼得厉害，喊天喊地地叫||38|168|3||||||0..0.1;3..6.4;5..11.1~
 e|laiv mefzer taif|lai⁵³ mɤ³⁵tsɤ²¹ tʰai³⁵|||今天没有雨||38|168|3||||||0..0.2;1..4.1;2..2.2~
 e|longrbair mefzerpuvcir, baoxbuxaxper yer baov tir bor daf|lũ²¹pai²¹ mɤ³⁵tsɤ²¹pʰu⁵³tsʰɿ²¹, pau⁵⁵pu⁵⁵a⁵⁵pʰɤ²¹ jiɛ²¹ pau⁵³ tʰi²¹ po²¹ ta³⁵|||今年雨水少，包谷棒不太饱满||38|168|3||||||0..0.2~
-e|pongrnir mefzer liaor|pʰũ²¹ni²¹ mɤ³⁵tsɤ²¹ liau²¹|||昨天落雨了||38|168|3||||||0..0.2~
+e|pongrnir mefzer liaor|pʰũ²¹ni²¹ mɤ³⁵tsɤ²¹ liau²¹|||昨天落雨了||38|168|3||||||0..0.2;1..2.2~
 e|gaif mefxinryirzer nier xif, gavdongrlier jiour taof lax hur|kai³⁵ mɤ³⁵ɕĩ²¹ji²¹tsɤ²¹ niɛ²¹ ɕi³⁵, ka⁵³tũ²¹liɛ²¹ tɕiou²¹ tʰaiu³⁵ la⁵⁵ xu²¹|||这是落行雨的，一会儿就要停了||38|168|3||||||0..0.1;4..7.3~
 e|mefzermeflaix, nif kanrkux qiev rix|mɤ³⁵tsɤ²¹mɤ³⁵lai⁵⁵, ni³⁵ kʰã²¹kʰu⁵⁵ tɕʰiɛ⁵³ zɿ⁵⁵|||落雨落雨的，你到山里做什么去？||38|168|3||||||0..0.4;1..6.1;2..8.2;3..11.2;4..10.1~
 e|laiv mefzercarcar, ngaf sixbax zaif tiux|lai⁵³ mɤ³⁵tsɤ²¹tsʰa²¹tsʰa²¹, ŋa³⁵ sɿ⁵⁵pa⁵⁵ tsaɪ³⁵ tʰiu⁵⁵|||今天落雨嚓嚓的，我不能去洗衣服了||38|168|3||||||0..0.2;1..2.4;2..8.1;3..13.2;5..9.2~
@@ -987,7 +978,7 @@ e|biouf mefhxersivhxer zuf box mor gax longx dox yir dor tartix|piou³⁵ mɤ³�
 e|gaof mef cairmof yifbanx hanx liaox, lifbux har bor xix dox sir lar huf|kau³⁵ mɤ³⁵ tsʰai²¹mo³⁵ ji³⁵pã⁵⁵ xã⁵⁵ liau⁵⁵, li³⁵pu⁵⁵ xa²¹ po²¹ ɕi⁵⁵ to⁵⁵ sɿ²¹ la²¹ xu³⁵|||这里天憋了好一阵子，打回来的稻谷都开始发芽了||38|169|3||||||0..0.2;1..2.1;3..5.4;6..14.2;7..10.1;10..16.1;11..19.2~
 e|nif gox dax cixcixsar tax lir, gof mefmexbufdongv|ni³⁵ ko⁵⁵ ta⁵⁵ tsʰɿ⁵⁵tsʰɿ⁵⁵sa²¹ tʰa⁵⁵ li²¹, ko³⁵ mɤ³⁵mɤ⁵⁵pu³⁵tũ⁵³|||你别给她讲文绉绉的话，她脉脉不懂||38|169|3||||||0..0.1;4..1.1;5..4.1~
 e|ngaf lifax liex jiouf mefluanx|ŋa³⁵ li³⁵a⁵⁵ liɛ⁵⁵ tɕiou³⁵ mɤ³⁵luã⁵⁵|||我一饿就心慌||38|169|3||||||0..0.1;1..2.1;4..4.2~
-e|bovlir lafdongxliex sifsix ar daof, hufnix mefluanx liaox|po⁵³li²¹ la³⁵tũ⁵⁵liɛ⁵⁵ sɿ³⁵sɿ⁵⁵ a²¹ tau³⁵, xu³⁵ni⁵⁵ mɤ³⁵luã⁵⁵ liau⁵⁵|||孩子一下子没有呼吸了，大家都心慌了||38|169|3||||||0..0.2;2..7.2;4..5.2;5..11.2;6..14.2~
+e|bovlir lafdongxliex sifsix ar daof, hufnix mefluanx liaox|po⁵³li²¹ la³⁵tũ⁵⁵liɛ⁵⁵ sɿ³⁵sɿ⁵⁵ a²¹ tau³⁵, xu³⁵ni⁵⁵ mɤ³⁵luã⁵⁵ liau⁵⁵|||孩子一下子没有呼吸了，大家都心慌了||38|169|3||||||0..0.2;1..2.2;2..7.2;4..5.2;5..11.2;6..14.2~
 e|bovlir lax niex dox manr kur bor daof, mefluanx liaox|po⁵³li²¹ la⁵⁵ niɛ⁵⁵ to⁵⁵ mã²¹ kʰu²¹ po²¹ tau³⁵, mɤ³⁵luã⁵⁵ liau⁵⁵|||孩子一天都没吃奶了，已烦躁不安了||38|169|3||||||0..0.2;1..2.1;2..3.1;3..4.1;4..7.1;5..6.1~
 e|havlier laxniexlaxniex cuv tif box mor mefluanx|xa⁵³liɛ²¹ la⁵⁵niɛ⁵⁵la⁵⁵niɛ⁵⁵ tsʰu⁵³ tʰi³⁵ po⁵⁵ mo²¹ mɤ³⁵luã⁵⁵|||狗整天拴在家里，狂躁不安||38|169|3||||||0..0.1;1..1.2~
 e|gof sar mef manv lir tax, bavlur mefsenx xixtaif|ko³⁵ sa²¹ mɤ³⁵ mã⁵³ li²¹ tʰa⁵⁵, pa⁵³lu²¹ mɤ³⁵sẽ⁵⁵ ɕi⁵⁵tʰai³⁵|||他话虽不怎么讲，但看起来城府深得不得了||38|169|3||||||0..0.1;1..1.1;4..6.1;7..12.3;8..16.3~
@@ -1007,7 +998,7 @@ e|wuf yir daof, anf gox laox niix|wu³⁵ ji²¹ tau³⁵, ã³⁵ ko⁵⁵ lau�
 e|qiev souvnir taif tuanr nix koxkix|tɕʰiɛ⁵³ sou⁵³ni²¹ tʰai³⁵ tʰuã²¹ ni⁵⁵ kʰo⁵⁵kʰɨ⁵⁵|||没什么手艺找钱难||38|171|3||||||0..1.2;1..3.2;3..6.1;4..5.1;5..7.1~
 e|biouf cuv yex liaox yer nivnirwuxwux daxxix mor rix lax hux|piou³⁵ tsʰu⁵³ jiɛ⁵⁵ liau⁵⁵ jiɛ²¹ ni⁵³ni²¹wu⁵⁵wu⁵⁵ ta⁵⁵ɕi⁵⁵ mo²¹ zɿ⁵⁵ la⁵⁵ xu⁵⁵|||女儿一回到家就找找达达帮着做事了||38|171|3||||||1..5.1;5..7.4;6..11.1;8..13.1~
 e|aix suxkux keir box laf liaox ngaf nivnirwuxwux dox nix dox tartiuf|ai⁵⁵ su⁵⁵kʰu⁵⁵ kʰei²¹ po⁵⁵ la³⁵ liau⁵⁵ ŋa³⁵ ni⁵³ni²¹wu⁵⁵wu⁵⁵ to⁵⁵ ni⁵⁵ to⁵⁵ tʰa²¹tʰiu³⁵|||那把柴刀放到哪里了？我找找达达都没找着||38|171|3||||||0..0.1;1..2.2;2..6.2;6..10.1;7..11.4;9..17.1;10..15.1~
-e|ngaf haxcex woftux tievper laox yir liex gaf lux nirsanxnirsif|ŋa³⁵ xa⁵⁵tsʰɤ⁵⁵ wo³⁵tʰu⁵⁵ tʰiɛ⁵³pʰɤ²¹ lau⁵⁵ ji²¹ liɛ⁵⁵ ka³⁵ lu⁵⁵ ni²¹sã⁵⁵ni²¹sɿ³⁵|||我在菜里面看见了一条虫子，（菜）吃下去了疑三疑四的||38|171|3||||||0..0.1;1..2.1;2..3.2;5..5.2;7..16.1;9..20.4~
+e|ngaf haxcex woftux tievper laox yir liex gaf lux nirsanxnirsif|ŋa³⁵ xa⁵⁵tsʰɤ⁵⁵ wo³⁵tʰu⁵⁵ tʰiɛ⁵³pʰɤ²¹ lau⁵⁵ ji²¹ liɛ⁵⁵ ka³⁵ lu⁵⁵ ni²¹sã⁵⁵ni²¹sɿ³⁵|||我在菜里面看见了一条虫子，（菜）吃下去了疑三疑四的||38|171|3||||||0..0.1;1..2.1;2..3.2;3..10.1;5..5.2;7..16.1;9..20.4~
 e|ngax niex sar nif ar nirhuair|ŋa⁵⁵ niɛ⁵⁵ sa²¹ ni³⁵ a²¹ ni²¹xuai²¹|||我的话你还怀疑？||38|171|3||||||0..0.1;1..1.1;2..2.1;3..3.1;5..5.2~
 e|sif dianv dox kax liaox, ngaf nirhuair gox laiv enrzir taox|sɿ³⁵ tiã⁵³ to⁵⁵ kʰa⁵⁵ liau⁵⁵, ŋa³⁵ ni²¹xuai²¹ ko⁵⁵ lai⁵³ ẽ²¹tsɿ²¹ tʰau⁵⁵|||都过了十点钟了，我怀疑她今天已不会来了||38|171|3||||||2..0.1;5..8.1;6..9.2;8..12.2~
 e|rarnirgar|za²¹ni²¹ka²¹|||鸡娘娘||38|171|3||||||
@@ -1052,7 +1043,7 @@ e|sef niex hxix dax hanf caf, nianrdanrkufdaf box xix yor|sɤ³⁵ niɛ⁵⁵ ɣ
 e|ngaf pongrnir cer wufqix zax liex nianr liaor|ŋa³⁵ pʰũ²¹ni²¹ tsʰɤ²¹ wu³⁵tɕʰi⁵⁵ tsa⁵⁵ liɛ⁵⁵ niã²¹ liau²¹|||昨晚上我洗冷水澡凉了||38|174|3||||||0..3.1;2..6.1;3..5.1;4..4.1~
 e|girzuf cer nianfxiouv laf zex hur niexkaxcax|kɨ²¹tsu³⁵ tsʰɤ²¹ niã³⁵ɕiou⁵³ la³⁵ tsɤ⁵⁵ xu²¹ niɛ⁵⁵kʰa⁵⁵tsʰa⁵⁵|||夏天喝一口凉休的水舒服||38|174|3||||||0..0.2;3..3.1;4..4.1;6..9.2~
 e|gaif binxxianx woftux niex cer, genv denf nianfxiouxxioux|kai³⁵ pĩ⁵⁵ɕiã⁵⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ tsʰɤ²¹, kẽ⁵³ tẽ³⁵ niã³⁵ɕiou⁵⁵ɕiou⁵⁵|||这是冰箱里面的水，肯定凉休休的||38|174|3||||||0..0.1;1..2.2;2..4.2;4..7.1;6..10.1~
-e|mef yif paox zer liex nianrkuaifliaox|mɤ³⁵ ji³⁵ pʰau⁵⁵ tsɤ²¹ liɛ⁵⁵ niã²¹kʰuai³⁵liau⁵⁵|||下一场雨后就凉快了||38|174|3||||||1..1.1;2..2.1~
+e|mef yif paox zer liex nianrkuaifliaox|mɤ³⁵ ji³⁵ pʰau⁵⁵ tsɤ²¹ liɛ⁵⁵ niã²¹kʰuai³⁵liau⁵⁵|||下一场雨后就凉快了||38|174|3||||||0..3.1;1..1.1;2..2.1~
 e|gaofcair gir, anf dax karmongr jir nianrkuaifboix|kau³⁵tsʰai²¹ kɨ²¹, ã³⁵ ta⁵⁵ kʰa²¹mũ²¹ tɕi²¹ niã²¹kʰuai³⁵poɪ⁵⁵|||这里热，我们去树下凉快||38|174|3||||||0..0.2;1..2.1;2..4.2;4..7.1~
 e|cer wufqix zav liex nianrkuaifgaxlax liaox|tsʰɤ²¹ wu³⁵tɕʰi⁵⁵ tsa⁵³ liɛ⁵⁵ niã²¹kʰuai³⁵ka⁵⁵la⁵⁵ liau⁵⁵|||洗了个冷水澡后凉快快的了||38|174|3||||||0..4.1;1..3.1;4..7.3~
 e|gof ngax nianrlorsivlor lax tax lor bor xif ngaf yinvbeifzix dox sivmar taox|ko³⁵ ŋa⁵⁵ niã²¹lo²¹sɿ⁵³lo²¹ la⁵⁵ tʰa⁵⁵ lo²¹ po²¹ ɕi³⁵ ŋa³⁵ jĩ⁵³pei³⁵tsɿ⁵⁵ to⁵⁵ sɿ⁵³ma²¹ tʰau⁵⁵|||他把我骂娘翻天地骂了一顿，我一辈子都忘不了||38|174|3||||||0..0.1;1..2.1;2..3.4;3..10.1;4..11.1;5..8.1;8..13.1;10..17.1;12..19.2~
@@ -1065,7 +1056,7 @@ e|zirhxer nianv|tsɿ²¹ɣɤ²¹ niã⁵³|||碾米||38|175|3||||||0..1.1~
 e|axwux horlier tafkux laox nianf|a⁵⁵wu⁵⁵ xo²¹liɛ²¹ tʰa³⁵kʰu⁵⁵ lau⁵⁵ niã³⁵|||用剩饭裹一下锅子||38|175|3||||||0..1.2;1..0.1;2..6.2~
 e|aixliex bovlir niexpuxzux ser bor liex sixlanx dox nianf liaox|ai⁵⁵liɛ⁵⁵ po⁵³li²¹ niɛ⁵⁵pʰu⁵⁵tsu⁵⁵ sɤ²¹ po²¹ liɛ⁵⁵ sɿ⁵⁵lã⁵⁵ to⁵⁵ niã³⁵ liau⁵⁵|||孩子拉屎在床上，被子都裹着了||38|175|3||||||1..0.2;2..5.2;3..3.1;4..2.1;6..8.2;7..10.1~
 e|nif qixdux songxkoix sef arbax nix nianfjiouxlax hux|ni³⁵ tɕʰi⁵⁵tu⁵⁵ sũ⁵⁵kʰoɪ⁵⁵ sɤ³⁵ a²¹pa⁵⁵ ni⁵⁵ niã³⁵tɕiou⁵⁵la⁵⁵ xu⁵⁵|||你什么时候回来？你爸开始念你了||38|175|3||||||0..0.1;1..1.4;5..13.1~
-e|dongxbianxlaxguix aix xivbuflix laf bux zuif nianf|tũ⁵⁵piã⁵⁵la⁵⁵kuei⁵⁵ ai⁵⁵ ɕi⁵³pu³⁵li⁵⁵ la³⁵ pu⁵⁵ tsuei³⁵ niã³⁵|||东边那颗星星最亮||38|175|3||||||1..2.1;2..4.2;5..6.1~
+e|dongxbianxlaxguix aix xivbuflix laf bux zuif nianf|tũ⁵⁵piã⁵⁵la⁵⁵kuei⁵⁵ ai⁵⁵ ɕi⁵³pu³⁵li⁵⁵ la³⁵ pu⁵⁵ tsuei³⁵ niã³⁵|||东边那颗星星最亮||38|175|3||||||0..0.2;1..2.1;2..4.2;5..6.1~
 e|sevmeif niex safqix nianfguanxxianr|sɤ⁵³mei³⁵ niɛ⁵⁵ sa³⁵tɕʰi⁵⁵ niã³⁵kuã⁵⁵ɕiã²¹|||舍妹的头发油光发亮的||38|175|3||||||0..0.2;2..3.2;3..5.4~
 e|aix ngox nier jianfgax laorcirkux nianfsaxsax|ai⁵⁵ ŋo⁵⁵ niɛ²¹ tɕiã³⁵ka⁵⁵ lau²¹tsʰɿ²¹kʰu⁵⁵ niã³⁵sa⁵⁵sa⁵⁵|||那银手镯在太阳底下亮闪闪的||38|175|3||||||0..0.1;3..2.2;4..5.2~
 e|cenrsif woftux laryef dox nianfsaxsax|tsʰẽ²¹sɿ³⁵ wo³⁵tʰu⁵⁵ la²¹jiɛ³⁵ to⁵⁵ niã³⁵sa⁵⁵sa⁵⁵|||城市里晚上都亮堂堂的||38|175|3||||||0..0.2;2..3.2;3..5.1~
@@ -1133,16 +1124,16 @@ e|nif tax nierdirqifqiex box, zuxzux box jiouf zuxzux box xix yanfzix daxzer|ni�
 e|wuanrbartaxsex nierhxefzongv, yifdoxbanx lax pex hof caivxir|wuã²¹pa²¹tʰa⁵⁵sɤ⁵⁵ niɛ²¹ɣɤ³⁵tsũ⁵³, ji³⁵to⁵⁵pã⁵⁵ la⁵⁵ pʰɤ⁵⁵ xo³⁵ tsʰai⁵³ɕi²¹|||飞蛾命短，大多数只能活一个晚上||38|178|3||||||3..11.1;5..10.1~
 e|lov lir lovdiefkaxlax nierhxefzongiv, aix loxdiex nier yanfxix laox lanx|lo⁵³ li²¹ lo⁵³tiɛ³⁵kʰa⁵⁵la⁵⁵ niɛ²¹ɣɤ³⁵tsũɪ⁵³, ai⁵⁵ lo⁵⁵tiɛ⁵⁵ niɛ²¹ jiã³⁵ɕi⁵⁵ lau⁵⁵ lã⁵⁵|||人说坏人会短命，那只是人们的一个心愿||38|178|3||||||0..0.1;1..1.1;2..2.2;4..8.1;5..11.2;8..14.2~
 e|gev lir longxgux niex nierhxefhxer, laxsaxdiex yif bex suix tafcix hoif xix|kɤ⁵³ li²¹ lũ⁵⁵ku⁵⁵ niɛ⁵⁵ niɛ²¹ɣɤ³⁵ɣɤ²¹, la⁵⁵sa⁵⁵tiɛ⁵⁵ ji³⁵ pɤ⁵⁵ suei⁵⁵ tʰa³⁵tsʰɿ⁵⁵ xoɪ³⁵ ɕi⁵⁵|||他们说团鱼的命长，有的可以活一百多岁||38|179|3||||||0..0.2;1..2.1;4..6.2;5..9.2;7..14.2;9..16.1~
-e|gof cov gar liex lafdongxliex liv sir diuf, sef buxcex, zarzaixhuax liex nierhxefhxer|ko³⁵ tsʰo⁵³ ka²¹ liɛ⁵⁵ la³⁵tũ⁵⁵liɛ⁵⁵ li⁵³ sɿ²¹ tiu³⁵, sɤ³⁵ pu⁵⁵tsʰɤ⁵⁵, tsa²¹tsai⁵⁵xua⁵⁵ liɛ⁵⁵ niɛ²¹ɣɤ³⁵ɣɤ²¹|||她从屋上一下子摔到地上（都）没有死，真的命大||38|179|3||||||1..2.1;8..16.1;10..18.2~
+e|gof cov gar liex lafdongxliex liv sir diuf, sef buxcex, zarzaixhuax liex nierhxefhxer|ko³⁵ tsʰo⁵³ ka²¹ liɛ⁵⁵ la³⁵tũ⁵⁵liɛ⁵⁵ li⁵³ sɿ²¹ tiu³⁵, sɤ³⁵ pu⁵⁵tsʰɤ⁵⁵, tsa²¹tsai⁵⁵xua⁵⁵ liɛ⁵⁵ niɛ²¹ɣɤ³⁵ɣɤ²¹|||她从屋上一下子摔到地上（都）没有死，真的命大||38|179|3||||||1..2.1;4..4.2;8..16.1;10..18.2~
 e|gaif boxlix nievhenx|kai³⁵ po⁵⁵li⁵⁵ niɛ⁵³xẽ⁵⁵|||这孩子肯笑||38|179|3||||||0..0.1~
 e|gof kur dier liaor, loxdiex gox niev lier|ko³⁵ kʰu²¹ tiɛ²¹ liau²¹, lo⁵⁵tiɛ⁵⁵ ko⁵⁵ niɛ⁵³ liɛ²¹|||他裤子破了，别人笑他||38|179|3||||||0..0.1;1..1.2;4..6.2;5..9.1~
 e|anf axmax qixdux dox niexxixniexhaix|ã³⁵ a⁵⁵ma⁵⁵ tɕʰi⁵⁵tu⁵⁵ to⁵⁵ niɛ⁵⁵ɕi⁵⁵niɛ⁵⁵xai⁵⁵|||我奶奶什么时候都笑咪笑咪的||38|179|3||||||1..1.2;2..3.4;3..7.1~
-e|gof lox yir liaor huanf niexmongxtaixniexmongxtaix gaov bor lar|ko³⁵ lo⁵⁵ ji²¹ liau²¹ xuã³⁵ niɛ⁵⁵mũ⁵⁵tʰai⁵⁵niɛ⁵⁵mũ⁵⁵tʰai⁵⁵ kau⁵³ po²¹ la²¹|||他见人总是笑笑的||38|179|3||||||0..0.1;1..2.1;2..1.1;4..3.2~
+e|gof lox yir liaor huanf niexmongxtaixniexmongxtaix gaov bor lar|ko³⁵ lo⁵⁵ ji²¹ liau²¹ xuã³⁵ niɛ⁵⁵mũ⁵⁵tʰai⁵⁵niɛ⁵⁵mũ⁵⁵tʰai⁵⁵ kau⁵³ po²¹ la²¹|||他见人总是笑笑的||38|179|3||||||0..0.1;1..2.1;2..1.1;4..3.2;5..5.2~
 e|aix sar ngaf yef diex yef nievcaf|ai⁵⁵ sa²¹ ŋa³⁵ jiɛ³⁵ tiɛ⁵⁵ jiɛ³⁵ niɛ⁵³tsʰa³⁵|||那事我越想越好笑||38|179|3||||||0..0.1;1..1.1;2..2.1;3..3.1;5..5.1;6..6.2~
 e|nif qiev niev gaif sar nievcir taif|ni³⁵ tɕʰiɛ⁵³ niɛ⁵³ kai³⁵ sa²¹ niɛ⁵³tsʰɿ²¹ tʰai³⁵|||你笑什么？这话没有笑头||38|179|3||||||0..0.1;1..2.2;3..5.1;6..7.2~
 e|ngaf gox niex nievcirlir nier xif xix liex niex mor mer dox dif liaox|ŋa³⁵ ko⁵⁵ niɛ⁵⁵ niɛ⁵³tsʰɿ²¹li²¹ niɛ²¹ ɕi³⁵ ɕi⁵⁵ liɛ⁵⁵ niɛ⁵⁵ mo²¹ mɤ²¹ to⁵⁵ ti³⁵ liau⁵⁵|||我听了他讲的笑话笑得肚子都痛了||38|179|3||||||0..0.1;1..3.1;6..1.1;10..10.2;11..12.1;12..13.1~
 e|nif gox dax nievcir tax lir, gof huafqiix|ni³⁵ ko⁵⁵ ta⁵⁵ niɛ⁵³tsʰɿ²¹ tʰa⁵⁵ li²¹, ko³⁵ xua³⁵tɕʰiɪ⁵⁵|||你别跟他讲笑话，他会生气||38|179|3||||||0..0.1;1..3.1;3..5.2;4..1.1;6..8.1~
-e|nif congrdurbortux dox dafxiaor kaov bur tif mex loxdiex bor niercirbaiv|ni³⁵ tsʰũ²¹tu²¹po²¹tʰu⁵⁵ to⁵⁵ ta³⁵ɕiau²¹ kʰau⁵³ pu²¹ tʰi³⁵ mɤ⁵⁵ lo⁵⁵tiɛ⁵⁵ po²¹ niɛ²¹tsʰɿ²¹paɪ⁵³|||你复读都考不起大学的话，会让人看笑话||38|179|3||||||0..0.1;2..3.1;3..7.2~
+e|nif congrdurbortux dox dafxiaor kaov bur tif mex loxdiex bor niercirbaiv|ni³⁵ tsʰũ²¹tu²¹po²¹tʰu⁵⁵ to⁵⁵ ta³⁵ɕiau²¹ kʰau⁵³ pu²¹ tʰi³⁵ mɤ⁵⁵ lo⁵⁵tiɛ⁵⁵ po²¹ niɛ²¹tsʰɿ²¹paɪ⁵³|||你复读都考不起大学的话，会让人看笑话||38|179|3||||||0..0.1;1..1.2;2..3.1;3..7.2~
 e|zaov lier nief box|tsau⁵³ liɛ²¹ niɛ³⁵ po⁵⁵|||早点儿睡||38|179|3||||||2..3.1~
 e|nif laoxhox liaox mer saxhuar gar gavdongr nief|ni³⁵ lau⁵⁵xo⁵⁵ liau⁵⁵ mɤ²¹ sa⁵⁵xua²¹ ka²¹ ka⁵³tũ²¹ niɛ³⁵|||你累了的话在沙发上睡一会儿||38|179|3||||||0..0.1;1..1.2;4..6.2;6..10.3;7..9.1~
 e|refsuv lier baoxbux livtir nief jiv liaor|zɤ³⁵su⁵³ liɛ²¹ pau⁵⁵pu⁵⁵ li⁵³tʰi²¹ niɛ³⁵ tɕi⁵³ liau²¹|||刮风后玉米全睡在地上了||38|179|3||||||0..1.1;2..3.2;3..8.2;4..6.1~
@@ -1153,7 +1144,7 @@ e|ngaf lafxiex nief liaox dox niefbiev dar nier|ŋa³⁵ la³⁵ɕiɛ⁵⁵ niɛ
 e|gof sar taof liex argox taof liex gofdor niefbievgav lar huf|ko³⁵ sa²¹ tʰaiu³⁵ liɛ⁵⁵ a²¹ko⁵⁵ tʰaiu³⁵ liɛ⁵⁵ ko³⁵to²¹ niɛ³⁵piɛ⁵³ka⁵³ la²¹ xu³⁵|||他没有事了（也）没有伴了，独自啄起瞌睡来了||38|180|3||||||0..0.1;2..1.2;5..8.2~
 e|gaif bovlir niefbievsenx, loxdiex gox bev lur dox gof havtaif|kai³⁵ po⁵³li²¹ niɛ³⁵piɛ⁵³sẽ⁵⁵, lo⁵⁵tiɛ⁵⁵ ko⁵⁵ pɤ⁵³ lu²¹ to⁵⁵ ko³⁵ xa⁵³tʰai³⁵|||这孩子瞌睡深，别人把他搬走了他都不知道||38|180|3||||||0..0.1;1..1.2;3..7.2;4..9.2;7..15.1;8..14.1;9..16.3~
 e|ngaf niefbievqianv, afrex dianf xix liaox dor niefsiiv|ŋa³⁵ niɛ³⁵piɛ⁵³tɕʰiã⁵³, a³⁵zɤ⁵⁵ tiã³⁵ ɕi⁵⁵ liau⁵⁵ to²¹ niɛ³⁵sɿɪ⁵³|||我瞌睡浅，听见一点儿声音了都会醒||38|180|3||||||0..0.1;2..10.2;3..7.2~
-e|gof cov kartongr gar hongf box lax, gofdor niefbievrevrev liaor, niefkexriix lax hux|ko³⁵ tsʰo⁵³ kʰa²¹tʰũ²¹ ka²¹ xũ³⁵ po⁵⁵ la⁵⁵, ko³⁵to²¹ niɛ³⁵piɛ⁵³zɤ⁵³zɤ⁵³ liau²¹, niɛ³⁵kʰɤ⁵⁵zɿɪ⁵⁵ la⁵⁵ xu⁵⁵|||他靠在柱子上，居然瞌睡沉沉的了，打起鼾来了||38|180|3||||||0..0.1;2..3.2;6..2.1;8..9.4~
+e|gof cov kartongr gar hongf box lax, gofdor niefbievrevrev liaor, niefkexriix lax hux|ko³⁵ tsʰo⁵³ kʰa²¹tʰũ²¹ ka²¹ xũ³⁵ po⁵⁵ la⁵⁵, ko³⁵to²¹ niɛ³⁵piɛ⁵³zɤ⁵³zɤ⁵³ liau²¹, niɛ³⁵kʰɤ⁵⁵zɿɪ⁵⁵ la⁵⁵ xu⁵⁵|||他靠在柱子上，居然瞌睡沉沉的了，打起鼾来了||38|180|3||||||0..0.1;1..4.1;2..3.1;6..2.1;8..9.4~
 e|ngaf paivlanr nief tix bor dar, laiv lax niex dor niefbiexzex|ŋa³⁵ pʰai⁵³lã²¹ niɛ³⁵ tʰi⁵⁵ po²¹ ta²¹, lai⁵³ la⁵⁵ niɛ⁵⁵ to²¹ niɛ³⁵piɛ⁵⁵tsɤ⁵⁵|||我昨晚没睡好，今天一天都想打瞌睡||38|180|3||||||0..0.1;1..1.2;2..4.1;6..7.2;7..9.1;8..10.1;10..12.4~
 e|ngaf niefbiexzexrevrev, lofbux dox tongf tiux|ŋa³⁵ niɛ³⁵piɛ⁵⁵tsɤ⁵⁵zɤ⁵³zɤ⁵³, lo³⁵pu⁵⁵ to⁵⁵ tʰũ³⁵ tʰiu⁵⁵|||我瞌睡乎乎的，眼睛都睁不开了||38|180|3||||||0..0.1;1..1.4;2..7.2;3..9.1;4..12.1~
 e|gaif niefzox pinr daf, niexboxxixlanx|kai³⁵ niɛ³⁵tso⁵⁵ pʰĩ²¹ ta³⁵, niɛ⁵⁵po⁵⁵ɕi⁵⁵lã⁵⁵|||这床不平，不好睡||38|180|3||||||0..0.1;1..1.1;4..5.3~
@@ -1182,8 +1173,8 @@ e|ngav ngouf|ŋa⁵³ ŋou³⁵|||哑怄||38|182|3||||||1..1.1~
 e|denxpaoxbuflix ngav liaox, xinx huaif liaox|tẽ⁵⁵pʰau⁵⁵pu³⁵li⁵⁵ ŋa⁵³ liau⁵⁵, ɕĩ⁵⁵ xuai³⁵ liau⁵⁵|||电灯泡哑了，兴许坏了||38|182|3||||||0..1.2;3..6.2;4..8.1~
 e|sevmeif gev pif dax gaox tix, gof ngavngouf caivxir|sɤ⁵³mei³⁵ kɤ⁵³ pʰɨ³⁵ ta⁵⁵ kau⁵⁵ tʰi⁵⁵, ko³⁵ ŋa⁵³ŋou³⁵ tsʰai⁵³ɕi²¹|||舍妹跟媳妇合不来，（但）她只能哑怄||38|182|3||||||0..0.2;2..3.2~
 e|suanfpanr taxhongf, ngaf ngavsuanf dixxir|suã³⁵pʰã²¹ tʰa⁵⁵xũ³⁵, ŋa³⁵ ŋa⁵³suã³⁵ ti⁵⁵ɕi²¹|||不要算盘，我可以哑算||38|182|3||||||0..2.2;1..0.2;2..5.1;3..8.2~
-e|anf gav hxir dax ngavongr box, arsex dor sar lir tax|ã³⁵ ka⁵³ ɣɨ²¹ ta⁵⁵ ŋa⁵³wũ²¹ po⁵⁵, a²¹sɤ⁵⁵ to²¹ sa²¹ li²¹ tʰa⁵⁵|||我们几个哑坐着，谁都不说话||38|182|3||||||0..0.2;1..2.2;6..8.1;8..12.1;9..11.1~
-e|ngaf kanrkux yer rix niex xix guanfsix, cuv woftux ngavongr nier xix guanfsix dax|ŋa³⁵ kʰã²¹kʰu⁵⁵ jiɛ²¹ zɿ⁵⁵ niɛ⁵⁵ ɕi⁵⁵ kuã³⁵sɿ⁵⁵, tsʰu⁵³ wo³⁵tʰu⁵⁵ ŋa⁵³wũ²¹ niɛ²¹ ɕi⁵⁵ kuã³⁵sɿ⁵⁵ ta⁵⁵|||我习惯在山里干活儿，不习惯在家里哑坐||38|182|3||||||0..0.1;1..4.2;2..7.1;3..6.1;6..11.2~
+e|anf gav hxir dax ngavongr box, arsex dor sar lir tax|ã³⁵ ka⁵³ ɣɨ²¹ ta⁵⁵ ŋa⁵³wũ²¹ po⁵⁵, a²¹sɤ⁵⁵ to²¹ sa²¹ li²¹ tʰa⁵⁵|||我们几个哑坐着，谁都不说话||38|182|3||||||0..0.2;1..2.2;4..4.2;6..8.1;8..12.1;9..11.1~
+e|ngaf kanrkux yer rix niex xix guanfsix, cuv woftux ngavongr nier xix guanfsix dax|ŋa³⁵ kʰã²¹kʰu⁵⁵ jiɛ²¹ zɿ⁵⁵ niɛ⁵⁵ ɕi⁵⁵ kuã³⁵sɿ⁵⁵, tsʰu⁵³ wo³⁵tʰu⁵⁵ ŋa⁵³wũ²¹ niɛ²¹ ɕi⁵⁵ kuã³⁵sɿ⁵⁵ ta⁵⁵|||我习惯在山里干活儿，不习惯在家里哑坐||38|182|3||||||0..0.1;1..4.2;2..7.1;3..6.1;6..11.2;9..16.2~
 e|ngaf cixtux lav, gof cixcix af lax|ŋa³⁵ tsʰɿ⁵⁵tʰu⁵⁵ la⁵³, ko³⁵ tsʰɿ⁵⁵tsʰɿ⁵⁵ a³⁵ la⁵⁵|||我在读书，他在写字||38|183|3||||||0..0.1;1..2.2;3..5.1;4..8.1;6..6.1~
 e|hufnix nif ngaf ranf, ngaf nix ranf, arsex dox ongr tax|xu³⁵ni⁵⁵ ni³⁵ ŋa³⁵ zã³⁵, ŋa³⁵ ni⁵⁵ zã³⁵, a²¹sɤ⁵⁵ to⁵⁵ wũ²¹ tʰa⁵⁵|||大家你让我，我让你，谁也不肯坐||38|183|3||||||0..0.2;1..2.1;2..4.1;3..3.1;4..6.1;5..8.1;6..7.1;7..10.1;9..14.1~
 e|gaif gax niex yerrix xix ngaf liaox, ngaf luxqixluxgax dif|kai³⁵ ka⁵⁵ niɛ⁵⁵ jiɛ²¹zɿ⁵⁵ ɕi⁵⁵ ŋa³⁵ liau⁵⁵, ŋa³⁵ lu⁵⁵tɕʰi⁵⁵lu⁵⁵ka⁵⁵ ti³⁵|||这几天干活干重了，我骨头痛||38|183|3||||||0..0.1;1..1.1;2..2.1;3..3.2;7..9.1;9..11.2~
@@ -1214,7 +1205,7 @@ e|gaof laxmir laox nganx dox|kau³⁵ la⁵⁵mi²¹ lau⁵⁵ ŋã⁵⁵ to⁵�
 e|aix senxkixtar bor dianfdenx laox nganx|ai⁵⁵ sẽ⁵⁵kʰɨ⁵⁵tʰa²¹ po²¹ tiã³⁵tẽ⁵⁵ lau⁵⁵ ŋã⁵⁵|||给那厕所安一盏电灯||38|184|3||||||0..1.1;1..2.2;3..7.2~
 e|ngaf gox gaif gax niex rix niex sar dox nganxpair jir liaor|ŋa³⁵ ko⁵⁵ kai³⁵ ka⁵⁵ niɛ⁵⁵ zɿ⁵⁵ niɛ⁵⁵ sa²¹ to⁵⁵ ŋã⁵⁵pʰai²¹ tɕi²¹ liau²¹|||我把这几天要做的事情全都安排好了||38|184|3||||||0..0.1;2..2.1;3..3.1;4..4.1;5..6.1;7..8.2;8..5.1;9..12.2~
 e|garhaf afnix lovbir nganxpair lier cixjiaox lur|ka²¹xa³⁵ a³⁵ni⁵⁵ lo⁵³pi²¹ ŋã⁵⁵pʰai²¹ liɛ²¹ tsʰɿ⁵⁵tɕiau⁵⁵ lu²¹|||上面安排我儿子教书去了||38|184|3||||||0..0.2;2..5.2;3..2.2;5..7.2;6..9.2~
-e|anf nganxpair gox niix yaxlier, nganrhox laxkux gox axongx liaox|ã³⁵ ŋã⁵⁵pʰai²¹ ko⁵⁵ niɪ⁵⁵ jia⁵⁵liɛ²¹, ŋã²¹xo⁵⁵ la⁵⁵kʰu⁵⁵ ko⁵⁵ a⁵⁵wũ⁵⁵ liau⁵⁵|||我们安排去找他的呢，刚好在路上碰到他了||38|184|3||||||0..0.2;1..2.2;2..6.1;6..13.2;7..17.1~
+e|anf nganxpair gox niix yaxlier, nganrhox laxkux gox axongx liaox|ã³⁵ ŋã⁵⁵pʰai²¹ ko⁵⁵ niɪ⁵⁵ jia⁵⁵liɛ²¹, ŋã²¹xo⁵⁵ la⁵⁵kʰu⁵⁵ ko⁵⁵ a⁵⁵wũ⁵⁵ liau⁵⁵|||我们安排去找他的呢，刚好在路上碰到他了||38|184|3||||||0..0.2;1..2.2;2..6.1;6..13.2;7..17.1;8..15.2~
 e|nif nganr bav, gaif sixbax lax pix tuanr gaix dix|ni³⁵ ŋã²¹ pa⁵³, kai³⁵ sɿ⁵⁵pa⁵⁵ la⁵⁵ pʰi⁵⁵ tʰuã²¹ kai⁵⁵ ti⁵⁵|||你估看，这件衣服要多少钱？||38|184|3||||||0..0.1;2..2.1;3..4.1;4..6.2;7..11.1;8..9.2;9..8.1~
 e|nif gaif gaxniex qiev rix, nif dor nganr|ni³⁵ kai³⁵ ka⁵⁵niɛ⁵⁵ tɕʰiɛ⁵³ zɿ⁵⁵, ni³⁵ to²¹ ŋã²¹|||你这段时间做什么，你自己计划||38|184|3||||||0..0.1;1..1.1;3..6.2;4..5.1;5..9.1;6..10.2;7..12.2~
 e|gaif zoxsar ngaf maorliex lir divxir, caf caf dax nif dor nganr|kai³⁵ tso⁵⁵sa²¹ ŋa³⁵ mau²¹liɛ⁵⁵ li²¹ ti⁵³ɕi²¹, tsʰa³⁵ tsʰa³⁵ ta⁵⁵ ni³⁵ to²¹ ŋã²¹|||这亲事我认为可以讲，好不好你自己把握||38|184|3||||||0..0.1;2..3.1;3..4.2;4..8.1;5..6.2;6..10.1;7..12.1;8..11.1;9..13.1;10..14.2;11..16.2~
@@ -1238,8 +1229,8 @@ e|nif dif liaox sefzovbav dor, tav ngenf senr|ni³⁵ ti³⁵ liau⁵⁵ sɤ³�
 e|gof cux taif mex taif hongr, ngenfzux lax, lov nier yer tarhongf|ko³⁵ tsʰu⁵⁵ tʰai³⁵ mɤ⁵⁵ tʰai³⁵ xũ²¹, ŋẽ³⁵tsu⁵⁵ la⁵⁵, lo⁵³ niɛ²¹ jiɛ²¹ tʰa²¹xũ³⁵|||他家穷虽穷，但硬周，不要别人的东西||38|185|3||||||0..0.1;1..1.1;8..13.1;10..15.2;11..10.2~
 e|cer laf zex ngof liaox|tsʰɤ²¹ la³⁵ tsɤ⁵⁵ ŋo³⁵ liau⁵⁵|||含了一口水||38|186|3||||||0..4.1;1..2.1;2..3.1;3..0.1~
 e|gaif ser lax yer zafqix tuf ngof box dox|kai³⁵ sɤ²¹ la⁵⁵ jiɛ²¹ tsa³⁵tɕʰi⁵⁵ tʰu³⁵ ŋo³⁵ po⁵⁵ to⁵⁵|||这种药要在口里含着||38|186|3||||||0..0.1;1..2.1;2..4.1;6..7.1~
-e|muflanx niex baixdiex hufnix ngofboxlongv xir, gof qiev div jiour qiev lief|mu³⁵lã⁵⁵ niɛ⁵⁵ pai⁵⁵tiɛ⁵⁵ xu³⁵ni⁵⁵ ŋo³⁵po⁵⁵lũ⁵³ ɕi²¹, ko³⁵ tɕʰiɛ⁵³ ti⁵³ tɕiou²¹ tɕʰiɛ⁵³ liɛ³⁵|||现在的孩子都是含在口里养的，他要什么就给什么||38|186|3||||||0..0.2;3..5.1;6..14.1;7..16.2;8..15.1;10..20.2~
-e|gaif yer youf kuv youf hxexsex, aix bovlirdier ngofboxlongv box xix rix tix|kai³⁵ jiɛ²¹ jiou³⁵ kʰu⁵³ jiou³⁵ ɣɤ⁵⁵sɤ⁵⁵, ai⁵⁵ po⁵³li²¹tiɛ²¹ ŋo³⁵po⁵⁵lũ⁵³ po⁵⁵ ɕi⁵⁵ zɿ⁵⁵ tʰi⁵⁵|||这活儿又苦又脏，那些含在口里养的孩子做不了||38|186|3||||||0..0.1;2..3.1;3..4.1;4..5.1;5..6.1;6..8.1;11..18.1~
+e|muflanx niex baixdiex hufnix ngofboxlongv xir, gof qiev div jiour qiev lief|mu³⁵lã⁵⁵ niɛ⁵⁵ pai⁵⁵tiɛ⁵⁵ xu³⁵ni⁵⁵ ŋo³⁵po⁵⁵lũ⁵³ ɕi²¹, ko³⁵ tɕʰiɛ⁵³ ti⁵³ tɕiou²¹ tɕʰiɛ⁵³ liɛ³⁵|||现在的孩子都是含在口里养的，他要什么就给什么||38|186|3||||||0..0.2;3..5.1;4..7.5;6..14.1;7..16.2;8..15.1;10..20.2~
+e|gaif yer youf kuv youf hxexsex, aix bovlirdier ngofboxlongv box xix rix tix|kai³⁵ jiɛ²¹ jiou³⁵ kʰu⁵³ jiou³⁵ ɣɤ⁵⁵sɤ⁵⁵, ai⁵⁵ po⁵³li²¹tiɛ²¹ ŋo³⁵po⁵⁵lũ⁵³ po⁵⁵ ɕi⁵⁵ zɿ⁵⁵ tʰi⁵⁵|||这活儿又苦又脏，那些含在口里养的孩子做不了||38|186|3||||||0..0.1;2..3.1;3..4.1;4..5.1;5..6.1;6..8.1;8..10.5;11..18.1~
 e|nif qivmor hanf ngoflox qiev yir lier dox gaf dox|ni³⁵ tɕʰi⁵³mo²¹ xã³⁵ ŋo³⁵lo⁵⁵ tɕʰiɛ⁵³ ji²¹ liɛ²¹ to⁵⁵ ka³⁵ to⁵⁵|||你怎么这么饿痨？看见什么都要吃||38|186|3||||||0..0.1;1..1.2;2..3.2;3..5.2;4..10.2;5..8.2;8..14.1~
 e|gof yer gaf ngoflox xix, yivmor laorhuanr woftux liex bor dir xif davzer|ko³⁵ jiɛ²¹ ka³⁵ ŋo³⁵lo⁵⁵ ɕi⁵⁵, ji⁵³mo²¹ lau²¹xuã²¹ wo³⁵tʰu⁵⁵ liɛ⁵⁵ po²¹ ti²¹ ɕi³⁵ ta⁵³tsɤ²¹|||他吃饭饿痨得很，好像刚从牢房里逃出来的一样||38|186|3||||||0..0.1;1..1.1;2..2.1;3..3.2;5..10.1;6..12.2;7..14.1;12..19.2~
 e|bovlir sarrur tax, nierbar jioux ngouf|po⁵³li²¹ sa²¹zu²¹ tʰa⁵⁵, niɛ²¹pa²¹ tɕiou⁵⁵ ŋou³⁵|||小孩不听话，父母就怄||38|186|3||||||0..0.2;1..3.2;2..2.1;3..6.2;5..9.1~
@@ -1284,7 +1275,7 @@ e|sef kaofyanx hxextax barrarbarrar, tuanr cairmof laox luif xir|sɤ³⁵ kʰau�
 e|cixpeix bav|tsʰɿ⁵⁵pʰei⁵⁵ pa⁵³|||看书||38|189|3||||||0..1.1;1..0.1~
 e|ngaf gox laf dongx bav liex|ŋa³⁵ ko⁵⁵ la³⁵ tũ⁵⁵ pa⁵³ liɛ⁵⁵|||我看了他一下||38|189|3||||||0..0.1;1..3.1;2..4.1;3..5.1;4..1.1;5..2.1~
 e|ngaf bav liex gof lovcaif|ŋa³⁵ pa⁵³ liɛ⁵⁵ ko³⁵ lo⁵³tsʰai³⁵|||我看他是个好人||38|189|3||||||0..0.1;1..1.1;3..2.1~
-e|ngaf laiv hongxxirlanf, yer banf ngax tax bav bor gur|ŋa³⁵ lai⁵³ xũ⁵⁵ɕi²¹lã³⁵, jiɛ²¹ pã³⁵ ŋa⁵⁵ tʰa⁵⁵ pa⁵³ po²¹ ku²¹|||我今天不舒服，做饭（就）别看我了||38|189|3||||||0..0.1;1..1.2;5..14.1;6..12.1;7..13.1~
+e|ngaf laiv hongxxirlanf, yer banf ngax tax bav bor gur|ŋa³⁵ lai⁵³ xũ⁵⁵ɕi²¹lã³⁵, jiɛ²¹ pã³⁵ ŋa⁵⁵ tʰa⁵⁵ pa⁵³ po²¹ ku²¹|||我今天不舒服，做饭（就）别看我了||38|189|3||||||0..0.1;1..1.2;2..3.3;5..14.1;6..12.1;7..13.1~
 e|anf sav hurpar tuf pox box, ngaf lax niex gav qier bav dor|ã³⁵ sa⁵³ xu²¹pʰa²¹ tʰu³⁵ pʰo⁵⁵ po⁵⁵, ŋa³⁵ la⁵⁵ niɛ⁵⁵ ka⁵³ tɕʰiɛ²¹ pa⁵³ to²¹|||我家的鸭子放在河里，我一天要看几趟||38|189|3||||||1..3.2;2..7.1;4..5.1;6..10.1;7..11.1;8..12.1;11..14.1;12..13.1~
 e|afnix karbur dif liaox, ngaf gox laox baiv dor|a³⁵ni⁵⁵ kʰa²¹pu²¹ ti³⁵ liau⁵⁵, ŋa³⁵ ko⁵⁵ lau⁵⁵ paɪ⁵³ to²¹|||我外婆病了，我要去看一下她||38|189|3||||||1..1.2;4..6.1;8..7.1~
 e|huanrganx laor bav bor xix ongr bor caf niex|xuã²¹kã⁵⁵ lau²¹ pa⁵³ po²¹ ɕi⁵⁵ wũ²¹ po²¹ tsʰa³⁵ niɛ⁵⁵|||看着太阳的房间好住些||38|189|3||||||1..2.2;2..0.1;3..1.1;7..7.1~
@@ -1296,7 +1287,7 @@ e|nif niex jir caf caf dax niex zuxzux bav|ni³⁵ niɛ⁵⁵ tɕi²¹ tsʰa³�
 e|gaf bav bav, gaif haxcex nif zexhofhof dax haftaif|ka³⁵ pa⁵³ pa⁵³, kai³⁵ xa⁵⁵tsʰɤ⁵⁵ ni³⁵ tsɤ⁵⁵xo³⁵xo³⁵ ta⁵⁵ xa³⁵tʰai³⁵|||吃看看，这菜不知道合不合你口味？||38|189|3||||||0..0.1;1..2.1;2..1.1;3..4.1;4..5.1;5..12.1~
 e|anf gax niex rix bav bav|ã³⁵ ka⁵⁵ niɛ⁵⁵ zɿ⁵⁵ pa⁵³ pa⁵³|||我们做几天看看||38|189|3||||||0..0.2;1..3.1;2..4.1;3..2.1;4..5.1;5..6.1~
 e|ngaf baxgaxbaxseix laf dongx bax liaox, ger qiex pixcir taif|ŋa³⁵ pa⁵⁵ka⁵⁵pa⁵⁵sei⁵⁵ la³⁵ tũ⁵⁵ pa⁵⁵ liau⁵⁵, kɤ²¹ tɕʰiɛ⁵⁵ pʰɨ⁵⁵tsʰɿ²¹ tʰai³⁵|||我粗粗看了一下，这里没什么买的||38|189|3||||||0..0.1;1..1.2;2..5.1;3..6.1;4..3.1;6..8.2~
-e|wuv dianvzongx liaox, ngaf bavlier gof enrzir taox|wu⁵³ tiã⁵³tsũ⁵⁵ liau⁵⁵, ŋa³⁵ pa⁵³liɛ²¹ ko³⁵ ẽ²¹tsɿ²¹ tʰau⁵⁵|||五点钟了，我看她已不会来了||38|190|3||||||3..5.1~
+e|wuv dianvzongx liaox, ngaf bavlier gof enrzir taox|wu⁵³ tiã⁵³tsũ⁵⁵ liau⁵⁵, ŋa³⁵ pa⁵³liɛ²¹ ko³⁵ ẽ²¹tsɿ²¹ tʰau⁵⁵|||五点钟了，我看她已不会来了||38|190|3||||||1..1.2;3..5.1~
 e|laix sav lier, bavlier sufsux ziif|lai⁵⁵ sa⁵³ liɛ²¹, pa⁵³liɛ²¹ su³⁵su⁵⁵ tsɿɪ³⁵|||今天冷得很，看来要下雪了||38|190|3||||||0..0.2;1..2.1;3..6.2;4..10.1~
 e|nif ar jiefrixmav bavburqiv, anx taif nif qiev gaif yor|ni³⁵ a²¹ tɕiɛ³⁵zɿ⁵⁵ma⁵³ pa⁵³pu²¹tɕʰi⁵³, ã⁵⁵ tʰai³⁵ ni³⁵ tɕʰiɛ⁵³ kaɪ³⁵ jio²¹|||你还看不起农民，没有我们你吃什么啊？||38|190|3||||||0..0.1;3..2.3;5..8.2;6..12.1;7..14.2;8..13.1~
 e|nif ngax hanf bavdierqiv, ngaf nix lafgux box cairmof riix|ni³⁵ ŋa⁵⁵ xã³⁵ pa⁵³tiɛ²¹tɕʰi⁵³, ŋa³⁵ ni⁵⁵ la³⁵ku⁵⁵ po⁵⁵ tsʰai²¹mo³⁵ zɿɪ⁵⁵|||你这么看得起我，我会跟着你好好干||38|190|3||||||0..0.1;2..1.2;3..3.3;4..6.1;6..10.1;8..13.2~
@@ -1305,7 +1296,7 @@ e|aix dianfyinv bavcaf liex bavcaf|ai⁵⁵ tiã³⁵jĩ⁵³ pa⁵³tsʰa³⁵ 
 e|canr sanr lurcir xief, pixcix xief, laofrex bex bavcir xief|tsʰã²¹ sã²¹ lu²¹tsʰɿ²¹ ɕiɛ³⁵, pʰɨ⁵⁵tsʰɿ⁵⁵ ɕiɛ³⁵, lau³⁵zɤ⁵⁵ pɤ⁵⁵ pa⁵³tsʰɿ²¹ ɕiɛ³⁵|||集市上有卖的，有买的，热闹也有看的||38|190|3||||||0..0.2;6..11.2;7..13.1;8..15.2~
 e|gaif cixpeix bavcir xief, nif bav bav|kai³⁵ tsʰɿ⁵⁵pʰei⁵⁵ pa⁵³tsʰɿ²¹ ɕiɛ³⁵, ni³⁵ pa⁵³ pa⁵³|||这书有看场，你看看||38|190|3||||||0..0.1;1..1.1;4..6.1;5..7.1;6..8.1~
 e|gaif dianfyinv bavcirtaif, ngaf bav bor bav bor niefbiev lur|kai³⁵ tiã³⁵jĩ⁵³ pa⁵³tsʰɿ²¹tʰai³⁵, ŋa³⁵ pa⁵³ po²¹ pa⁵³ po²¹ niɛ³⁵piɛ⁵³ lu²¹|||这电影没有看场，我看着看着就睡着了||38|190|3||||||0..0.1;1..1.2;3..8.1;4..9.1;5..10.1;6..11.1;7..12.1;8..14.3~
-e|yer bavlier bavcirtaif, gof niex zoryongr civ xirtaif|jiɛ²¹ pa⁵³liɛ²¹ pa⁵³tsʰɿ²¹tʰai³⁵, ko³⁵ niɛ⁵⁵ tso²¹jiũ²¹ tsʰɿ⁵³ ɕi²¹tʰai³⁵|||东西看起来不起眼，（但）它的作用大得不得了||38|190|3||||||0..0.2;6..16.1;7..18.3~
+e|yer bavlier bavcirtaif, gof niex zoryongr civ xirtaif|jiɛ²¹ pa⁵³liɛ²¹ pa⁵³tsʰɿ²¹tʰai³⁵, ko³⁵ niɛ⁵⁵ tso²¹jiũ²¹ tsʰɿ⁵³ ɕi²¹tʰai³⁵|||东西看起来不起眼，（但）它的作用大得不得了||38|190|3||||||0..0.2;5..14.2;6..16.1;7..18.3~
 e|tortor qif bav|tʰo²¹tʰo²¹ tɕʰi³⁵ pa⁵³|||七把菜刀||38|190|3||||||0..2.2;1..0.1~
 e|sexkixbax sir jiv bav|sɤ⁵⁵kʰɨ⁵⁵pa⁵⁵ sɿ²¹ tɕi⁵³ pa⁵³|||十几把扫帚||38|190|3||||||0..3.2~
 e|zirhxer bef bav jinx|tsɿ²¹ɣɤ²¹ pɤ³⁵ pa⁵³ tɕĩ⁵⁵|||百把斤米||38|190|3||||||0..3.1;3..2.1~
@@ -1335,9 +1326,9 @@ e|gof gox cov caif caif laox baifliaox|ko³⁵ ko⁵⁵ tsʰo⁵³ tsʰai³⁵ t
 e|niex longx yir daof, afnix marmax cairmox lafbiex baif liaox|niɛ⁵⁵ lũ⁵⁵ ji²¹ tau³⁵, a³⁵ni⁵⁵ ma²¹ma⁵⁵ tsʰai²¹mo⁵⁵ la³⁵piɛ⁵⁵ pai³⁵ liau⁵⁵|||两年不见了，我姑姑败了许多||38|192|3||||||2..3.1;3..2.1;5..7.2~
 e|lafbux qif baox|la³⁵pu⁵⁵ tɕʰi³⁵ pau⁵⁵|||七包盐||38|192|3||||||0..2.1;1..0.1~
 e|martanr sif jiv baox|ma²¹tʰã²¹ sɿ³⁵ tɕi⁵³ pau⁵⁵|||十几包糖||38|192|3||||||0..3.1~
-e|dianftongr baoxbaox|tiã³⁵tʰũ²¹ pau⁵⁵pau⁵⁵|||电筒包包||38|192|3||||||1..2.2~
+e|dianftongr baoxbaox|tiã³⁵tʰũ²¹ pau⁵⁵pau⁵⁵|||电筒包包||38|192|3||||||0..0.2;1..2.2~
 e|enfqix baoxbaox|ẽ³⁵tɕʰi⁵⁵ pau⁵⁵pau⁵⁵|||鼻子包包（鼻翼）||38|192|3||||||0..0.2;1..2.2~
-e|dongxgouvzir baoxbaox|tũ⁵⁵kou⁵³tsɿ²¹ pau⁵⁵pau⁵⁵|||冬狗子包包（栝楼）||38|192|3||||||1..3.2~
+e|dongxgouvzir baoxbaox|tũ⁵⁵kou⁵³tsɿ²¹ pau⁵⁵pau⁵⁵|||冬狗子包包（栝楼）||38|192|3||||||0.2.6.2~
 e|koxbax kuanv mor baoxtixkex laox zif liaox|kʰo⁵⁵pa⁵⁵ kʰuã⁵³ mo²¹ pau⁵⁵tʰi⁵⁵kʰɤ⁵⁵ lau⁵⁵ tsɿ³⁵ liau⁵⁵|||头撞起了个包包||38|192|3||||||0..0.1;1..1.1;3..5.2~
 e|gaif laxkux baoxtixkex poxlax, danxcex qir xir zaoxhux box dox|kai³⁵ la⁵⁵kʰu⁵⁵ pau⁵⁵tʰi⁵⁵kʰɤ⁵⁵ pʰo⁵⁵la⁵⁵, tã⁵⁵tsʰɤ⁵⁵ tɕʰi²¹ ɕi²¹ tsau⁵⁵xu⁵⁵ po⁵⁵ to⁵⁵|||这路上包包多，骑自行车要当心||38|192|3||||||0..0.1;1..1.2;2..3.2;3..5.1;4..8.3;7..12.2;9..11.1~
 e|gaix biouf koxbax baorcir|kai⁵⁵ piou³⁵ kʰo⁵⁵pa⁵⁵ pau²¹tsʰɿ²¹|||这女孩脑壳大||38|193|3||||||2..3.2;3..5.1~
@@ -1418,7 +1409,7 @@ e|gof niex enfqix birtar|ko³⁵ niɛ⁵⁵ ẽ³⁵tɕʰi⁵⁵ pi²¹tʰa²¹|
 e|gofdor gofdor niexkax, lox dax tax biv|ko³⁵to²¹ ko³⁵to²¹ niɛ⁵⁵kʰa⁵⁵, lo⁵⁵ ta⁵⁵ tʰa⁵⁵ pi⁵³|||自己过自己的日子，别跟别人比||38|198|3||||||0..0.2;1..3.2;2..6.2;3..12.1;5..11.1;6..13.1~
 e|yerrix cixtux dax biv tix|jiɛ²¹zɿ⁵⁵ tsʰɿ⁵⁵tʰu⁵⁵ ta⁵⁵ pi⁵³ tʰi⁵⁵|||务农不能和读书比||38|198|3||||||1..5.2;3..7.1;4..2.2~
 e|nif cuf ngaf tax biv bor|ni³⁵ tsʰu³⁵ ŋa³⁵ tʰa⁵⁵ pi⁵³ po²¹|||你枪别比着我||38|198|3||||||0..0.1;2..5.1;3..2.1;4..3.1~
-e|nif jioux corxier afmongx biv bor anx kav lor|ni³⁵ tɕiou⁵⁵ tsʰo²¹ɕiɛ²¹ a³⁵mũ⁵⁵ pi⁵³ po²¹ ã⁵⁵ kʰa⁵³ lo²¹|||你就比着鞋样子剪吧||38|198|3||||||0..0.1;2..4.1;4..2.1~
+e|nif jioux corxier afmongx biv bor anx kav lor|ni³⁵ tɕiou⁵⁵ tsʰo²¹ɕiɛ²¹ a³⁵mũ⁵⁵ pi⁵³ po²¹ ã⁵⁵ kʰa⁵³ lo²¹|||你就比着鞋样子剪吧||38|198|3||||||0..0.1;2..4.1;3..5.2;4..2.1~
 e|gof nix horlier ziv biv, nif ar niex nier|ko³⁵ ni⁵⁵ xo²¹liɛ²¹ tsɿ⁵³ pi⁵³, ni³⁵ a²¹ niɛ⁵⁵ niɛ²¹|||他把你比作猪，你还笑！||38|198|3||||||0..0.1;1..2.1;3..5.1;4..3.1;5..7.1;7..8.1~
 e|gev biouf niex hxix, tiefbax biv bifkuix liex zer nief|kɤ⁵³ piou³⁵ niɛ⁵⁵ ɣɨ⁵⁵, tʰiɛ³⁵pa⁵⁵ pi⁵³ pi³⁵kʰuei⁵⁵ liɛ⁵⁵ tsɤ²¹ niɛ³⁵|||他家两个女儿，大的比小的还漂亮||38|198|3||||||4..7.2;5..9.1;6..10.1;8..13.2~
 e|ngaf baxliex sir biv worlurnierhaxcex gaf cax dax|ŋa³⁵ pa⁵⁵liɛ⁵⁵ sɿ²¹ pi⁵³ wo²¹lu²¹niɛ²¹xa⁵⁵tsʰɤ⁵⁵ ka³⁵ tsʰa⁵⁵ ta⁵⁵|||我看，肉不比蔬菜好吃||38|198|3||||||0..0.1;2..3.1;3..5.1;5..9.1;6..8.1~
@@ -1456,7 +1447,7 @@ e|tuanr yif bif|tʰuã²¹ ji³⁵ pi³⁵|||一笔钱||38|200|3||||||0..2.1~
 e|sef ngax biflongr bor ongr bor, ngaf sifsix dox ar tif|sɤ³⁵ ŋa⁵⁵ pi³⁵lũ²¹ po²¹ wũ²¹ po²¹, ŋa³⁵ sɿ³⁵sɿ⁵⁵ to⁵⁵ a²¹ tʰi³⁵|||你们逼拢着我坐着，我气都喘不过来||38|200|3||||||0..0.2;1..5.1;4..6.1;5..7.1;6..9.1;7..10.1;8..11.1~
 e|zanfzix ngax hanf biflongr bor, gir sif|tsã³⁵tsɿ⁵⁵ ŋa⁵⁵ xã³⁵ pi³⁵lũ²¹ po²¹, kɨ²¹ sɿ³⁵|||蚊帐这么逼拢着我，热死了||38|200|3||||||0..0.2;1..7.1;2..2.2;5..9.1~
 e|nif kar biflongrbifqixwuf box, qivmor daiv lier|ni³⁵ kʰa²¹ pi³⁵lũ²¹pi³⁵tɕʰi⁵⁵wu³⁵ po⁵⁵, tɕʰi⁵³mo²¹ taɪ⁵³ liɛ²¹|||你柴逼拢逼气地烧着，（火）怎么会燃呢？||38|200|3||||||0..0.1;1..1.1;4..13.2~
-e|hufnix biflongrbifqix ongr bor mor laxsaxdiex sifsixlanr|xu³⁵ni⁵⁵ pi³⁵lũ²¹pi³⁵tɕʰi⁵⁵ wũ²¹ po²¹ mo²¹ la⁵⁵sa⁵⁵tiɛ⁵⁵ sɿ³⁵sɿ⁵⁵lã²¹|||大家逼拢逼气地坐着，（闻到）有的人口臭||38|200|3||||||0..0.2;2..7.1;3..8.1;5..14.2;6..17.2~
+e|hufnix biflongrbifqix ongr bor mor laxsaxdiex sifsixlanr|xu³⁵ni⁵⁵ pi³⁵lũ²¹pi³⁵tɕʰi⁵⁵ wũ²¹ po²¹ mo²¹ la⁵⁵sa⁵⁵tiɛ⁵⁵ sɿ³⁵sɿ⁵⁵lã²¹|||大家逼拢逼气地坐着，（闻到）有的人口臭||38|200|3||||||0..0.2;1..2.4;2..7.1;3..8.1;5..14.2;6..17.2~
 e|gaif cov suanx xir henx liaox, woftux bif box mor sifsix dox ar tif|kai³⁵ tsʰo⁵³ suã⁵⁵ ɕi²¹ xẽ⁵⁵ liau⁵⁵, wo³⁵tʰu⁵⁵ pi³⁵ po⁵⁵ mo²¹ sɿ³⁵sɿ⁵⁵ to⁵⁵ a²¹ tʰi³⁵|||这屋子太小了，在里面憋得气都出不动||38|200|3||||||0..0.1;1..1.2;2..4.1;6..8.2;10..12.1;11..13.1~
 e|anf arbax yerrix bifxix|ã³⁵ a²¹pa⁵⁵ jiɛ²¹zɿ⁵⁵ pi³⁵ɕi⁵⁵|||我父亲做事仔细||38|200|3||||||1..1.2;2..3.2;3..5.2~
 e|jief hor haxcex tax biflax|tɕiɛ³⁵ xo²¹ xa⁵⁵tsʰɤ⁵⁵ tʰa⁵⁵ pi³⁵la⁵⁵|||别用手抓菜||38|200|3||||||0..2.1;2..4.1;3..0.1;4..3.1~
@@ -1605,7 +1596,7 @@ e|corxierhxeflax tif mor caf box dax, buxlorliaor|tsʰo²¹ɕiɛ²¹ɣɤ³⁵la�
 e|gaif bovlir nier kur hxer xir henx liaox, liv buxlorbor lar huf|kai³⁵ po⁵³li²¹ niɛ²¹ kʰu²¹ ɣɤ²¹ ɕi²¹ xẽ⁵⁵ liau⁵⁵, li⁵³ pu⁵⁵lo²¹po²¹ la²¹ xu³⁵|||这孩子的裤子太长了，都拖地了||38|208|3||||||0..0.1;1..1.2;3..4.2;4..7.1~
 e|nif niex safqix tif tix bor daf, buvlorkaxqix|ni³⁵ niɛ⁵⁵ sa³⁵tɕʰi⁵⁵ tʰi³⁵ tʰi⁵⁵ po²¹ ta³⁵, pu⁵³lo²¹kʰa⁵⁵tɕʰi⁵⁵|||你的头发没扎好，要脱要脱的||38|208|3||||||0..0.1;1..1.1;2..2.2;6..4.1;7..8.4~
 e|gof jioux gof niex rix, loxdiex nier sar buxzoxbuxlanx|ko³⁵ tɕiou⁵⁵ ko³⁵ niɛ⁵⁵ zɿ⁵⁵, lo⁵⁵tiɛ⁵⁵ niɛ²¹ sa²¹ pu⁵⁵tso⁵⁵pu⁵⁵lã⁵⁵|||他就只做自己的，对别人的事不闻不问的||38|208|3||||||0..0.1;4..3.1;5..9.2;6..11.1;7..12.1;8..13.4~
-e|nif rov hxir zuf cer hongf dax cuv burcirdongxdongx liaox|ni³⁵ zo⁵³ ɣɨ²¹ tsu³⁵ tsʰɤ²¹ xũ³⁵ ta⁵⁵ tsʰu⁵³ pu²¹tsʰɿ²¹tũ⁵⁵tũ⁵⁵ liau⁵⁵|||你扫地时没有喷水？屋子里灰尘咚咚的||38|208|3||||||0..0.1;4..7.1;6..4.2;7..9.2~
+e|nif rov hxir zuf cer hongf dax cuv burcirdongxdongx liaox|ni³⁵ zo⁵³ ɣɨ²¹ tsu³⁵ tsʰɤ²¹ xũ³⁵ ta⁵⁵ tsʰu⁵³ pu²¹tsʰɿ²¹tũ⁵⁵tũ⁵⁵ liau⁵⁵|||你扫地时没有喷水？屋子里灰尘咚咚的||38|208|3||||||0..0.1;4..7.1;6..4.2;7..9.2;8..12.4~
 e|afnix arkov nier guf gar bursirburtar tafrex|a³⁵ni⁵⁵ a²¹kʰo⁵³ niɛ²¹ ku³⁵ ka²¹ pu²¹sɿ²¹pu²¹tʰa²¹ tʰa³⁵zɤ⁵⁵|||我哥哥的脸上子子罗罗的不好看||38|208|3||||||1..1.2;3..4.1;4..5.1;5..6.4~
 e|baoxbux niexlanx buv bor|pau⁵⁵pu⁵⁵ niɛ⁵⁵lã⁵⁵ pu⁵³ po²¹|||把玉米种子泡着||38|208|3||||||0..1.2;1..3.2;2..5.1~
 e|gev lovbir cer tuf buv six liaox|kɤ⁵³ lo⁵³pi²¹ tsʰɤ²¹ tʰu³⁵ pu⁵³ sɿ⁵⁵ liau⁵⁵|||他儿子在水里泡死了||38|208|3||||||1..1.2;2..4.1;3..5.1;4..6.1;5..7.1~
@@ -1615,11 +1606,11 @@ e|ngaf nix bor minrzix laox buv|ŋa³⁵ ni⁵⁵ po²¹ min²¹tsɿ⁵⁵ lau�
 e|rarwuxjix gaf liex soxtir buv|za²¹wu⁵⁵tɕi⁵⁵ ka³⁵ liɛ⁵⁵ so⁵⁵tʰi²¹ pu⁵³|||乌鸡吃了补身体||38|209|3||||||0..0.2;1..2.1;3..5.2~
 e|hurzir buv|xu²¹tsɿ²¹ pu⁵³|||补工钱||38|209|3||||||0..1.2~
 e|ngaf nix niex zirhxer lax sir ar liaor, nix bor tuanr dianf buv|ŋa³⁵ ni⁵⁵ niɛ⁵⁵ tsɿ²¹ɣɤ²¹ la⁵⁵ sɿ²¹ a²¹ liau²¹, ni⁵⁵ po²¹ tʰuã²¹ tiã³⁵ pu⁵³|||我拿了你一升米，给你补点儿钱||38|209|3||||||0..0.1;1..3.1;3..6.1;8..9.1;10..13.1~
-e|gaif mofnixdiexhix buvgarpevdongrdongr, gaf xixlanx|kai³⁵ mo³⁵ni⁵⁵tiɛ⁵⁵xɨ⁵⁵ pu⁵³ka²¹pʰɤ⁵³tũ²¹tũ²¹, ka³⁵ ɕi⁵⁵lã⁵⁵|||这魔芋豆腐碱味重重的，不好吃||38|209|3||||||0..0.1;3..13.1;4..11.2~
+e|gaif mofnixdiexhix buvgarpevdongrdongr, gaf xixlanx|kai³⁵ mo³⁵ni⁵⁵tiɛ⁵⁵xɨ⁵⁵ pu⁵³ka²¹pʰɤ⁵³tũ²¹tũ²¹, ka³⁵ ɕi⁵⁵lã⁵⁵|||这魔芋豆腐碱味重重的，不好吃||38|209|3||||||0..0.1;2..5.4;3..13.1;4..11.2~
 e|nif gox niex kaxtixkex laox buvbur|ni³⁵ ko⁵⁵ niɛ⁵⁵ kʰa⁵⁵tʰi⁵⁵kʰɤ⁵⁵ lau⁵⁵ pu⁵³pu²¹|||你摸一下他的额头||38|209|3||||||0..0.1;1..4.1;3..6.2~
 e|gof mer dif, nif gox bor laf dongx buvbuif|ko³⁵ mɤ²¹ ti³⁵, ni³⁵ ko⁵⁵ po²¹ la³⁵ tũ⁵⁵ pu⁵³puɪ³⁵|||她肚子痛，你去给她摸一下||38|209|3||||||1..1.2;2..3.1;3..5.1;6..10.1;7..11.1~
 e|gof loftiex tuf lafxiex buvbur lier, tuanr lax xix ar mor zuf diux|ko³⁵ lo³⁵tʰiɛ⁵⁵ tʰu³⁵ la³⁵ɕiɛ⁵⁵ pu⁵³pu²¹ liɛ²¹, tʰuã²¹ la⁵⁵ ɕi⁵⁵ a²¹ mo²¹ tsu³⁵ tiu⁵⁵|||他在口袋里摸了半天，取出来一块钱||38|209|3||||||0..0.1;1..2.2;2..4.1;4..5.1;6..15.1;7..1.1;11.2.11.1~
-e|anf hufnix dianftongr hor daf, buvbur mor cuv songxkox dix xix|ã³⁵ xu³⁵ni⁵⁵ tiã³⁵tʰũ²¹ xo²¹ ta³⁵, pu⁵³pu²¹ mo²¹ tsʰu⁵³ sũ⁵⁵kʰo⁵⁵ ti⁵⁵ ɕi⁵⁵|||我们都没拿手电筒，是摸着回家来的||38|209|3||||||0..0.2;1..2.1;3..4.1;4..3.1;5..10.1;8..12.2;9..14.1;10..15.1~
+e|anf hufnix dianftongr hor daf, buvbur mor cuv songxkox dix xix|ã³⁵ xu³⁵ni⁵⁵ tiã³⁵tʰũ²¹ xo²¹ ta³⁵, pu⁵³pu²¹ mo²¹ tsʰu⁵³ sũ⁵⁵kʰo⁵⁵ ti⁵⁵ ɕi⁵⁵|||我们都没拿手电筒，是摸着回家来的||38|209|3||||||0..0.2;1..2.1;2..6.2;3..4.1;4..3.1;5..10.1;8..12.2;9..14.1;10..15.1~
 e|ger laoxgaxdiex hexlanr, sef niex hxix dax buvbursixsix tax gaov|kɤ²¹ lau⁵⁵ka⁵⁵tiɛ⁵⁵ xɤ⁵⁵lã²¹, sɤ³⁵ niɛ⁵⁵ ɣɨ⁵⁵ ta⁵⁵ pu⁵³pu²¹sɿ⁵⁵sɿ⁵⁵ tʰa⁵⁵ kau⁵³|||这里这么多长辈，你们两个别摸摸掐掐的||38|209|3||||||0..0.2;3..8.1;4..9.1~
 e|gof lofzix, buvbursixsix wor suv divxir nier|ko³⁵ lo³⁵tsɿ⁵⁵, pu⁵³pu²¹sɿ⁵⁵sɿ⁵⁵ wo²¹ su⁵³ ti⁵³ɕi²¹ niɛ²¹|||他是瞎子，（但）还能摸摸索索地织背篓||38|209|3||||||0..0.1;1..2.2;3..16.2;5..9.1;6..8.1~
 e|laixhuanxlanx yer banf box xix caf, buvseirbuvseir|lai⁵⁵xuã⁵⁵lã⁵⁵ jiɛ²¹ pã³⁵ po⁵⁵ ɕi⁵⁵ tsʰa³⁵, pu⁵³sei²¹pu⁵³sei²¹|||今早上的饭煮得好，补舍补舍的||38|209|3||||||0..0.2;2..5.1;4..6.1;5..7.1;6..9.4~
@@ -1655,25 +1646,25 @@ e|arbar buflix|a²¹pa²¹ pu³⁵li⁵⁵|||石子儿||38|210|3||||||
 e|manr buflix|mã²¹ pu³⁵li⁵⁵|||奶头||38|210|3||||||
 e|anf ger karkux buflixbufpaix poxlax|ã³⁵ kɤ²¹ kʰa²¹kʰu⁵⁵ pu³⁵li⁵⁵pu³⁵pʰai⁵⁵ pʰo⁵⁵la⁵⁵|||我们这儿山里果里果子很多||38|210|3||||||0..0.2;2..4.2;3..6.4;4..11.1~
 e|ngaf axmax bor buflixbufpaix gax qix qiv bor lar|ŋa³⁵ a⁵⁵ma⁵⁵ po²¹ pu³⁵li⁵⁵pu³⁵pʰai⁵⁵ ka⁵⁵ tɕʰi⁵⁵ tɕʰi⁵³ po²¹ la²¹|||我给奶奶称了几斤果里果子||38|210|3||||||0..0.1;1..2.2;3..8.4;4..6.1;5..7.1;6..4.1~
-e|tixkux bongxlongx box laf box|tʰi⁵⁵kʰu⁵⁵ pũ⁵⁵lũ⁵⁵ po⁵⁵ la³⁵ po⁵⁵|||坛子覆着放着||38|211|3||||||0..0.2;3..4.1;4..5.1~
-e|suanxcaix dianf bongxlongx|suã⁵⁵tsʰai⁵⁵ tiã³⁵ pũ⁵⁵lũ⁵⁵|||覆点儿酸菜||38|211|3||||||0..3.2~
+e|tixkux bongxlongx box laf box|tʰi⁵⁵kʰu⁵⁵ pũ⁵⁵lũ⁵⁵ po⁵⁵ la³⁵ po⁵⁵|||坛子覆着放着||38|211|3||||||0..0.2;1..2.1;3..4.1;4..5.1~
+e|suanxcaix dianf bongxlongx|suã⁵⁵tsʰai⁵⁵ tiã³⁵ pũ⁵⁵lũ⁵⁵|||覆点儿酸菜||38|211|3||||||0..3.2;2..0.1~
 e|ngax dor korhar dax tuanr aif dox, nif ngax bongxlongxmanx|ŋa⁵⁵ to²¹ kʰo²¹xa²¹ ta⁵⁵ tʰuã²¹ aɪ³⁵ to⁵⁵, ni³⁵ ŋa⁵⁵ pũ⁵⁵lũ⁵⁵mã⁵⁵|||要我去跟阔下取钱，你是为难我嘛||38|211|3||||||0..1.1;1..0.1;2..4.2;4..7.1;7..9.1;8..13.1~
 e|niexlanx gav bur bongr bor|niɛ⁵⁵lã⁵⁵ ka⁵³ pu²¹ pũ²¹ po²¹|||埋几粒种子||38|211|3||||||0..3.2;3..0.1~
 e|sufsux cir xirtaif, lav dox bongr liaor|su³⁵su⁵⁵ tsʰɿ²¹ ɕi²¹tʰai³⁵, la⁵³ to⁵⁵ pũ²¹ liau²¹|||雪大得不得了，把路都埋了||38|211|3||||||0..0.1;2..3.3;3..8.1;4..9.1;5..10.1~
 e|lov seftux kanrkux bongr bor|lo⁵³ sɤ³⁵tʰu⁵⁵ kʰã²¹kʰu⁵⁵ pũ²¹ po²¹|||把死人埋在山上||38|211|3||||||0..2.1;2..5.2;3..3.1~
 e|bongr bongr congx niex dongx ongr lier|pũ²¹ pũ²¹ tsʰũ⁵⁵ niɛ⁵⁵ tũ⁵⁵ wũ²¹ liɛ²¹|||砰砰枪响了两下||38|211|3||||||
 e|bongrlaf dongx bovlir livtir bievlir liaor|pũ²¹la³⁵ tũ⁵⁵ po⁵³li²¹ li⁵³tʰi²¹ piɛ⁵³li²¹ liau²¹|||砰的一声孩子掉到了地上||38|211|3||||||2..4.2;3..9.2;4..6.1~
-e|mefongr xir civ, bongrlongr bongrlongr|mɤ³⁵wũ²¹ ɕi²¹ tsʰɿ⁵³, pũ²¹lũ²¹ pũ²¹lũ²¹|||雷响得大，嘣隆嘣隆的||38|211|3||||||0..0.1;2..3.1~
-e|ngaf lav hxir lanf aix bongrlongxlongr woftux wuf kax gex|ŋa³⁵ la⁵³ ɣɨ²¹ lã³⁵ ai⁵⁵ pũ²¹lũ⁵⁵lũ²¹ wo³⁵tʰu⁵⁵ wu³⁵ kʰa⁵⁵ kɤ⁵⁵|||我不敢一个人在那弄弄里放牛||38|211|3||||||0..0.1;3..3.2;4..7.1;6..10.1~
-e|safqix bongrlongxlongr woftux sixsix huvtavtav|sa³⁵tɕʰi⁵⁵ pũ²¹lũ⁵⁵lũ²¹ wo³⁵tʰu⁵⁵ sɿ⁵⁵sɿ⁵⁵ xu⁵³tʰa⁵³tʰa⁵³|||头发弄弄里虱子密密麻麻的||38|211|3||||||0..0.2;2..4.1;3..5.2~
-e|zivsir bongrlongxlongr mav box|tsɿ⁵³sɿ²¹ pũ²¹lũ⁵⁵lũ²¹ ma⁵³ po⁵⁵|||把猪草蓬弄弄地堆着||38|211|3||||||0..1.2~
+e|mefongr xir civ, bongrlongr bongrlongr|mɤ³⁵wũ²¹ ɕi²¹ tsʰɿ⁵³, pũ²¹lũ²¹ pũ²¹lũ²¹|||雷响得大，嘣隆嘣隆的||38|211|3||||||0..0.1;2..3.1;3..5.2;4..7.2~
+e|ngaf lav hxir lanf aix bongrlongxlongr woftux wuf kax gex|ŋa³⁵ la⁵³ ɣɨ²¹ lã³⁵ ai⁵⁵ pũ²¹lũ⁵⁵lũ²¹ wo³⁵tʰu⁵⁵ wu³⁵ kʰa⁵⁵ kɤ⁵⁵|||我不敢一个人在那弄弄里放牛||38|211|3||||||0..0.1;3..3.2;4..7.1;5..8.2;6..10.1~
+e|safqix bongrlongxlongr woftux sixsix huvtavtav|sa³⁵tɕʰi⁵⁵ pũ²¹lũ⁵⁵lũ²¹ wo³⁵tʰu⁵⁵ sɿ⁵⁵sɿ⁵⁵ xu⁵³tʰa⁵³tʰa⁵³|||头发弄弄里虱子密密麻麻的||38|211|3||||||0..0.2;1..2.2;2..4.1;3..5.2~
+e|zivsir bongrlongxlongr mav box|tsɿ⁵³sɿ²¹ pũ²¹lũ⁵⁵lũ²¹ ma⁵³ po⁵⁵|||把猪草蓬弄弄地堆着||38|211|3||||||0..1.2;1..4.2~
 e|nif ongr bor tax bongflongx|ni³⁵ wũ²¹ po²¹ tʰa⁵⁵ pũ³⁵lũ⁵⁵|||你坐着别动||38|211|3||||||0..0.1;1..1.1;2..2.1;4..4.1~
 e|refsux liex sirkarcar bongflongx lax|zɤ³⁵su⁵⁵ liɛ⁵⁵ sɿ²¹kʰa²¹tsʰa²¹ pũ³⁵lũ⁵⁵ la⁵⁵|||风吹草在动||38|211|3||||||0..0.1;2..2.1;3..4.1;4..3.1~
 e|nierbar bongflongxdivxir nier, muflanx anf dor hufdanx taxdor|niɛ²¹pa²¹ pũ³⁵lũ⁵⁵ti⁵³ɕi²¹ niɛ²¹, mu³⁵lã⁵⁵ ã³⁵ to²¹ xu³⁵tã⁵⁵ tʰa⁵⁵to²¹|||父母还能动，现在不要我们负担||38|211|3||||||0..0.2;2..2.1;3..6.2;4..10.2;6..12.2;7..8.2~
 e|jief laox bongflongx|tɕiɛ³⁵ lau⁵⁵ pũ³⁵lũ⁵⁵|||动一下手（手动一下）||38|211|3||||||2..0.1~
 e|yer rix zux koxbax laox bongflongx dox|jiɛ²¹ zɿ⁵⁵ tsu⁵⁵ kʰo⁵⁵pa⁵⁵ lau⁵⁵ pũ³⁵lũ⁵⁵ to⁵⁵|||做事的时候要动一下脑筋||38|211|3||||||0..1.1;1..0.1;2..3.2;3..9.2;5..6.1;6..5.1~
-e|aoxcair sirkarcar bongflongrbongflongr, lav dor nixzox taof|au⁵⁵tsʰai²¹ sɿ²¹kʰa²¹tsʰa²¹ pũ³⁵lũ²¹pũ³⁵lũ²¹, la⁵³ to²¹ ni⁵⁵tso⁵⁵ tʰaiu³⁵|||那里草芃芃的，路都找不着了||38|212|3||||||0..0.2;1..2.1;3..7.1~
-e|mefsur liaor, mef bex zer daof|mɤ³⁵su²¹ liau²¹, mɤ³⁵ pɤ⁵⁵ tsɤ²¹ tau³⁵|||天亮了，雨也没下了||38|212|3||||||0..0.2;3..5.1~
+e|aoxcair sirkarcar bongflongrbongflongr, lav dor nixzox taof|au⁵⁵tsʰai²¹ sɿ²¹kʰa²¹tsʰa²¹ pũ³⁵lũ²¹pũ³⁵lũ²¹, la⁵³ to²¹ ni⁵⁵tso⁵⁵ tʰaiu³⁵|||那里草芃芃的，路都找不着了||38|212|3||||||0..0.2;1..2.1;2..3.2;3..7.1~
+e|mefsur liaor, mef bex zer daof|mɤ³⁵su²¹ liau²¹, mɤ³⁵ pɤ⁵⁵ tsɤ²¹ tau³⁵|||天亮了，雨也没下了||38|212|3||||||0..0.2;2..4.1;3..5.1~
 e|gaif sirtier sixlix piix xir, songf bex longiv xir|kai³⁵ sɿ²¹tʰiɛ²¹ sɿ⁵⁵li⁵⁵ pʰiɪ⁵⁵ ɕi²¹, sũ³⁵ pɤ⁵⁵ lũɪ⁵³ ɕi²¹|||这水田可以种稻子，也可以养鱼||38|212|3||||||0..0.1;1..2.1;4..3.2;5..13.1;6..9.1;8..10.2~
 e|anf arbax bifzixsar liif xir, pavsar bex liif xir|ã³⁵ a²¹pa⁵⁵ pi³⁵tsɿ⁵⁵sa²¹ liɪ³⁵ ɕi²¹, pʰa⁵³sa²¹ pɤ⁵⁵ liɪ³⁵ ɕi²¹|||我父亲能说土家语，也能说汉语||38|212|3||||||1..1.2;2..5.3;4..3.1;5..12.2;6..9.1;8..10.1~
 e|gev yer bex div, tuanr bex div|kɤ⁵³ jiɛ²¹ pɤ⁵⁵ ti⁵³, tʰuã²¹ pɤ⁵⁵ ti⁵³|||他们东西也要，钱也要||38|212|3||||||0..0.2;1..2.2;2..4.1;3..5.1;4..7.1;5..8.1;6..9.1~
@@ -1702,7 +1693,7 @@ e|jinv mefzer, caifzixbuflix sirtief tur longx jiv liaor, ngaf longrbair befkuxy
 e|yif bef jinx|ji³⁵ pɤ³⁵ tɕĩ⁵⁵|||一百斤||38|213|3||||||
 e|afnix loxyoux lov sanx bef taxcix xief|a³⁵ni⁵⁵ lo⁵⁵jiou⁵⁵ lo⁵³ sã⁵⁵ pɤ³⁵ tʰa⁵⁵tsʰɿ⁵⁵ ɕiɛ³⁵|||我们寨上有三百多人||38|213|3||||||0..0.2;1..2.2~
 e|qierbif woftux niex cer bef diux|tɕʰiɛ²¹pi³⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ tsʰɤ²¹ pɤ³⁵ tiu⁵⁵|||碗里的水泼出来了||38|214|3||||||0..0.1;3..3.1;5..6.2~
-e|livtir niexlanx bef box xix tuxtux xief|li⁵³tʰi²¹ niɛ⁵⁵lã⁵⁵ pɤ³⁵ po⁵⁵ ɕi⁵⁵ tʰu⁵⁵tʰu⁵⁵ ɕiɛ³⁵|||把泼在地上的种子捡起来||38|214|3||||||0..3.2;1..6.2;5..8.3~
+e|livtir niexlanx bef box xix tuxtux xief|li⁵³tʰi²¹ niɛ⁵⁵lã⁵⁵ pɤ³⁵ po⁵⁵ ɕi⁵⁵ tʰu⁵⁵tʰu⁵⁵ ɕiɛ³⁵|||把泼在地上的种子捡起来||38|214|3||||||0..3.2;1..6.2;2..1.1;5..8.3~
 e|ngaf gox laf dongx bax liex jiour gof beftiexpox xix haovrour|ŋa³⁵ ko⁵⁵ la³⁵ tũ⁵⁵ pa⁵⁵ liɛ⁵⁵ tɕiou²¹ ko³⁵ pɤ³⁵tʰiɛ⁵⁵pʰo⁵⁵ ɕi⁵⁵ xau⁵³zɿu²¹|||我一看就知道他是扯谎的||38|214|3||||||0..0.1;2..1.1;4..2.1;7..6.1;8..8.2;10..4.2~
 e|gof beftiexsixsix, nif gox tax xinf|ko³⁵ pɤ³⁵tʰiɛ⁵⁵sɿ⁵⁵sɿ⁵⁵, ni³⁵ ko⁵⁵ tʰa⁵⁵ ɕĩ³⁵|||他扯谎翻天的，你别信他||38|214|3||||||0..0.1;1..1.4;2..7.1;3..10.1;4..8.1;5..9.1~
 e|lanrqief niex pax|lã²¹tɕʰiɛ³⁵ niɛ⁵⁵ pʰa⁵⁵|||两把扇子||38|215|3||||||0..2.2~
@@ -1723,7 +1714,7 @@ e|korhar lov sifzaix, yer rix partairpartair|kʰo²¹xa²¹ lo⁵³ sɿ³⁵tsai
 e|refpax par lar huf, laofzix xinx gaf dox hux|zɤ³⁵pʰa⁵⁵ pʰa²¹ la²¹ xu³⁵, lau³⁵tsɿ⁵⁵ ɕĩ⁵⁵ ka³⁵ to⁵⁵ xu⁵⁵|||甜酒开始发了，明天兴许可以吃了||38|216|3||||||0..0.2;4..7.2;5..9.2;6..13.1;7.2.11.2~
 e|lifbux ngax ger bor par xief, ngaf tiex cax|li³⁵pu⁵⁵ ŋa⁵⁵ kɤ²¹ po²¹ pʰa²¹ ɕiɛ³⁵, ŋa³⁵ tʰiɛ⁵⁵ tsʰa⁵⁵|||把稻谷拨到我这边来，我好撮||38|216|3||||||0..1.2;1..5.1;6..10.1;7..12.1;8..11.1~
 e|zaox par|tsau⁵⁵ pʰa²¹|||划棹||38|216|3||||||
-e|cer darbif ongr bor, buv par xif afhxix box dox|tsʰɤ²¹ ta²¹pi³⁵ wũ²¹ po²¹, pu⁵³ pʰa²¹ ɕi³⁵ a³⁵ɣɨ⁵⁵ po⁵⁵ to⁵⁵|||住在水边，应该学会划船||38|216|3||||||0..2.1;7..7.1~
+e|cer darbif ongr bor, buv par xif afhxix box dox|tsʰɤ²¹ ta²¹pi³⁵ wũ²¹ po²¹, pu⁵³ pʰa²¹ ɕi³⁵ a³⁵ɣɨ⁵⁵ po⁵⁵ to⁵⁵|||住在水边，应该学会划船||38|216|3||||||0..2.1;2.2.1.1;7..7.1~
 e|gof yer niex zex par liex jioux zuf lur|ko³⁵ jiɛ²¹ niɛ⁵⁵ tsɤ⁵⁵ pʰa²¹ liɛ⁵⁵ tɕiou⁵⁵ tsu³⁵ lu²¹|||他刨了两口饭就出去了||38|216|3||||||0..0.1;7..7.1;8..8.2~
 e|ngaf laix anf tianxjioux parlaxparlir laox hxir lier|ŋa³⁵ lai⁵⁵ ã³⁵ tʰiã⁵⁵tɕiou⁵⁵ pʰa²¹la⁵⁵pʰa²¹li²¹ lau⁵⁵ ɣɨ²¹ liɛ²¹|||我今天把我家天井刨刨达达地扫了一下||38|216|3||||||0..0.1;1..1.2;3..6.2;4..8.4;6..13.1~
 e|gof gox tafkux woftux niex yer parlaxparlir cuv jiv liaor|ko³⁵ ko⁵⁵ tʰa³⁵kʰu⁵⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ jiɛ²¹ pʰa²¹la⁵⁵pʰa²¹li²¹ tsʰu⁵³ tɕi⁵³ liau²¹|||他把锅里的饭刨刨达达地盛完了||38|216|3||||||0..0.1;2..2.1;3..3.1;6..6.4;8..12.1~
@@ -1737,9 +1728,9 @@ e|cov partair laxdir woxhax liaox|tsʰo⁵³ pʰa²¹tʰai²¹ la⁵⁵ti²¹ wo
 e|parrairdir mefzer diur|pʰa²¹zai²¹ti²¹ mɤ³⁵tsɤ²¹ tiu²¹|||突然下起雨来了||38|217|3||||||0..0.2;2..5.2~
 e|afnix arbax laf qiex dif liex tixzix parrairdir kuax liaox|a³⁵ni⁵⁵ a²¹pa⁵⁵ la³⁵ tɕʰiɛ⁵⁵ ti³⁵ liɛ⁵⁵ tʰi⁵⁵tsɿ⁵⁵ pʰa²¹zai²¹ti²¹ kʰua⁵⁵ liau⁵⁵|||我父亲病了一场后体质突然垮了||38|217|3||||||1..1.2;6..8.2;7..10.2;8..12.1~
 e|laiv lartief anf dax kouf paif liex|lai⁵³ la²¹tʰiɛ³⁵ ã³⁵ ta⁵⁵ kʰou³⁵ pʰaɪ³⁵ liɛ⁵⁵|||今天晚上我们上哪儿去住呢？||38|217|3||||||0..0.2;2..4.2;4..7.2~
-e|zongxxiaor tux zux ngaf xiaorxiaof tuf paf lax|tsũ⁵⁵ɕiau²¹ tʰu⁵⁵ tsu⁵⁵ ŋa³⁵ ɕiau²¹ɕiau³⁵ tʰu³⁵ pʰa³⁵ la⁵⁵|||读中学的时候，我住在学校里||38|217|3||||||1..0.1;2..4.2;3..7.1;4..10.2;5..12.1;7..9.1~
+e|zongxxiaor tux zux ngaf xiaorxiaof tuf paf lax|tsũ⁵⁵ɕiau²¹ tʰu⁵⁵ tsu⁵⁵ ŋa³⁵ ɕiau²¹ɕiau³⁵ tʰu³⁵ pʰa³⁵ la⁵⁵|||读中学的时候，我住在学校里||38|217|3||||||0..1.2;1..0.1;2..4.2;3..7.1;4..10.2;5..12.1;7..9.1~
 e|luxgax gar niex sir paf liex sofsoxlixlix|lu⁵⁵ka⁵⁵ ka²¹ niɛ⁵⁵ sɿ²¹ pʰa³⁵ liɛ⁵⁵ so³⁵so⁵⁵li⁵⁵li⁵⁵|||骨头上的肉剃得干干净净的||38|217|3||||||0..0.2;3..4.1;6..7.4~
-e|mongflanx longrcunx niex paflixpafnixdiex ber dav wuvtiaof miergor canf|mũ³⁵lã⁵⁵ lũ²¹tsʰuẽ⁵⁵ niɛ⁵⁵ pʰa³⁵li⁵⁵pʰa³⁵ni⁵⁵tiɛ⁵⁵ pɤ²¹ ta⁵³ wu⁵³tʰiau³⁵ miɛ²¹ko²¹ tsʰã³⁵|||现在农村的妇里妇女伙也在一起跳舞，唱山歌||38|217|3||||||5..12.2;6..14.2;8..17.1~
+e|mongflanx longrcunx niex paflixpafnixdiex ber dav wuvtiaof miergor canf|mũ³⁵lã⁵⁵ lũ²¹tsʰuẽ⁵⁵ niɛ⁵⁵ pʰa³⁵li⁵⁵pʰa³⁵ni⁵⁵tiɛ⁵⁵ pɤ²¹ ta⁵³ wu⁵³tʰiau³⁵ miɛ²¹ko²¹ tsʰã³⁵|||现在农村的妇里妇女伙也在一起跳舞，唱山歌||38|217|3||||||1..2.2;5..12.2;6..14.2;8..17.1~
 e|sirtier paf jiv liaor, sixlix sex dox hux|sɿ²¹tʰiɛ²¹ pʰa³⁵ tɕi⁵³ liau²¹, sɿ⁵⁵li⁵⁵ sɤ⁵⁵ to⁵⁵ xu⁵⁵|||田耙好了，可以栽秧了||38|217|3||||||0..0.1;1..1.1;5..7.1;6.2.5.2~
 e|jiermur pair|tɕiɛ²¹mu²¹ pʰai²¹|||排节目||38|217|3||||||
 e|kuair yif pair|kʰuai²¹ ji³⁵ pʰai²¹|||一排椅子||38|217|3||||||1..0.1;2..1.1~
@@ -1785,7 +1776,7 @@ e|qiexlier martanr panx box gaf dox|tɕʰiɛ⁵⁵liɛ²¹ ma²¹tʰã²¹ pʰã
 e|sirtixkex paxguxmianfhur dianf panx|sɿ²¹tʰi⁵⁵kʰɤ⁵⁵ pʰa⁵⁵ku⁵⁵miã³⁵xu²¹ tiã³⁵ pʰã⁵⁵|||肉块蘸点儿辣椒酱||38|220|3||||||
 e|gaif xix zivnirgar sir, gaf liex panxtanxpanxtanx|kai³⁵ ɕi⁵⁵ tsɿ⁵³ni²¹ka²¹ sɿ²¹, ka³⁵ liɛ⁵⁵ pʰã⁵⁵tʰã⁵⁵pʰã⁵⁵tʰã⁵⁵|||这兴许是母猪肉，吃起来邦硬邦硬的||38|220|3||||||0..0.1;2..4.2;3..6.1;4..8.1~
 e|mefzer liex laxminr panxtanxpanxtanx liaox, tongf tiux|mɤ³⁵tsɤ²¹ liɛ⁵⁵ la⁵⁵mĩ²¹ pʰã⁵⁵tʰã⁵⁵pʰã⁵⁵tʰã⁵⁵ liau⁵⁵, tʰũ³⁵ tʰiu⁵⁵|||下雨后，门邦紧邦紧的，已打不开了||38|220|3||||||0..0.2;2..4.1;5..14.1~
-e|ngaf cixtux anf befbex panr nier xif|ŋa³⁵ tsʰɿ⁵⁵tʰu⁵⁵ ã³⁵ pɤ³⁵pɤ⁵⁵ pʰã²¹ niɛ²¹ ɕi³⁵|||我读书是我伯伯盘的||38|220|3||||||0..0.1;1..1.2;4..7.1~
+e|ngaf cixtux anf befbex panr nier xif|ŋa³⁵ tsʰɿ⁵⁵tʰu⁵⁵ ã³⁵ pɤ³⁵pɤ⁵⁵ pʰã²¹ niɛ²¹ ɕi³⁵|||我读书是我伯伯盘的||38|220|3||||||0..0.1;1..1.2;3..5.2;4..7.1~
 e|anf karbur sef zux anf diex panr xir|ã³⁵ kʰa²¹pu²¹ sɤ³⁵ tsu⁵⁵ ã³⁵ tiɛ⁵⁵ pʰã²¹ ɕi²¹|||我外婆去世时是我家盘的||38|220|3||||||1..1.2;6..9.1~
 e|korhar cenr lir cov pix liaox, yer panrjif lur|kʰo²¹xa²¹ tsʰẽ²¹ li²¹ tsʰo⁵³ pʰi⁵⁵ liau⁵⁵, jiɛ²¹ pʰã²¹tɕi³⁵ lu²¹|||阔下在城里买了房子，东西全盘走了||38|220|3||||||0..0.2;1.2.3.2;3..7.2;4..5.1;6..10.2~
 e|laoxgaxdiex lir anf sifcuanx liex panr dir xif|lau⁵⁵ka⁵⁵tiɛ⁵⁵ li²¹ ã³⁵ sɿ³⁵tsʰuã⁵⁵ liɛ⁵⁵ pʰã²¹ ti²¹ ɕi³⁵|||老人们说我们是从四川盘过来的||38|220|3||||||0..0.2;1..3.1;2..4.2;5..10.1~
@@ -1817,7 +1808,7 @@ e|nif safqixbianxzix tax cor, safqix peix bor bavcaf niex|ni³⁵ sa³⁵tɕʰi�
 e|ngaf afdax peir bor sixbax piix|ŋa³⁵ a³⁵ta⁵⁵ pʰei²¹ po²¹ sɿ⁵⁵pa⁵⁵ pʰiɪ⁵⁵|||我陪姐姐买衣服去||38|222|3||||||0..0.1;1..2.2;4..5.2~
 e|nif ngax cixpeix peivlax peix tox liaox|ni³⁵ ŋa⁵⁵ tsʰɿ⁵⁵pʰei⁵⁵ pʰei⁵³la⁵⁵ pʰei⁵⁵ tʰo⁵⁵ liau⁵⁵|||你给我少还了一本书||38|222|3||||||0..0.1;1..2.1;4..3.1;5..4.1~
 e|yer peiv dianf gaf, haxcex axrix dianf gaf|jiɛ²¹ pʰei⁵³ tiã³⁵ ka³⁵, xa⁵⁵tsʰɤ⁵⁵ a⁵⁵zɿ⁵⁵ tiã³⁵ ka³⁵|||少吃点儿饭，多吃点儿菜||38|222|3||||||1..0.1;3..7.1;4..10.1;5..6.1~
-e|peiv nif qivmor aix sar lax yer riix|pʰei⁵³ ni³⁵ tɕʰi⁵³mo²¹ ai⁵⁵ sa²¹ la⁵⁵ jiɛ²¹ zɿɪ⁵⁵|||呸！你怎么去做那种事情！||38|222|3||||||1..2.1;2..3.2;3..7.1;4..9.2~
+e|peiv nif qivmor aix sar lax yer riix|pʰei⁵³ ni³⁵ tɕʰi⁵³mo²¹ ai⁵⁵ sa²¹ la⁵⁵ jiɛ²¹ zɿɪ⁵⁵|||呸！你怎么去做那种事情！||38|222|3||||||1..2.1;2..3.2;3..7.1;4..9.2;7..6.1~
 e|gaif bovlir laiv jinvdor peivqiorhar, xinx nianr liaor|kai³⁵ po⁵³li²¹ lai⁵³ tɕĩ⁵³to²¹ pʰei⁵³tɕʰio²¹xa²¹, ɕĩ⁵⁵ niã²¹ liau²¹|||这孩子今天老是打呸秋，兴许着凉了||38|222|3||||||0..0.1;1..1.2;2..3.2;4..7.3;5..11.2~
 e|yaof dianf peif|jiau³⁵ tiã³⁵ pʰei³⁵|||配点儿药||38|222|3||||||0..3.1~
 e|kaxpeix tax tongvmongr peif mor caf box piex dox|kʰa⁵⁵pʰei⁵⁵ tʰa⁵⁵ tʰũ⁵³mũ²¹ pʰei³⁵ mo²¹ tsʰa³⁵ po⁵⁵ pʰiɛ⁵⁵ to⁵⁵|||织花要先把线配好||38|222|3||||||0..1.1;2..5.1;5..7.1;7..3.1~
@@ -1877,12 +1868,12 @@ e|gof bianx sar lir bianx lofbux horlier gev arbax piaov|ko³⁵ piã⁵⁵ sa²
 e|cex piaof|tsʰɤ⁵⁵ pʰiau³⁵|||车票||38|225|3||||||
 e|cunxzanv xianv zur gof wuv sir piaof tir liaor|tsʰuẽ⁵⁵tsã⁵³ ɕiã⁵³ tsu²¹ ko³⁵ wu⁵³ sɿ²¹ pʰiau³⁵ tʰi²¹ liau²¹|||选村长时他得了50票||38|225|3||||||0..1.2;1..0.1;3..4.1;6..9.1;7..5.1;8..6.1~
 e|piaofyiv raf liex, hongxbax dox kaxbiex jir liaor|pʰiau³⁵ji⁵³ za³⁵ liɛ⁵⁵, xũ⁵⁵pa⁵⁵ to⁵⁵ kʰa⁵⁵piɛ⁵⁵ tɕi²¹ liau²¹|||漂雨溅得厉害，壁板全湿了||38|225|3||||||5..10.1~
-e|cov pianxliex pianx, refsux lier xinx woxhaix|tsʰo⁵³ pʰiã⁵⁵liɛ⁵⁵ pʰiã⁵⁵, zɤ³⁵su⁵⁵ liɛ²¹ ɕĩ⁵⁵ wo⁵⁵xai⁵⁵|||房子偏得厉害，刮风了兴许会倒||38|225|3||||||0..0.2;3..8.1;5..10.2~
-e|gaif cov mer ongr bor caf, jiouf lanrcanr dianf pianx liaox|kai³⁵ tsʰo⁵³ mɤ²¹ wũ²¹ po²¹ tsʰa³⁵, tɕiou³⁵ lã²¹tsʰã²¹ tiã³⁵ pʰiã⁵⁵ liau⁵⁵|||这房子呢好住，就是地方偏了点儿||38|225|3||||||0..0.1;1..1.2;5..4.1;7..9.2~
-e|koxbax buxjief laxbir bor dianf pianx|kʰo⁵⁵pa⁵⁵ pu⁵⁵tɕiɛ³⁵ la⁵⁵pi²¹ po²¹ tiã³⁵ pʰiã⁵⁵|||头往右边偏一点儿||38|225|3||||||0..0.1;4..5.2~
-e|nif huaxxix nier xif gof pianx nix bor sif|ni³⁵ xua⁵⁵ɕi⁵⁵ niɛ²¹ ɕi³⁵ ko³⁵ pʰiã⁵⁵ ni⁵⁵ po²¹ sɿ³⁵|||你喜欢的他偏不给你送||38|225|3||||||0..0.1;4..4.1;6..8.1;8..9.1~
+e|cov pianxliex pianx, refsux lier xinx woxhaix|tsʰo⁵³ pʰiã⁵⁵liɛ⁵⁵ pʰiã⁵⁵, zɤ³⁵su⁵⁵ liɛ²¹ ɕĩ⁵⁵ wo⁵⁵xai⁵⁵|||房子偏得厉害，刮风了兴许会倒||38|225|3||||||0..0.2;2..2.1;3..8.1;5..10.2~
+e|gaif cov mer ongr bor caf, jiouf lanrcanr dianf pianx liaox|kai³⁵ tsʰo⁵³ mɤ²¹ wũ²¹ po²¹ tsʰa³⁵, tɕiou³⁵ lã²¹tsʰã²¹ tiã³⁵ pʰiã⁵⁵ liau⁵⁵|||这房子呢好住，就是地方偏了点儿||38|225|3||||||0..0.1;1..1.2;5..4.1;7..9.2;9..11.1~
+e|koxbax buxjief laxbir bor dianf pianx|kʰo⁵⁵pa⁵⁵ pu⁵⁵tɕiɛ³⁵ la⁵⁵pi²¹ po²¹ tiã³⁵ pʰiã⁵⁵|||头往右边偏一点儿||38|225|3||||||0..0.1;4..5.2;5..4.1~
+e|nif huaxxix nier xif gof pianx nix bor sif|ni³⁵ xua⁵⁵ɕi⁵⁵ niɛ²¹ ɕi³⁵ ko³⁵ pʰiã⁵⁵ ni⁵⁵ po²¹ sɿ³⁵|||你喜欢的他偏不给你送||38|225|3||||||0..0.1;4..4.1;5..5.1;6..8.1;8..9.1~
 e|ngaf gox dor tax hxiif, gof pianx hxiif|ŋa³⁵ ko⁵⁵ to²¹ tʰa⁵⁵ ɣɨɪ³⁵, ko³⁵ pʰiã⁵⁵ ɣɨɪ³⁵|||我要他别去，他偏要去||38|225|3||||||0..0.1;1..2.1;2..1.1;3..3.1;5..6.1~
-e|pongrnir ngaf nix gav qier nix liex pianx nif cuv gaov dar|pʰũ²¹ni²¹ ŋa³⁵ ni⁵⁵ ka⁵³ tɕʰiɛ²¹ ni⁵⁵ liɛ⁵⁵ pʰiã⁵⁵ ni³⁵ tsʰu⁵³ kau⁵³ ta²¹|||昨天我找你几次偏你不在家||38|225|3||||||0..0.2;1..2.1;2..3.1;5..4.1;8..8.1;10..10.1;11..9.1~
+e|pongrnir ngaf nix gav qier nix liex pianx nif cuv gaov dar|pʰũ²¹ni²¹ ŋa³⁵ ni⁵⁵ ka⁵³ tɕʰiɛ²¹ ni⁵⁵ liɛ⁵⁵ pʰiã⁵⁵ ni³⁵ tsʰu⁵³ kau⁵³ ta²¹|||昨天我找你几次偏你不在家||38|225|3||||||0..0.2;1..2.1;2..3.1;5..4.1;7..7.1;8..8.1;10..10.1;11..9.1~
 e|pianxnif sar heflanr, hufnix garbar|pʰiã⁵⁵ni³⁵ sa²¹ xɤ³⁵lã²¹, xu³⁵ni⁵⁵ ka²¹pa²¹|||偏你话这么多，大家都是哑巴？||38|225|3||||||1..2.1;2..3.3;3..7.2;4..11.2~
 e|hufnix enrzouf, pianxgof yex dar nief|xu³⁵ni⁵⁵ ẽ²¹tsɿu³⁵, pʰiã⁵⁵ko³⁵ jiɛ⁵⁵ ta²¹ niɛ³⁵|||大家都来了，偏他还没到||38|225|3||||||0..0.2;1..3.2;3..10.1;4..9.1~
 e|koxbax pianxgaxcar|kʰo⁵⁵pa⁵⁵ pʰiã⁵⁵ka⁵⁵tsʰa²¹|||偏脑壳||38|226|3||||||0..1.2;1..0.1~
@@ -1958,7 +1949,7 @@ e|niefzoxsir cairmof laf dongx puxbox|niɛ³⁵tso⁵⁵sɿ²¹ tsʰai²¹mo³�
 e|mirrar pux|mi²¹za²¹ pʰu⁵⁵|||铺床单||38|230|3||||||0..1.2~
 e|cer guanvzir pux|tsʰɤ²¹ kuã⁵³tsɿ²¹ pʰu⁵⁵|||铺水管||38|230|3||||||0..1.1~
 e|ngaf karzov lav hur nix liex lief gar niex lurbanr laox pux dox|ŋa³⁵ kʰa²¹tso⁵³ la⁵³ xu²¹ ni⁵⁵ liɛ⁵⁵ liɛ³⁵ ka²¹ niɛ⁵⁵ lu²¹pã²¹ lau⁵⁵ pʰu⁵⁵ to⁵⁵|||我要找一个木匠铺一下吊脚楼上的楼板||38|230|3||||||0..0.1;2..3.1;3..4.1;4..2.1;6..12.1;7..13.1;9..15.2~
-e|mef gar meflanxongr pux jix liaox|mɤ³⁵ ka²¹ mɤ³⁵lã⁵⁵wũ²¹ pʰu⁵⁵ tɕi⁵⁵ liau⁵⁵|||天上铺满云了||38|230|3||||||0..0.1;1..1.1~
+e|mef gar meflanxongr pux jix liaox|mɤ³⁵ ka²¹ mɤ³⁵lã⁵⁵wũ²¹ pʰu⁵⁵ tɕi⁵⁵ liau⁵⁵|||天上铺满云了||38|230|3||||||0..0.1;1..1.1;2..4.1~
 e|gev hxif xix kuaif, anf qinrnier puxjiexmor jiex liex dox lovrurlair yir daf|kɤ⁵³ ɣɨ³⁵ ɕi⁵⁵ kʰuai³⁵, ã³⁵ tɕʰĩ²¹niɛ²¹ pʰu⁵⁵tɕiɛ⁵⁵mo²¹ tɕiɛ⁵⁵ liɛ⁵⁵ to⁵⁵ lo⁵³zu²¹lai²¹ ji²¹ ta³⁵|||他们走得快，我们在后面恶赶恶赶地追，人影子都没见到||38|230|3||||||0..0.2;1..2.1;3..4.1;4..6.2;7..14.1;9..21.1;10..18.3;11..23.1;12..22.1~
 e|cov zixgex niex bexliexsix kaxpeix pur liaor|tsʰo⁵³ tsɿ⁵⁵kɤ⁵⁵ niɛ⁵⁵ pɤ⁵⁵liɛ⁵⁵sɿ⁵⁵ kʰa⁵⁵pʰei⁵⁵ pʰu²¹ liau²¹|||屋前的梨树开花了||38|230|3||||||3..3.1;4..6.1~
 e|baoxbuxkaxcax pur|pau⁵⁵pu⁵⁵kʰa⁵⁵tsʰa⁵⁵ pʰu²¹|||捆玉米秆||38|231|3||||||0..1.3;1..0.1~
@@ -1996,8 +1987,8 @@ e|qifbuxlix gav bur jief horlier pongv xief|tɕʰi³⁵pu⁵⁵li⁵⁵ ka⁵³ 
 e|laxsaxdiex lov xiefmaxkar pongv henv|la⁵⁵sa⁵⁵tiɛ⁵⁵ lo⁵³ ɕiɛ³⁵ma⁵⁵kʰa²¹ pʰũ⁵³ xẽ⁵³|||有些人肯捧富人家||38|232|3||||||0..0.3;1..6.1~
 e|laorkanrsenx nianv pongv|lau²¹kʰã²¹sẽ⁵⁵ niã⁵³ pʰũ⁵³|||两捧花生||38|232|3||||||0..2.2;1..0.1~
 e|gaif bovlir gof arniex yir liex jioux gox gar bor pongf lur|kai³⁵ po⁵³li²¹ ko³⁵ a²¹niɛ⁵⁵ ji²¹ liɛ⁵⁵ tɕiou⁵⁵ ko⁵⁵ ka²¹ po²¹ pʰũ³⁵ lu²¹|||那孩子一见母亲就往她身上奔去了||38|233|3||||||1..1.2;3..5.2;4..4.1;11..13.2~
-e|aixliexgaif bovlir luxgax taif davzer, huanf lov gar pongfpongxjixjix gaov boif|ai⁵⁵liɛ⁵⁵kai³⁵ po⁵³li²¹ lu⁵⁵ka⁵⁵ tʰai³⁵ ta⁵³tsɤ²¹, xuã³⁵ lo⁵³ ka²¹ pʰũ³⁵pʰũ⁵⁵tɕi⁵⁵tɕi⁵⁵ kau⁵³ poɪ³⁵|||这孩子像没有骨头似的，总是要傍傍依依地靠在别人身上||38|233|3||||||1..1.2;2..6.2;3..4.2;4..3.1;5..11.2;6..22.1~
-e|sefnix ongr mer cairmox ongr bor, pongfpongxjixjix tax gaov|sɤ³⁵ni⁵⁵ wũ²¹ mɤ²¹ tsʰai²¹mo⁵⁵ wũ²¹ po²¹, pʰũ³⁵pʰũ⁵⁵tɕi⁵⁵tɕi⁵⁵ tʰa⁵⁵ kau⁵³|||你们坐呢（就）好好坐着，别碰碰挤挤的||38|233|3||||||0..0.2;1..2.1;3..7.2;4..9.1;5..10.1;7..12.1~
+e|aixliexgaif bovlir luxgax taif davzer, huanf lov gar pongfpongxjixjix gaov boif|ai⁵⁵liɛ⁵⁵kai³⁵ po⁵³li²¹ lu⁵⁵ka⁵⁵ tʰai³⁵ ta⁵³tsɤ²¹, xuã³⁵ lo⁵³ ka²¹ pʰũ³⁵pʰũ⁵⁵tɕi⁵⁵tɕi⁵⁵ kau⁵³ poɪ³⁵|||这孩子像没有骨头似的，总是要傍傍依依地靠在别人身上||38|233|3||||||1..1.2;2..6.2;3..4.2;4..3.1;5..11.2;6..22.1;8..14.4~
+e|sefnix ongr mer cairmox ongr bor, pongfpongxjixjix tax gaov|sɤ³⁵ni⁵⁵ wũ²¹ mɤ²¹ tsʰai²¹mo⁵⁵ wũ²¹ po²¹, pʰũ³⁵pʰũ⁵⁵tɕi⁵⁵tɕi⁵⁵ tʰa⁵⁵ kau⁵³|||你们坐呢（就）好好坐着，别碰碰挤挤的||38|233|3||||||0..0.2;1..2.1;3..7.2;4..9.1;5..10.1;6..13.4;7..12.1~
 e|laf pex|la³⁵ pʰɤ⁵⁵|||一夜||38|233|3||||||0..0.1;1..1.1~
 e|ngaf niex pex lofbuxqixqir bor daof|ŋa³⁵ niɛ⁵⁵ pʰɤ⁵⁵ lo³⁵pu⁵⁵tɕʰi⁵⁵tɕʰi²¹ po²¹ tau³⁵|||我已两夜没合眼了||38|233|3||||||0..0.1~
 e|lifbux lax pex|li³⁵pu⁵⁵ la⁵⁵ pʰɤ⁵⁵|||一线谷穗||38|233|3||||||
@@ -2018,7 +2009,7 @@ e|gaif bovlir sirtief gar per bor niefbiex liaox|kai³⁵ po⁵³li²¹ sɿ²¹t
 e|meftaixboxqiour perborqiour biev kuaifdanx niex|mɤ³⁵tʰai⁵⁵po⁵⁵tɕʰiou²¹ pʰɤ²¹po²¹tɕʰiou²¹ piɛ⁵³ kʰuai³⁵tã⁵⁵ niɛ⁵⁵|||趴起泅比仰泳快得多||38|234|3||||||3..6.1~
 e|anf rarnirgar bifbix per lar|ã³⁵ za²¹ni²¹ka²¹ pi³⁵pi⁵⁵ pʰɤ²¹ la²¹|||我家的母鸡正在抱小鸡||38|234|3||||||1..3.2;4..5.2~
 e|cer pev liaox, savmiv zax dox hux|tsʰɤ²¹ pʰɤ⁵³ liau⁵⁵, sa⁵³mi⁵³ tsa⁵⁵ to⁵⁵ xu⁵⁵|||水开了，可以泡糖馓了||38|234|3||||||0..0.1;5.2.4.2~
-e|buvcor enrzif, cer dianf pev|pu⁵³tsʰo²¹ ẽ²¹tsɿ³⁵, tsʰɤ²¹ tiã³⁵ pʰɤ⁵³|||客人来了，开点儿水||38|234|3||||||0..0.2;2..8.1~
+e|buvcor enrzif, cer dianf pev|pu⁵³tsʰo²¹ ẽ²¹tsɿ³⁵, tsʰɤ²¹ tiã³⁵ pʰɤ⁵³|||客人来了，开点儿水||38|234|3||||||0..0.2;2..8.1;4..5.1~
 e|nif kar jiax taxdour, cer pexliexpexliex|ni³⁵ kʰa²¹ tɕia⁵⁵ tʰa⁵⁵tou²¹, tsʰɤ²¹ pʰɤ⁵⁵liɛ⁵⁵pʰɤ⁵⁵liɛ⁵⁵|||你不要加柴火了，水滚开滚开的了||38|234|3||||||0..0.1;1..4.2;2..3.1;4..8.1;5..9.4~
 e|gaif sersif pexsixpexsix, jief gir xif zaoxhux box dox|kai³⁵ sɤ²¹sɿ³⁵ pʰɤ⁵⁵sɿ⁵⁵pʰɤ⁵⁵sɿ⁵⁵, tɕiɛ³⁵ kɨ²¹ ɕi³⁵ tsau⁵⁵xu⁵⁵ po⁵⁵ to⁵⁵|||这油滚巴滚巴的，要小心烫手||38|234|3||||||0..0.1;1..1.1;2..2.4;8..8.1~
 e|sef wuf anx niex qifbux gaf liaox, pef dox|sɤ³⁵ wu³⁵ ã⁵⁵ niɛ⁵⁵ tɕʰi³⁵pu⁵⁵ ka³⁵ liau⁵⁵, pʰɤ³⁵ to⁵⁵|||你家的牛吃了我家的黄豆，要赔||38|234|3||||||1..3.1;4..9.2;5..4.1;6..5.1;7..13.1;8..12.1~
@@ -2060,11 +2051,11 @@ e|gof yaof dianf gaf liex sartaof, sef tax cofjix|ko³⁵ jiau³⁵ tiã³⁵ ka
 e|nif seftaxpar lier zafqix tax rix, gaif sar nix jiaor sartaif|ni³⁵ sɤ³⁵tʰa⁵⁵pʰa²¹ liɛ²¹ tsa³⁵tɕʰi⁵⁵ tʰa⁵⁵ zɿ⁵⁵, kai³⁵ sa²¹ ni⁵⁵ tɕiau²¹ sa²¹tʰai³⁵|||你在旁边别多嘴，这事跟你没关系||38|237|3||||||0..0.1;1..2.2;4..4.1;6..8.1;7..9.1;8..11.1;10..12.3~
 e|gof ngax hanf lir ngaf gox dax sarqinx|ko³⁵ ŋa⁵⁵ xã³⁵ li²¹ ŋa³⁵ ko⁵⁵ ta⁵⁵ sa²¹tɕʰĩɪ⁵⁵|||她这么说我？我要跟她去清话||38|237|3||||||1..4.1;2..1.2;3..3.1;4..6.1~
 e|gaif yerlurzor laovbanvnianrzir sarzav nier xir, laovbanv loxzux livlor dox dax|kai³⁵ jiɛ²¹lu²¹tso²¹ lau⁵³pã⁵³niã²¹tsɿ²¹ sa²¹tsa⁵³ niɛ²¹ ɕi²¹, lau⁵³pã⁵³ lo⁵⁵tsu⁵⁵ li⁵³lo²¹ to⁵⁵ ta⁵⁵|||这商店是老板娘管事的，老板从来都不过问||38|237|3||||||0..0.1;1..1.2;3..7.2;7..13.2;8..17.2;9..15.1~
-e|anf cuv anf arbav sarzav, nif ngax sevlir zoryongr taif|ã³⁵ tsʰu⁵³ ã³⁵ a²¹pa⁵³ sa²¹tsa⁵³, ni³⁵ ŋa⁵⁵ sɤ⁵³li²¹ tso²¹jiũ²¹ tʰai³⁵|||我家是我爸做主，你问我没有用||38|237|3||||||4..5.2;5..8.1;6..10.1;9..11.2~
+e|anf cuv anf arbav sarzav, nif ngax sevlir zoryongr taif|ã³⁵ tsʰu⁵³ ã³⁵ a²¹pa⁵³ sa²¹tsa⁵³, ni³⁵ ŋa⁵⁵ sɤ⁵³li²¹ tso²¹jiũ²¹ tʰai³⁵|||我家是我爸做主，你问我没有用||38|237|3||||||4..5.2;5..8.1;6..10.1;8..13.1;9..11.2~
 e|anf loxyoux anf arbav dier sarzav|ã³⁵ lo⁵⁵jiou⁵⁵ ã³⁵ a²¹pa⁵³ tiɛ²¹ sa²¹tsa⁵³|||我们寨上是我父亲掌权||38|237|3||||||0..0.2;1..2.2;3..6.2;5..8.2~
 e|ngaf turgar parqief lur, gof ngax sarzaov dar nief|ŋa³⁵ tʰu²¹ka²¹ pʰa²¹tɕʰiɛ³⁵ lu²¹, ko³⁵ ŋa⁵⁵ sa²¹tsau⁵³ ta²¹ niɛ³⁵|||我已派媒人去了，她还没给我回话||38|237|3||||||0..0.1;1..3.2;2..2.1;3..5.2;5..12.1;6..13.2;7..10.1~
 e|gev cuv sarzuf liaox, gev cexzix huanx liaox|kɤ⁵³ tsʰu⁵³ sa²¹tsu³⁵ liau⁵⁵, kɤ⁵³ tsʰɤ⁵⁵tsɿ⁵⁵ xuã⁵⁵ liau⁵⁵|||他家出事了，他们的车子翻了||38|237|3||||||2..2.2;3..4.1;4..6.2;5..9.2~
-e|gof sarwox tix, nif gox sarzongfhuax dox laf zex lir tif|ko³⁵ sa²¹wo⁵⁵ tʰi⁵⁵, ni³⁵ ko⁵⁵ sa²¹tsũ³⁵xua⁵⁵ to⁵⁵ la³⁵ tsɤ⁵⁵ li²¹ tʰi³⁵|||她不能背话，你对她一句重话都不能说||38|238|3||||||2..1.2;3..6.1;6..13.1;7..9.1;8..10.1;9..16.1~
+e|gof sarwox tix, nif gox sarzongfhuax dox laf zex lir tif|ko³⁵ sa²¹wo⁵⁵ tʰi⁵⁵, ni³⁵ ko⁵⁵ sa²¹tsũ³⁵xua⁵⁵ to⁵⁵ la³⁵ tsɤ⁵⁵ li²¹ tʰi³⁵|||她不能背话，你对她一句重话都不能说||38|238|3||||||2..1.2;3..6.1;5..11.2;6..13.1;7..9.1;8..10.1;9..16.1~
 e|gof suanv bor lar nief, sar manv havtaif|ko³⁵ suã⁵³ po²¹ la²¹ niɛ³⁵, sa²¹ mã⁵³ xa⁵³tʰai³⁵|||他还小，不太晓得事||38|238|3||||||0..0.1;1..2.1;5..8.1~
 e|gaif bovlir laorguxliex lax sextongx dianf tafcix jiouf sarhaovrour|kai³⁵ po⁵³li²¹ lau²¹ku⁵⁵liɛ⁵⁵ la⁵⁵ sɤ⁵⁵tʰũ⁵⁵ tiã³⁵ tʰa³⁵tsʰɿ⁵⁵ tɕiou³⁵ sa²¹xau⁵³zɿu²¹|||这孩子才一岁多点儿，就已晓得事了||38|238|3||||||0..0.1;1..1.2;4..5.1;6..6.1~
 e|gaif bovlir sarrurcaf liex sarrurcaf, cixtux henx|kai³⁵ po⁵³li²¹ sa²¹zu²¹tsʰa³⁵ liɛ⁵⁵ sa²¹zu²¹tsʰa³⁵, tsʰɿ⁵⁵tʰu⁵⁵ xẽ⁵⁵|||这孩子非常听话，肯读书||38|238|3||||||0..0.1;1..1.2;4..5.2;5..9.2;6..8.1~
@@ -2078,7 +2069,7 @@ e|muflanx sav dar, sufsux zif liex mor savlar niex|mu³⁵lã⁵⁵ sa⁵³ ta²
 e|nif jief qivmor hanf sav|ni³⁵ tɕiɛ³⁵ tɕʰi⁵³mo²¹ xã³⁵ sa⁵³|||你手怎么这么冷？||38|238|3||||||0..0.1;1..1.1;2..2.2;3..4.2;4..6.1~
 e|mefzer guf gar yex liex saxqixsaxgaix|mɤ³⁵tsɤ²¹ ku³⁵ ka²¹ jiɛ⁵⁵ liɛ⁵⁵ sa⁵⁵tɕʰi⁵⁵sa⁵⁵kai⁵⁵|||雨落在脸上冷丝丝的||38|238|3||||||0..0.1;1..3.1;2..4.1;5..5.3~
 e|rov hxir zuf cer sav pier dor|zo⁵³ ɣɨ²¹ tsu³⁵ tsʰɤ²¹ sa⁵³ pʰiɛ²¹ to²¹|||扫地时要先洒水||38|239|3||||||3..6.1;4..5.1;6..3.1~
-e|mief bex liex wovtar laox sav bor|miɛ³⁵ pɤ⁵⁵ liɛ⁵⁵ wo⁵³tʰa²¹ lau⁵⁵ sa⁵³ po²¹|||把棉絮搬到外面晒一下||38|239|3||||||0..1.2;3..5.2~
+e|mief bex liex wovtar laox sav bor|miɛ³⁵ pɤ⁵⁵ liɛ⁵⁵ wo⁵³tʰa²¹ lau⁵⁵ sa⁵³ po²¹|||把棉絮搬到外面晒一下||38|239|3||||||0..1.2;1..3.1;3..5.2~
 e|sifpongx hxextax liaor liex lief gar sav bor|sɿ³⁵pʰũ⁵⁵ ɣɤ⁵⁵tʰa⁵⁵ liau²¹ liɛ⁵⁵ liɛ³⁵ ka²¹ sa⁵³ po²¹|||把青菜叶焯了晒到吊脚楼上||38|239|3||||||1..2.2;4..10.1;5..11.1~
 e|gaif gaxniex hurpar woftuf cer civ dar bex suanv dar, sarpox haovjiaxhox|kai³⁵ ka⁵⁵niɛ⁵⁵ xu²¹pʰa²¹ wo³⁵tʰu³⁵ tsʰɤ²¹ tsʰɿ⁵³ ta²¹ pɤ⁵⁵ suã⁵³ ta²¹, sa²¹pʰo⁵⁵ xau⁵³tɕia⁵⁵xo⁵⁵|||这阵子河里的水不大也不小，放排正合适||38|239|3||||||0..0.1;2..3.1;4..6.1;5..8.1;7..9.1;8..11.1;10..13.2~
 e|anf yer gaf mor safgov liaox mor gof enrzir larnief|ã³⁵ jiɛ²¹ ka³⁵ mo²¹ sa³⁵ko⁵³ liau⁵⁵ mo²¹ ko³⁵ ẽ²¹tsɿ²¹ la²¹niɛ³⁵|||我们饭吃煞果了她才来||38|239|3||||||0..0.2;2..3.1;4..4.2~
@@ -2091,7 +2082,7 @@ e|cer safgeix|tsʰɤ²¹ sa³⁵kei⁵⁵|||热水||38|239|3||||||0..1.1;1..0.1~
 e|yer haxcex safgeix box lax niex, lov taxdor|jiɛ²¹ xa⁵⁵tsʰɤ⁵⁵ sa³⁵kei⁵⁵ po⁵⁵ la⁵⁵ niɛ⁵⁵, lo⁵³ tʰa⁵⁵to²¹|||饭菜还热着呢，不要热||38|239|3||||||1..1.1;2..3.1;5..2.1;7..7.2~
 e|savzuf cer safgeixliexliex laf zex hur niexkaxcax wox|sa⁵³tsu³⁵ tsʰɤ²¹ sa³⁵kei⁵⁵liɛ⁵⁵liɛ⁵⁵ la³⁵ tsɤ⁵⁵ xu²¹ niɛ⁵⁵kʰa⁵⁵tsʰa⁵⁵ wo⁵⁵|||冬天喝一口热乎乎的水舒服啊！||38|239|3||||||0..0.2;1..9.1;2..5.3;3..3.1;4..4.1;6..10.2~
 e|gaif kaxbiexliex aixdox safgeixsaflaix box lax niex, gaif xir|kai³⁵ kʰa⁵⁵piɛ⁵⁵liɛ⁵⁵ ai⁵⁵to⁵⁵ sa³⁵kei⁵⁵sa³⁵lai⁵⁵ po⁵⁵ la⁵⁵ niɛ⁵⁵, kaɪ³⁵ ɕi²¹|||这稀饭还是热热和和的，可以吃||38|239|3||||||0..0.1;1..1.2;2..3.1;3..5.4;8..11.2~
-e|tafkux durzar laf dongx jiex liex, manxmanx safgeixdongxdongx|tʰa³⁵kʰu⁵⁵ tu²¹tsa²¹ la³⁵ tũ⁵⁵ tɕiɛ⁵⁵ liɛ⁵⁵, mã⁵⁵mã⁵⁵ sa³⁵kei⁵⁵tũ⁵⁵tũ⁵⁵|||一揭锅盖，饭热气腾腾的||38|239|3||||||0..2.1;2..0.1;6..5.1~
+e|tafkux durzar laf dongx jiex liex, manxmanx safgeixdongxdongx|tʰa³⁵kʰu⁵⁵ tu²¹tsa²¹ la³⁵ tũ⁵⁵ tɕiɛ⁵⁵ liɛ⁵⁵, mã⁵⁵mã⁵⁵ sa³⁵kei⁵⁵tũ⁵⁵tũ⁵⁵|||一揭锅盖，饭热气腾腾的||38|239|3||||||0..2.1;2..0.1;6..5.1;7..6.4~
 e|gaif cer safgeixhuvhuv, nif qivmor huif liex|kai³⁵ tsʰɤ²¹ sa³⁵kei⁵⁵xu⁵³xu⁵³, ni³⁵ tɕʰi⁵³mo²¹ xuɪ³⁵ liɛ⁵⁵|||这水𤆄乎乎的，你怎么喝呢？||38|240|3||||||0..0.1;1..1.1;3..8.1;4..9.2;5..11.1~
 e|gaif tortor saflox, xivlar xivlar|kai³⁵ tʰo²¹tʰo²¹ sa³⁵lo⁵⁵, ɕi⁵³la²¹ ɕi⁵³la²¹|||这菜刀上劲，非常快||38|240|3||||||0..0.1;1..1.2~
 e|nif gaif zuvyir laox saflox, anxzaix|ni³⁵ kai³⁵ tsu⁵³ji²¹ lau⁵⁵ sa³⁵lo⁵⁵, ã⁵⁵tsai⁵⁵|||你这个主意上劲，多谢||38|240|3||||||0..0.1;1..1.2;2..3.2~
@@ -2121,7 +2112,7 @@ e|ger sanxmuxzaix dianfyinv laf qiex baiv xir|kɤ²¹ sã⁵⁵mu⁵⁵tsai⁵�
 e|gof ref manv hur daf, sanxmuxzaix afgov xief qianf hur|ko³⁵ zɤ³⁵ mã⁵³ xu²¹ ta³⁵, sã⁵⁵mu⁵⁵tsai⁵⁵ a³⁵ko⁵³ ɕiɛ³⁵ tɕʰiã³⁵ xu²¹|||他不怎么喝酒，三不子有伴喝一点儿||38|242|3||||||0..0.1;1..5.1;6..11.1;8..13.2;9..12.1~
 e|gaif bovlir caxhox, lovcixbax dav ber sanxbuxqianx|kai³⁵ po⁵³li²¹ tsʰa⁵⁵xo⁵⁵, lo⁵³tsʰɿ⁵⁵pa⁵⁵ ta⁵³ pɤ²¹ sã⁵⁵pu⁵⁵tɕʰiã⁵⁵|||这孩子不好，对大人也三不像||38|242|3||||||0..0.1;1..1.2;3..7.2~
 e|ngaf cenrsif tiefbax woftux yex liaox sanxsixhar dor tartiuf|ŋa³⁵ tsʰẽ²¹sɿ³⁵ tʰiɛ³⁵pa⁵⁵ wo³⁵tʰu⁵⁵ jiɛ⁵⁵ liau⁵⁵ sã⁵⁵sɿ⁵⁵xa²¹ to²¹ tʰa²¹tʰiu³⁵|||我到了大城市里（就）打不了山势了||38|243|3||||||0..0.1;1..4.2;2..3.1;3..6.1;4..1.1;5..2.1~
-e|lov nier lorsongr jinv sanx caxhox|lo⁵³ niɛ²¹ lo²¹sũ²¹ tɕĩ⁵³ sã⁵⁵ tsʰa⁵⁵xo⁵⁵|||老是煽埋怨的话不好||38|243|3||||||
+e|lov nier lorsongr jinv sanx caxhox|lo⁵³ niɛ²¹ lo²¹sũ²¹ tɕĩ⁵³ sã⁵⁵ tsʰa⁵⁵xo⁵⁵|||老是煽埋怨的话不好||38|243|3||||||2..3.2~
 e|haxcex sanf|xa⁵⁵tsʰɤ⁵⁵ sã³⁵|||上菜||38|243|3||||||0..1.1~
 e|ref sanf|zɤ³⁵ sã³⁵|||上酒||38|243|3||||||0..1.1~
 e|buvcor enrzouf yanx sanf dox|pu⁵³tsʰo²¹ ẽ²¹tsɿu³⁵ jiã⁵⁵ sã³⁵ to⁵⁵|||客人来了要上烟||38|243|3||||||0..0.2;1..2.2;2..6.1;4..4.1~
@@ -2173,7 +2164,7 @@ e|gof ngax bor niev nianxdir lar, bax liex gof sixsix six liaox|ko³⁵ ŋa⁵�
 e|laor zuf diux, soxpex raixraix liex six liaox|lau²¹ tsu³⁵ tiu⁵⁵, so⁵⁵pʰɤ⁵⁵ zai⁵⁵zai⁵⁵ liɛ⁵⁵ sɿ⁵⁵ liau⁵⁵|||太阳出来了，雾慢慢地散了||38|247|3||||||0..0.2;1..2.1;2..3.2;4..7.3~
 e|muflanx savzuf jiefrixmav sixgaxmixlax taif|mu³⁵lã⁵⁵ sa⁵³tsu³⁵ tɕiɛ³⁵zɿ⁵⁵ma⁵³ sɿ⁵⁵ka⁵⁵mi⁵⁵la⁵⁵ tʰai³⁵|||现在冬天，农民没有事里事情||38|247|3||||||0..0.2;1..2.2;3..9.4;4..7.2~
 e|lifbuxaxpex sixkex|li³⁵pu⁵⁵a⁵⁵pʰɤ⁵⁵ sɿ⁵⁵kʰɤ⁵⁵|||捡稻穗||38|247|3||||||1..0.1~
-e|anf dax laofzix karkux tongrburlix sixkeix|ã³⁵ ta⁵⁵ lau³⁵tsɿ⁵⁵ kʰa²¹kʰu⁵⁵ tʰũ²¹pu²¹li⁵⁵ sɿ⁵⁵kʰɤɪ⁵⁵|||我们明天一起去山里捡桐子||38|247|3||||||0..0.2;1..4.2;2..2.2;3..7.2~
+e|anf dax laofzix karkux tongrburlix sixkeix|ã³⁵ ta⁵⁵ lau³⁵tsɿ⁵⁵ kʰa²¹kʰu⁵⁵ tʰũ²¹pu²¹li⁵⁵ sɿ⁵⁵kʰɤɪ⁵⁵|||我们明天一起去山里捡桐子||38|247|3||||||0..0.2;1..4.2;2..2.2;3..7.2;4..10.2~
 e|niefzox gar sixlanxdenx hanf yifdiex dax|niɛ³⁵tso⁵⁵ ka²¹ sɿ⁵⁵lã⁵⁵tẽ⁵⁵ xã³⁵ ji³⁵tiɛ⁵⁵ ta⁵⁵|||在床上钉铺盖不那么容易||38|247|3||||||0..1.1;3..7.2;4..9.2~
 e|bovlir sixlanxhar henr, ngaf laryaof zuf liex gav qier bav dor|po⁵³li²¹ sɿ⁵⁵lã⁵⁵xa²¹ xẽ²¹, ŋa³⁵ la²¹jiau³⁵ tsu³⁵ liɛ⁵⁵ ka⁵³ tɕʰiɛ²¹ pa⁵³ to²¹|||孩子肯打铺盖，我晚上要起来看几次||38|247|3||||||0..0.2;3..7.1;4..8.2;5..11.1;6..12.1;9..13.1;10..10.1~
 e|gaif binxguanv civ, ngaf sixlixmufliex ngaf niex huanrganx nix dox tartiuf|kai³⁵ pĩ⁵⁵kuã⁵³ tsʰɿ⁵³, ŋa³⁵ sɿ⁵⁵li⁵⁵mu³⁵liɛ⁵⁵ ŋa³⁵ niɛ⁵⁵ xuã²¹kã⁵⁵ ni⁵⁵ to⁵⁵ tʰa²¹tʰiu³⁵|||这宾馆大，我转向了，找不到我的房间了||38|247|3||||||0..0.1;1..1.2;2..3.1;3..5.1;5..13.1;6..14.1;8..10.1~
@@ -2196,8 +2187,8 @@ e|sixsix axzax lier, ngaf sixsix laox luxlox dor|sɿ⁵⁵sɿ⁵⁵ a⁵⁵tsa�
 e|sefmeif sifsixtanvtanv, nif gox enxgex liex sar tir xir dief taxdor|sɤ³⁵mei³⁵ sɿ³⁵sɿ⁵⁵tʰã⁵³tʰã⁵³, ni³⁵ ko⁵⁵ ẽ⁵⁵kɤ⁵⁵ liɛ⁵⁵ sa²¹ tʰi²¹ ɕi²¹ tiɛ³⁵ tʰa⁵⁵to²¹|||舍妹牙齿当当的，你不要想从她那里得到消息||38|249|3||||||1..2.4;2..8.1;4..14.2;6..18.2;7..16.2;9..11.1;10..9.2~
 e|nif laxniexhexhex sixsixwox dox|ni³⁵ la⁵⁵niɛ⁵⁵xɤ⁵⁵xɤ⁵⁵ sɿ⁵⁵sɿ⁵⁵wo⁵⁵ to⁵⁵|||你每天都应该洗牙齿||38|249|3||||||0..0.1;3..3.1~
 e|ngaf cefsix arpif gaf tix, sixsixraiv|ŋa³⁵ tsʰɤ³⁵sɿ⁵⁵ a²¹pʰi³⁵ ka³⁵ tʰi⁵⁵, sɿ⁵⁵sɿ⁵⁵zaɪ⁵³|||我不能吃酸橘子，会牙齿酸||38|249|3||||||0..0.1;1..5.2;2..4.1;3..3.1~
-e|gaif havlier soxtir sixsixkongxtongx, ngaf yir liaor sirrongf|kai³⁵ xa⁵³liɛ²¹ so⁵⁵tʰi²¹ sɿ⁵⁵sɿ⁵⁵kʰũ⁵⁵tʰũ⁵⁵, ŋa³⁵ ji²¹ liau²¹ sɿ²¹zũ³⁵|||这狗身上虱子翻天的，我看了恶心||38|249|3||||||0..0.1;1..1.1;2..2.2;4..10.1~
-e|ngaf sixsix bir liaor, nif ngax sixsix gavdongr bav lor|ŋa³⁵ sɿ⁵⁵sɿ⁵⁵ pi²¹ liau²¹, ni³⁵ ŋa⁵⁵ sɿ⁵⁵sɿ⁵⁵ ka⁵³tũ²¹ pa⁵³ lo²¹|||我生虱子了，你给我看一下虱子吧||38|249|3||||||0..0.1;1..2.2;4..6.1;5..8.1;6..12.2;8..9.1~
+e|gaif havlier soxtir sixsixkongxtongx, ngaf yir liaor sirrongf|kai³⁵ xa⁵³liɛ²¹ so⁵⁵tʰi²¹ sɿ⁵⁵sɿ⁵⁵kʰũ⁵⁵tʰũ⁵⁵, ŋa³⁵ ji²¹ liau²¹ sɿ²¹zũ³⁵|||这狗身上虱子翻天的，我看了恶心||38|249|3||||||0..0.1;1..1.1;2..2.2;3..4.4;4..10.1;7..13.2~
+e|ngaf sixsix bir liaor, nif ngax sixsix gavdongr bav lor|ŋa³⁵ sɿ⁵⁵sɿ⁵⁵ pi²¹ liau²¹, ni³⁵ ŋa⁵⁵ sɿ⁵⁵sɿ⁵⁵ ka⁵³tũ²¹ pa⁵³ lo²¹|||我生虱子了，你给我看一下虱子吧||38|249|3||||||0..0.1;1..2.2;4..6.1;5..8.1;6..12.2;7..10.2;8..9.1~
 e|safpex sixsix|sa³⁵pʰɤ⁵⁵ sɿ⁵⁵sɿ⁵⁵|||哈欠乎乎（形容不停地打哈欠）||38|249|3||||||0.2.0.4~
 e|lifax sixsix|li³⁵a⁵⁵ sɿ⁵⁵sɿ⁵⁵|||饿兮兮（形容很饿的样子）||38|249|3||||||0..0.1;1..1.2~
 e|jivlar sir|tɕi⁵³la²¹ sɿ²¹|||生根||38|250|3||||50,112||
@@ -2225,8 +2216,8 @@ e|zirhxer gav sir|tsɿ²¹ɣɤ²¹ ka⁵³ sɿ²¹|||几升米||38|251|3||||||0.
 e|aof sir wuv|au³⁵ sɿ²¹ wu⁵³|||二十五||38|251|3||||||1..1.1;2..2.1~
 e|dif sir|ti³⁵ sɿ²¹|||第十||38|251|3||||||
 e|lav sir qif baf liv|la⁵³ sɿ²¹ tɕʰi³⁵ pa³⁵ li⁵³|||十七八里路||38|251|3||||||0..4.1~
-e|ngaf lov sir sifkuxtur biarrarbiarrar gaf xix yir liaor sirrongf|ŋa³⁵ lo⁵³ sɿ²¹ sɿ³⁵kʰu⁵⁵tʰu²¹ pia²¹za²¹pia²¹za²¹ ka³⁵ ɕi⁵⁵ ji²¹ liau²¹ sɿ²¹zũ³⁵|||我看见别人吃那肥腻腻的肉就食涌||38|251|3||||||0..0.1;1..4.1;2..11.1;3.2.7.3;5..5.1~
-e|havlier ser tax gongvlongr, havlier ser sirrongf|xa⁵³liɛ²¹ sɤ²¹ tʰa⁵⁵ kũ⁵³lũ²¹, xa⁵³liɛ²¹ sɤ²¹ sɿ²¹zũ³⁵|||别摸狗屎，狗屎食涌||38|251|3||||||0..2.1;4..5.1~
+e|ngaf lov sir sifkuxtur biarrarbiarrar gaf xix yir liaor sirrongf|ŋa³⁵ lo⁵³ sɿ²¹ sɿ³⁵kʰu⁵⁵tʰu²¹ pia²¹za²¹pia²¹za²¹ ka³⁵ ɕi⁵⁵ ji²¹ liau²¹ sɿ²¹zũ³⁵|||我看见别人吃那肥腻腻的肉就食涌||38|251|3||||||0..0.1;1..4.1;2..11.1;3.2.7.3;5..5.1;9..13.2~
+e|havlier ser tax gongvlongr, havlier ser sirrongf|xa⁵³liɛ²¹ sɤ²¹ tʰa⁵⁵ kũ⁵³lũ²¹, xa⁵³liɛ²¹ sɤ²¹ sɿ²¹zũ³⁵|||别摸狗屎，狗屎食涌||38|251|3||||||0..2.1;4..5.1;6..7.2~
 e|nif gaif xinxhanx qievcaf, sirqir laox tuif xix divxir|ni³⁵ kai³⁵ ɕĩ⁵⁵xã⁵⁵ tɕʰiɛ⁵³tsʰa³⁵, sɿ²¹tɕʰi²¹ lau⁵⁵ tʰuei³⁵ ɕi⁵⁵ ti⁵³ɕi²¹|||你这病没关系，只要退一下湿气||38|251|3||||||0..0.1;1..1.1;2..2.1;3..3.3;8..7.2~
 e|jiafmex sirkar|tɕia³⁵mɤ⁵⁵ sɿ²¹kʰa²¹|||麦子蔸蔸||38|251|3||||||0..0.2;1..2.1~
 e|lifbux sirkar|li³⁵pu⁵⁵ sɿ²¹kʰa²¹|||水稻蔸蔸||38|251|3||||||1..2.1~
@@ -2234,7 +2225,7 @@ e|gevzeir tianxjioux sirkarcardanrdanrliaor|kɤ⁵³tsei²¹ tʰiã⁵⁵tɕiou�
 e|ngaf laiv kanrkux sirkarhaif, ongxbax dianf dianv car|ŋa³⁵ lai⁵³ kʰã²¹kʰu⁵⁵ sɿ²¹kʰa²¹xaɪ³⁵, wũ⁵⁵pa⁵⁵ tiã³⁵ tiã⁵³ tsʰa²¹|||我今天去山里煞贴土，好种点儿高粱||38|252|3||||||0..0.1;1..1.2;2..4.2;4..14.2;6..11.1;7..10.1~
 e|sevmeif sirsarhaovrir, zoxbaxdiex dax gaov xir caf|sɤ⁵³mei³⁵ sɿ²¹sa²¹xau⁵³zɿ²¹, tso⁵⁵pa⁵⁵tiɛ⁵⁵ ta⁵⁵ kau⁵³ ɕi²¹ tsʰa³⁵|||舍妹晓得人事，妯娌间相处得很好||38|252|3||||||0..0.2;1..2.4;3..10.1;4..11.1;6..14.1~
 e|gof sirsarhavtaif, zovnirdier dax gaox tix|ko³⁵ sɿ²¹sa²¹xa⁵³tʰai³⁵, tso⁵³ni²¹tiɛ²¹ ta⁵⁵ kau⁵⁵ tʰi⁵⁵|||她不晓得人事，跟亲戚们处不好||38|252|3||||||1..1.5~
-e|gof loxongx liaox, sirsarhavtaof|ko³⁵ lo⁵⁵wũ⁵⁵ liau⁵⁵, sɿ²¹sa²¹xa⁵³tʰaiu³⁵|||她老了，已不晓得人事了||38|252|3||||||
+e|gof loxongx liaox, sirsarhavtaof|ko³⁵ lo⁵⁵wũ⁵⁵ liau⁵⁵, sɿ²¹sa²¹xa⁵³tʰaiu³⁵|||她老了，已不晓得人事了||38|252|3||||||1..1.1~
 e|gof ref hur mor jier liex sirsarhavtaof|ko³⁵ zɤ³⁵ xu²¹ mo²¹ tɕiɛ²¹ liɛ⁵⁵ sɿ²¹sa²¹xa⁵³tʰaiu³⁵|||他喝酒醉得已不晓得人事了||38|252|3||||||0..0.1;1..2.1;2..1.1;4..3.1~
 e|cer wufqix ngax sovtir raf liex ngaf laf dongx sirsar lur|tsʰɤ²¹ wu³⁵tɕʰi⁵⁵ ŋa⁵⁵ so⁵³tʰi²¹ za³⁵ liɛ⁵⁵ ŋa³⁵ la³⁵ tũ⁵⁵ sɿ²¹sa²¹ lu²¹|||冷水溅到我身上，我打了一个冷战||38|252|3||||||0..1.1;1..0.1;2..4.1;3..5.2;4..2.1;6..8.1;7..11.1~
 e|korhar xiaov ngaf qiev maortaif, ngax yir liex sirsarzuairzuair|kʰo²¹xa²¹ ɕiau⁵³ ŋa³⁵ tɕʰiɛ⁵³ mau²¹tʰai³⁵, ŋa⁵⁵ ji²¹ liɛ⁵⁵ sɿ²¹sa²¹tsuai²¹tsuai²¹|||不知我什么（地方）不如阔下的意，（他）一见我就脸垮垮的||38|252|3||||||0..11.2;1..0.2;2..2.1;3..3.2;5..21.1;6..20.1;8..23.3~
@@ -2252,12 +2243,12 @@ e|gof siv hongrpanf, nif gox dax lirzor taif|ko³⁵ sɿ⁵³ xũ²¹pʰã³⁵,
 e|ngaf sav liex jief dox sixsixdir liaor|ŋa³⁵ sa⁵³ liɛ⁵⁵ tɕiɛ³⁵ to⁵⁵ sɿ⁵⁵sɿ⁵⁵ti²¹ liau²¹|||我冷得手都死死的了||38|253|3||||||0..0.1;1..1.1;3..3.1;4..4.1;5..5.2~
 e|gof ngax sixsixdir zav bor mor pox taox|ko³⁵ ŋa⁵⁵ sɿ⁵⁵sɿ⁵⁵ti²¹ tsa⁵³ po²¹ mo²¹ pʰo⁵⁵ tʰau⁵⁵|||她死死地抓住我不放了||38|253|3||||||1..6.1;2..1.2;3..4.2;6..8.1~
 e|sufsux zif anf cuv sixsixdir ongr bor, keir dox hxif tix|su³⁵su⁵⁵ tsɿ³⁵ ã³⁵ tsʰu⁵³ sɿ⁵⁵sɿ⁵⁵ti²¹ wũ²¹ po²¹, kʰei²¹ to⁵⁵ ɣɨ³⁵ tʰi⁵⁵|||下雪，我们死死地在家里坐着，哪里都不能去||38|253|3||||||0..1.1;2..3.2;4..5.2;5..11.1;6..12.1;7..14.2;8..16.1;10..17.2~
-e|anxngaxtongvmongr siv hxex|ã⁵⁵ŋa⁵⁵tʰũ⁵³mũ²¹ sɿ⁵³ ɣɤ⁵⁵|||会用针线||38|253|3||||||1..1.1;2..0.1~
+e|anxngaxtongvmongr siv hxex|ã⁵⁵ŋa⁵⁵tʰũ⁵³mũ²¹ sɿ⁵³ ɣɤ⁵⁵|||会用针线||38|253|3||||||0..2.2;1..1.1;2..0.1~
 e|tuanr nix koxkix, nif luanf tax siv|tʰuã²¹ ni⁵⁵ kʰo⁵⁵kʰɨ⁵⁵, ni³⁵ luã³⁵ tʰa⁵⁵ sɿ⁵³|||钱难找，你别乱用||38|253|3||||||0..0.1;1..2.1;2..1.1;3..4.1;4..6.1;5..5.1;6..7.1~
 e|gaif zuvyir arsev dier siv bor xif|kai³⁵ tsu⁵³ji²¹ a²¹sɤ⁵³ tiɛ²¹ sɿ⁵³ po²¹ ɕi³⁵|||这主意是谁出的？||38|253|3||||||0..0.1;1..1.2;2..4.1~
 e|ngaf bex wuryanfbaxbuxdiex cuv gaov mor caf, zuvyir siv dor tartif anr|ŋa³⁵ pɤ⁵⁵ wu²¹jiã³⁵pa⁵⁵pu⁵⁵tiɛ⁵⁵ tsʰu⁵³ kau⁵³ mo²¹ tsʰa³⁵, tsu⁵³ji²¹ sɿ⁵³ to²¹ tʰa²¹tʰi³⁵ ã²¹|||我也巴不得把家里搞好，但想不到主意啊！||38|253|3||||||0..0.1;1..1.1;2..2.3;4..8.1;6..9.1;7..15.2~
-e|afnix gofguix sivongr, yer qierbir bifkuix lax sux dox gaf jix taxtix|a³⁵ni⁵⁵ ko³⁵kuei⁵⁵ sɿ⁵³wũ²¹, jiɛ²¹ tɕʰiɛ²¹pi²¹ pi³⁵kʰuei⁵⁵ la⁵⁵ su⁵⁵ to⁵⁵ ka³⁵ tɕi⁵⁵ tʰa⁵⁵tʰi⁵⁵|||我嫂子斯文，一小碗饭都吃不完||38|253|3||||||1..1.2;4..8.1;5..7.1;8..10.1;9..11.1;10..13.1~
-e|gaif ziv sivongr, laf mongx niex cex divxir|kai³⁵ tsɿ⁵³ sɿ⁵³wũ²¹, la³⁵ mũ⁵⁵ niɛ⁵⁵ tsʰɤ⁵⁵ ti⁵³ɕi²¹|||这猪斯文，一餐只要两瓢||38|253|3||||||0..0.1;1..1.1;3..5.1;4..6.1;7..7.2~
+e|afnix gofguix sivongr, yer qierbir bifkuix lax sux dox gaf jix taxtix|a³⁵ni⁵⁵ ko³⁵kuei⁵⁵ sɿ⁵³wũ²¹, jiɛ²¹ tɕʰiɛ²¹pi²¹ pi³⁵kʰuei⁵⁵ la⁵⁵ su⁵⁵ to⁵⁵ ka³⁵ tɕi⁵⁵ tʰa⁵⁵tʰi⁵⁵|||我嫂子斯文，一小碗饭都吃不完||38|253|3||||||1..1.2;2..3.2;4..8.1;5..7.1;8..10.1;9..11.1;10..13.1~
+e|gaif ziv sivongr, laf mongx niex cex divxir|kai³⁵ tsɿ⁵³ sɿ⁵³wũ²¹, la³⁵ mũ⁵⁵ niɛ⁵⁵ tsʰɤ⁵⁵ ti⁵³ɕi²¹|||这猪斯文，一餐只要两瓢||38|253|3||||||0..0.1;1..1.1;2..2.2;3..5.1;4..6.1;7..7.2~
 e|nif ngax daxxiv bor xif ngaf sivmar daf|ni³⁵ ŋa⁵⁵ ta⁵⁵ɕi⁵³ po²¹ ɕi³⁵ ŋa³⁵ sɿ⁵³ma²¹ ta³⁵|||我没有忘记你给我的帮助||38|254|3||||||0..5.1;1..0.1;5..7.1~
 e|ngaf hxif xix jif, yanxsiv cuv sivmar liaor|ŋa³⁵ ɣɨ³⁵ ɕi⁵⁵ tɕi³⁵, jiã⁵⁵sɿ⁵³ tsʰu⁵³ sɿ⁵³ma²¹ liau²¹|||我走得急，钥匙忘记在家里了||38|254|3||||||0..0.1;1..1.1;4..5.2~
 e|anf karbur ngax bor caf rix box xix ngaf sivmartaxcer|ã³⁵ kʰa²¹pu²¹ ŋa⁵⁵ po²¹ tsʰa³⁵ zɿ⁵⁵ po⁵⁵ ɕi⁵⁵ ŋa³⁵ sɿ⁵³ma²¹tʰa⁵⁵tsʰɤ²¹|||外婆对我的好处我不会忘记||38|254|3||||||1..0.2;2..3.1;4..5.2;8..7.1;9..8.4~
@@ -2322,7 +2313,7 @@ e|aix kar sifsixlivliv liex cairmox yif kongx xief|ai⁵⁵ kʰa²¹ sɿ³⁵sɿ
 e|gaif haxcex sifsixlivlivliex laox wox|kai³⁵ xa⁵⁵tsʰɤ⁵⁵ sɿ³⁵sɿ⁵⁵li⁵³li⁵³liɛ⁵⁵ lau⁵⁵ wo⁵⁵|||把这些菜择择达达后洗一下||38|257|3||||||0..1.2;1..3.1;4..9.1~
 e|xiefhuix laxminr laox tongf, anf sifsixaxbaix|ɕiɛ³⁵xuei⁵⁵ la⁵⁵mĩ²¹ lau⁵⁵ tʰũ³⁵, ã³⁵ sɿ³⁵sɿ⁵⁵a⁵⁵paɪ⁵⁵|||快开一下门，我们快出不得气了||38|257|3||||||1..4.1;3..1.1;4..6.2~
 e|gof jixdox sixsixwox dax, sifsixlanr siif|ko³⁵ tɕi⁵⁵to⁵⁵ sɿ⁵⁵sɿ⁵⁵wo⁵⁵ ta⁵⁵, sɿ³⁵sɿ⁵⁵lã²¹ sɿɪ³⁵|||他老是不刷牙，口臭得要死||38|257|3||||||0..0.1;2..4.2;4..7.2~
-e|savzuf yex liaox, anf parpux sifsixmercongr xir yefgenx henv nier liaor|sa⁵³tsu³⁵ jiɛ⁵⁵ liau⁵⁵, ã³⁵ pʰa²¹pʰu⁵⁵ sɿ³⁵sɿ⁵⁵mɤ²¹tsʰũ²¹ ɕi²¹ jiɛ³⁵kẽ⁵⁵ xẽ⁵³ niɛ²¹ liau²¹|||冬天到了，我爷爷气喘得更加厉害了||38|257|3||||||0..0.2;1..2.1;2..3.1;4..6.2;7..11.2;8..13.2~
+e|savzuf yex liaox, anf parpux sifsixmercongr xir yefgenx henv nier liaor|sa⁵³tsu³⁵ jiɛ⁵⁵ liau⁵⁵, ã³⁵ pʰa²¹pʰu⁵⁵ sɿ³⁵sɿ⁵⁵mɤ²¹tsʰũ²¹ ɕi²¹ jiɛ³⁵kẽ⁵⁵ xẽ⁵³ niɛ²¹ liau²¹|||冬天到了，我爷爷气喘得更加厉害了||38|257|3||||||0..0.2;1..2.1;2..3.1;4..6.2;5..8.2;7..11.2;8..13.2~
 e|ngaf gox yir zuf gof sifsixbievlir liaor|ŋa³⁵ ko⁵⁵ ji²¹ tsu³⁵ ko³⁵ sɿ³⁵sɿ⁵⁵piɛ⁵³li²¹ liau²¹|||我看见他时，他已经落气了||38|257|3||||||0..0.1;1..3.1;2..1.2;4..6.1;5..9.2~
 e|ngaf lix lax niex pif liex sixsixparpar liaor|ŋa³⁵ li⁵⁵ la⁵⁵ niɛ⁵⁵ pʰɨ³⁵ liɛ⁵⁵ sɿ⁵⁵sɿ⁵⁵pʰa²¹pʰa²¹ liau²¹|||我锄一天地后乏乏的了||38|257|3||||||0..0.1;2..2.1;3..3.1;6..6.2~
 e|nif qivmor sevlir dor gof sifsivpox tax|ni³⁵ tɕʰi⁵³mo²¹ sɤ⁵³li²¹ to²¹ ko³⁵ sɿ³⁵sɿ⁵³pʰo⁵⁵ tʰa⁵⁵|||你怎么问他都不作声||38|257|3||||||0..0.1;1..1.2;4..4.1;5..7.2~
@@ -2350,8 +2341,8 @@ e|longxgux niex koxbax woftux box sor liaor|lũ⁵⁵ku⁵⁵ niɛ⁵⁵ kʰo⁵
 e|gaif sixbax zaf liex sor liaor, daf tiux|kai³⁵ sɿ⁵⁵pa⁵⁵ tsa³⁵ liɛ⁵⁵ so²¹ liau²¹, ta³⁵ tʰiu⁵⁵|||这衣服洗后缩了，已不能穿了||38|259|3||||||0..0.1;1..1.2;2..3.1;6..11.1;7..9.2~
 e|haxcex sov|xa⁵⁵tsʰɤ⁵⁵ so⁵³|||切菜||38|259|3||||||0..1.1~
 e|gaif hxeflax zongxganx liex sov liex|kai³⁵ ɣɤ³⁵la⁵⁵ tsũ⁵⁵kã⁵⁵ liɛ⁵⁵ so⁵³ liɛ⁵⁵|||把这根绳子从中间割了||38|259|3||||||0..1.1;1..3.2~
-e|gof lov mer nianrqix, sar lir qiongv hanf sovsuir|ko³⁵ lo⁵³ mɤ²¹ niã²¹tɕʰi⁵⁵, sa²¹ li²¹ tɕʰiũ⁵³ xã³⁵ so⁵³suei²¹|||他人虽年轻，但说话怎么这么琐碎？||38|259|3||||||0..0.1;1..1.1;4..8.1;5..7.1;7..11.2;8..13.2~
-e|laixhuanxlanx sovperdongvdongv, xinx laorcif|lai⁵⁵xuã⁵⁵lã⁵⁵ so⁵³pʰɤ²¹tũ⁵³tũ⁵³, ɕĩ⁵⁵ lau²¹tsʰɿ³⁵|||今早上雾沉沉的，兴许要出太阳||38|259|3||||||0..0.2;2..8.2~
+e|gof lov mer nianrqix, sar lir qiongv hanf sovsuir|ko³⁵ lo⁵³ mɤ²¹ niã²¹tɕʰi⁵⁵, sa²¹ li²¹ tɕʰiũ⁵³ xã³⁵ so⁵³suei²¹|||他人虽年轻，但说话怎么这么琐碎？||38|259|3||||||0..0.1;1..1.1;4..8.1;5..7.1;6..9.2;7..11.2;8..13.2~
+e|laixhuanxlanx sovperdongvdongv, xinx laorcif|lai⁵⁵xuã⁵⁵lã⁵⁵ so⁵³pʰɤ²¹tũ⁵³tũ⁵³, ɕĩ⁵⁵ lau²¹tsʰɿ³⁵|||今早上雾沉沉的，兴许要出太阳||38|259|3||||||0..0.2;1..3.3;2..8.2~
 e|sixbax gar bor xif soux xief, aixtax laryaof sovcerhaif|sɿ⁵⁵pa⁵⁵ ka²¹ po²¹ ɕi³⁵ sou⁵⁵ ɕiɛ³⁵, ai⁵⁵tʰa⁵⁵ la²¹jiau³⁵ so⁵³tsʰɤ²¹xaɪ³⁵|||把干衣服收进来，不然晚上会打露水||38|259|3||||||0..2.2;4..4.1;6..8.2;7..10.2~
 e|nif rix dox rix liaox, sofxinx rix jix lax niex|ni³⁵ zɿ⁵⁵ to⁵⁵ zɿ⁵⁵ liau⁵⁵, so³⁵ɕĩ⁵⁵ zɿ⁵⁵ tɕi⁵⁵ la⁵⁵ niɛ⁵⁵|||你做都做了，索性（把它）做完||38|259|3||||||0..0.1;1..1.1;2..2.1;3..3.1;5..6.2;6..12.1;7..13.1~
 e|gax niex nix dox yir daf, ngaf sofxinx tax nix gux|ka⁵⁵ niɛ⁵⁵ ni⁵⁵ to⁵⁵ ji²¹ ta³⁵, ŋa³⁵ so³⁵ɕĩ⁵⁵ tʰa⁵⁵ ni⁵⁵ ku⁵⁵|||找了几天都没看见，我索性不找了||38|259|3||||||0..2.1;1..3.1;2..0.1;3..4.1;4..6.2;5..5.1;6..9.1;7..10.2;9..13.1~
@@ -2369,7 +2360,7 @@ e|sixbax gar liaor, soux dox hux|sɿ⁵⁵pa⁵⁵ ka²¹ liau²¹, sou⁵⁵ to
 e|lifbux soux liex tanrlongr tuf box|li³⁵pu⁵⁵ sou⁵⁵ liɛ⁵⁵ tʰã²¹lũ²¹ tʰu³⁵ po⁵⁵|||把稻谷收了倒在堂屋里||38|260|3||||||0..1.2;1..3.1;3..7.2;4..5.1~
 e|xiaorhuif soux|ɕiau²¹xuei³⁵ sou⁵⁵|||收学费||38|260|3||||||0..1.2;1..0.1~
 e|dianfhuix soux|tiã³⁵xuei⁵⁵ sou⁵⁵|||收电费||38|260|3||||||1..0.1~
-e|anf laxlongxlaxlongx rix jiouf soux zux dianf bav|ã³⁵ la⁵⁵lũ⁵⁵la⁵⁵lũ⁵⁵ zɿ⁵⁵ tɕiou³⁵ sou⁵⁵ tsu⁵⁵ tiã³⁵ pa⁵³|||我们一年到头地做，就指望着收的时候||38|260|3||||||0..0.2;2..7.1;4..13.1;5..15.2~
+e|anf laxlongxlaxlongx rix jiouf soux zux dianf bav|ã³⁵ la⁵⁵lũ⁵⁵la⁵⁵lũ⁵⁵ zɿ⁵⁵ tɕiou³⁵ sou⁵⁵ tsu⁵⁵ tiã³⁵ pa⁵³|||我们一年到头地做，就指望着收的时候||38|260|3||||||0..0.2;1..2.4;2..7.1;4..13.1;5..15.2~
 e|mef lox soux diux yex dor yexzor taif|mɤ³⁵ lo⁵⁵ sou⁵⁵ tiu⁵⁵ jiɛ⁵⁵ to²¹ jiɛ⁵⁵tso²¹ tʰai³⁵|||天来收人了（的话），躲都没有躲处||38|260|3||||||0..0.1;1..3.1;2..2.1;7..12.2~
 e|wufboxsir sif jiv souv|wu³⁵po⁵⁵sɿ²¹ sɿ³⁵ tɕi⁵³ sou⁵³|||十几手牛草||38|260|3||||||0..3.2~
 e|rarkixcer wor par qif souv|za²¹kʰɨ⁵⁵tsʰɤ²¹ wo²¹ pʰa²¹ tɕʰi³⁵ sou⁵³|||野葱六七手||38|260|3||||||0..0.2~
@@ -2465,16 +2456,16 @@ e|baix buxzix songxzav bor lar|pai⁵⁵ pu⁵⁵tsɿ⁵⁵ sũ⁵⁵tsa⁵³ po
 e|gaif cixpeix lax peix songx laf box|kai³⁵ tsʰɿ⁵⁵pʰei⁵⁵ la⁵⁵ pʰei⁵⁵ sũ⁵⁵ la³⁵ po⁵⁵|||把这书倒放着||38|266|3||||||0..1.1;1..2.1;5..4.1;6..5.1~
 e|nif cixcix qivmor songx af niex xix tafbuxjief liex af liex dox|ni³⁵ tsʰɿ⁵⁵tsʰɿ⁵⁵ tɕʰi⁵³mo²¹ sũ⁵⁵ a³⁵ niɛ⁵⁵ ɕi⁵⁵ tʰa³⁵pu⁵⁵tɕiɛ³⁵ liɛ⁵⁵ a³⁵ liɛ⁵⁵ to⁵⁵|||你字怎么是倒写的？应该从左边写起||38|266|3||||||0..0.1;1..1.1;2..2.2;4..6.1;9..14.1~
 e|songx hxif yaoxganx box caf|sũ⁵⁵ ɣɨ³⁵ jiau⁵⁵kã⁵⁵ po⁵⁵ tsʰa³⁵|||倒走对腰有好处||38|266|3||||||1..1.1;2..3.1;4..5.2~
-e|bovlir cixtux songxtur lur, sufxiaor dox jifger bor daf|po⁵³li²¹ tsʰɿ⁵⁵tʰu⁵⁵ sũ⁵⁵tʰu²¹ lu²¹, su³⁵ɕiau²¹ to⁵⁵ tɕi³⁵kɤ²¹ po²¹ ta³⁵|||孩子读书退步了，数学都没及格||38|266|3||||||0..0.2;1..2.2;5..10.1;6..12.2;8..11.1~
+e|bovlir cixtux songxtur lur, sufxiaor dox jifger bor daf|po⁵³li²¹ tsʰɿ⁵⁵tʰu⁵⁵ sũ⁵⁵tʰu²¹ lu²¹, su³⁵ɕiau²¹ to⁵⁵ tɕi³⁵kɤ²¹ po²¹ ta³⁵|||孩子读书退步了，数学都没及格||38|266|3||||||0..0.2;1..2.2;2..4.2;5..10.1;6..12.2;8..11.1~
 e|ngaf cux yex zux gof zaox liex songxkox diux|ŋa³⁵ tsʰu⁵⁵ jiɛ⁵⁵ tsu⁵⁵ ko³⁵ tsau⁵⁵ liɛ⁵⁵ sũ⁵⁵kʰo⁵⁵ tiu⁵⁵|||我到家时，他早已经回来了||38|266|3||||||0..0.1;1..2.1;2..1.1;4..5.1;7..9.1;8..10.2~
-e|nif dief mor caf dox, sar lir liaor jiouf songxkox taxtix|ni³⁵ tiɛ³⁵ mo²¹ tsʰa³⁵ to⁵⁵, sa²¹ li²¹ liau²¹ tɕiou³⁵ sũ⁵⁵kʰo⁵⁵ tʰa⁵⁵tʰi⁵⁵|||你要想好，话说了就不能回头||38|266|3||||||0..0.1;1..2.1;3..3.1;4..1.1;5..5.1;6..6.1;9..11.1;10..9.2~
-e|nif gaif kar tif box xix hanf songx, lafdongxliex jiour buvloif|ni³⁵ kai³⁵ kʰa²¹ tʰi³⁵ po⁵⁵ ɕi⁵⁵ xã³⁵ sũ⁵⁵, la³⁵tũ⁵⁵liɛ⁵⁵ tɕiou²¹ pu⁵³loɪ³⁵|||你这柴捆得这么松，一下子就会散||38|266|3||||||0..0.1;1..1.1;2..2.1;6..5.2~
+e|nif dief mor caf dox, sar lir liaor jiouf songxkox taxtix|ni³⁵ tiɛ³⁵ mo²¹ tsʰa³⁵ to⁵⁵, sa²¹ li²¹ liau²¹ tɕiou³⁵ sũ⁵⁵kʰo⁵⁵ tʰa⁵⁵tʰi⁵⁵|||你要想好，话说了就不能回头||38|266|3||||||0..0.1;1..2.1;3..3.1;4..1.1;5..5.1;6..6.1;9..11.2;10..9.2~
+e|nif gaif kar tif box xix hanf songx, lafdongxliex jiour buvloif|ni³⁵ kai³⁵ kʰa²¹ tʰi³⁵ po⁵⁵ ɕi⁵⁵ xã³⁵ sũ⁵⁵, la³⁵tũ⁵⁵liɛ⁵⁵ tɕiou²¹ pu⁵³loɪ³⁵|||你这柴捆得这么松，一下子就会散||38|266|3||||||0..0.1;1..1.1;2..2.1;6..5.2;8..9.2~
 e|gaif lorsirbuflix songx liaox, jiouv mor laox jinv dor|kai³⁵ lo²¹sɿ²¹pu³⁵li⁵⁵ sũ⁵⁵ liau⁵⁵, tɕiou⁵³ mo²¹ lau⁵⁵ tɕĩ⁵³ to²¹|||这螺丝松了，要拧紧一下||38|266|3||||||0..0.1;1..1.2;8..6.1~
 e|kurhxeflax laox songx|kʰu²¹ɣɤ³⁵la⁵⁵ lau⁵⁵ sũ⁵⁵|||松一下裤带||38|266|3||||||0..3.2~
 e|ziv sir songxgaxlaxlax wor|tsɿ⁵³ sɿ²¹ sũ⁵⁵ka⁵⁵la⁵⁵la⁵⁵ wo²¹|||松松的一背猪草||38|266|3||||||0..5.1;1..6.1;3..3.2~
-e|gaif cixpeix yif dox tif box xix songxgaxlax, bev xirlanf|kai³⁵ tsʰɿ⁵⁵pʰei⁵⁵ ji³⁵ to⁵⁵ tʰi³⁵ po⁵⁵ ɕi⁵⁵ sũ⁵⁵ka⁵⁵la⁵⁵, pɤ⁵³ ɕi²¹lã³⁵|||这一摞书捆得松松的，不好搬||38|266|3||||||0..0.1;1..3.1;8..12.1;9..10.2~
-e|ngaf niex sir songxpirlaxkox, aixganrmor gaix dux taif|ŋa³⁵ niɛ⁵⁵ sɿ²¹ sũ⁵⁵pʰi²¹la⁵⁵kʰo⁵⁵, ai⁵⁵kã²¹mo²¹ kai⁵⁵ tu⁵⁵ tʰai³⁵|||我的肉松皮拉垮的，所以（我）没有多重||38|266|3||||||0..0.1;1..1.1;2..2.1;4..9.2;7..14.2~
-e|gaif lifbux lax ker ongv hxir dav har songxhox|kai³⁵ li³⁵pu⁵⁵ la⁵⁵ kʰɤ²¹ wũ⁵³ ɣɨ²¹ ta⁵³ xa²¹ sũ⁵⁵xo⁵⁵|||这丘稻谷五个人打很松活||38|266|3||||||0..0.1;1..2.2;3..1.1;4..4.1;7..7.1~
+e|gaif cixpeix yif dox tif box xix songxgaxlax, bev xirlanf|kai³⁵ tsʰɿ⁵⁵pʰei⁵⁵ ji³⁵ to⁵⁵ tʰi³⁵ po⁵⁵ ɕi⁵⁵ sũ⁵⁵ka⁵⁵la⁵⁵, pɤ⁵³ ɕi²¹lã³⁵|||这一摞书捆得松松的，不好搬||38|266|3||||||0..0.1;1..3.1;7..6.2;8..12.1;9..10.2~
+e|ngaf niex sir songxpirlaxkox, aixganrmor gaix dux taif|ŋa³⁵ niɛ⁵⁵ sɿ²¹ sũ⁵⁵pʰi²¹la⁵⁵kʰo⁵⁵, ai⁵⁵kã²¹mo²¹ kai⁵⁵ tu⁵⁵ tʰai³⁵|||我的肉松皮拉垮的，所以（我）没有多重||38|266|3||||||0..0.1;1..1.1;2..2.1;3..3.4;4..9.2;7..14.2~
+e|gaif lifbux lax ker ongv hxir dav har songxhox|kai³⁵ li³⁵pu⁵⁵ la⁵⁵ kʰɤ²¹ wũ⁵³ ɣɨ²¹ ta⁵³ xa²¹ sũ⁵⁵xo⁵⁵|||这丘稻谷五个人打很松活||38|266|3||||||0..0.1;1..2.2;3..1.1;4..4.1;7..7.1;8..9.2~
 e|aix dongrgaf laf dongx songr|ai⁵⁵ tũ²¹ka³⁵ la³⁵ tũ⁵⁵ sũ²¹|||塞一下那个洞||38|266|3||||||0..3.1;1..5.1;2..1.1;3..2.1;4..0.1~
 e|enrqief songrliaor|ẽ²¹tɕʰiɛ³⁵ sũ²¹liau²¹|||耳朵（耳道）塞了||38|266|3||||||0..0.2~
 e|gof yer gaf xix songr sir liaor, laorhuanr woftux liex zuf dix xix davzer|ko³⁵ jiɛ²¹ ka³⁵ ɕi⁵⁵ sũ²¹ sɿ²¹ liau²¹, lau²¹xuã²¹ wo³⁵tʰu⁵⁵ liɛ⁵⁵ tsu³⁵ ti⁵⁵ ɕi⁵⁵ ta⁵³tsɤ²¹|||他吃饭的（样子）屄死了，像从牢房里出来的一样||38|267|3||||||0..0.1;1..1.1;2..2.1;5..9.1;7..14.2;8..16.1;10..17.1;11..18.1;12..19.1;13..20.2~
@@ -2487,7 +2478,7 @@ e|ngaf gaif gaxniex songfbixsongfpaix gaf mor tarhongf liaox|ŋa³⁵ kai³⁵ k
 e|gof tanrbax tar songfdiaof lax|ko³⁵ tʰã²¹pa⁵⁵ tʰa²¹ sũ³⁵tiau³⁵ la⁵⁵|||他正在水塘边钓鱼||38|267|3||||||0..0.1;3..6.2;4..2.1~
 e|nif paivlanr nief dax hor laiv lax niex dor songfdiaoflax|ni³⁵ pʰai⁵³lã²¹ niɛ³⁵ ta⁵⁵ xo²¹ lai⁵³ la⁵⁵ niɛ⁵⁵ to²¹ sũ³⁵tiau³⁵la⁵⁵|||你昨晚没睡吗？今天一天都在钓鱼||38|267|3||||||0..0.1;1..1.2;2..4.1;5..7.2;6..9.1;7..10.1~
 e|parpux laoxgaxdiex, nif gox cairmox songf box|pʰa²¹pʰu⁵⁵ lau⁵⁵ka⁵⁵tiɛ⁵⁵, ni³⁵ ko⁵⁵ tsʰai²¹mo⁵⁵ sũ³⁵ po⁵⁵|||爷爷是老人家，你好好顺着他||38|267|3||||||0..0.2;1..3.3;2..7.1;3..12.1;4..8.2~
-e|boxqixbovlirdief songfgaxqir henv|po⁵⁵tɕʰi⁵⁵po⁵³li²¹tiɛ³⁵ sũ³⁵ka⁵⁵tɕʰi²¹ xẽ⁵³|||孩子们都喜欢骑碓||38|268|3||||||
+e|boxqixbovlirdief songfgaxqir henv|po⁵⁵tɕʰi⁵⁵po⁵³li²¹tiɛ³⁵ sũ³⁵ka⁵⁵tɕʰi²¹ xẽ⁵³|||孩子们都喜欢骑碓||38|268|3||||||1..6.2~
 e|canrbanrdenx loflioux ongr bor, aixtax songfgaxqiif|tsʰã²¹pã²¹tẽ⁵⁵ lo³⁵liou⁵⁵ wũ²¹ po²¹, ai⁵⁵tʰa⁵⁵ sũ³⁵ka⁵⁵tɕʰiɪ³⁵|||坐在长板凳中间，不然会骑碓||38|268|3||||||0..2.3;2..0.1;4..8.2~
 e|gaif sixbax niex longx pix liaox, gof jix daf sexbuxdiex|kai³⁵ sɿ⁵⁵pa⁵⁵ niɛ⁵⁵ lũ⁵⁵ pʰi⁵⁵ liau⁵⁵, ko³⁵ tɕi⁵⁵ ta³⁵ sɤ⁵⁵pu⁵⁵tiɛ⁵⁵|||这衣服买了两年，她老是舍不得穿||38|268|3||||||0..0.1;1..1.2;4..3.1;8..14.1;9..11.3~
 e|axmax rex tiefbax zuif sexbuxdiex|a⁵⁵ma⁵⁵ zɤ⁵⁵ tʰiɛ³⁵pa⁵⁵ tsuei³⁵ sɤ⁵⁵pu⁵⁵tiɛ⁵⁵|||奶奶最舍不得大孙子||38|268|3||||||0..0.2;1..7.2;2..6.1;3..2.1;4..3.3~
@@ -2501,7 +2492,7 @@ e|wuflanfkux wuf gar sex box|wu³⁵lã³⁵kʰu⁵⁵ wu³⁵ ka²¹ sɤ⁵⁵ 
 e|lax sextongx|la⁵⁵ sɤ⁵⁵tʰũ⁵⁵|||一岁||38|268|3||||||1..1.1~
 e|wor sextongx|wo²¹ sɤ⁵⁵tʰũ⁵⁵|||六岁||38|268|3||||||1..1.1~
 e|ngaf sixsix dif liex, sexzoxbaiv car|ŋa³⁵ sɿ⁵⁵sɿ⁵⁵ ti³⁵ liɛ⁵⁵, sɤ⁵⁵tso⁵⁵paɪ⁵³ tsʰa²¹|||我牙齿疼得厉害，想去看医生||38|268|3||||||0..0.1;1..1.2~
-e|gof zongxyixyanx woftux lox bor serhar xif|ko³⁵ tsũ⁵⁵ji⁵⁵jiã⁵⁵ wo³⁵tʰu⁵⁵ lo⁵⁵ po²¹ sɤ²¹xa²¹ ɕi³⁵|||她在中医院里是给别人抓药的||38|268|3||||||2..5.1;3..9.1;5..10.2~
+e|gof zongxyixyanx woftux lox bor serhar xif|ko³⁵ tsũ⁵⁵ji⁵⁵jiã⁵⁵ wo³⁵tʰu⁵⁵ lo⁵⁵ po²¹ sɤ²¹xa²¹ ɕi³⁵|||她在中医院里是给别人抓药的||38|268|3||||||1..2.3;2..5.1;3..9.1;5..10.2~
 e|sergaflaxgaf tax gaf, kongxjiex xix gev|sɤ²¹ka³⁵la⁵⁵ka³⁵ tʰa⁵⁵ ka³⁵, kʰũ⁵⁵tɕiɛ⁵⁵ ɕi⁵⁵ kɤ⁵³|||别死吃哈吃地吃，怕噎着||38|269|3||||||0..1.4;1..0.1;2..6.1;5..8.1~
 e|yanx ser|jiã⁵⁵ sɤ²¹|||烟屎||38|269|3||||||0..0.1;1..1.1~
 e|haxcex box ser tuf|xa⁵⁵tsʰɤ⁵⁵ po⁵⁵ sɤ²¹ tʰu³⁵|||给菜浇粪||38|269|3||||||0..1.1~
@@ -2510,7 +2501,7 @@ e|ngaf buflixbufpaix axrix dianf gaf dox, aixtax sergarjieif|ŋa³⁵ pu³⁵li�
 e|nif serlanr lier, aix havlier ser zaf liaox wor|ni³⁵ sɤ²¹lã²¹ liɛ²¹, ai⁵⁵ xa⁵³liɛ²¹ sɤ²¹ tsa³⁵ liau⁵⁵ wo²¹|||你䏺屎臭得很，踩那狗屎了吧||38|269|3||||||0..0.1;1..2.2;3..8.1;4..9.1;6..7.1~
 e|gaif paxgux maifxianxtaif, serlanr liaor|kai³⁵ pʰa⁵⁵ku⁵⁵ mai³⁵ɕiã⁵⁵tʰai³⁵, sɤ²¹lã²¹ liau²¹|||这辣椒卖相不好，䏺屎臭了||38|269|3||||||0..0.1;1..1.2;3..9.2~
 e|nif gox lir gof anf aix yanrhuanr serlanr bor xif|ni³⁵ ko⁵⁵ li²¹ ko³⁵ ã³⁵ ai⁵⁵ jiã²¹xuã²¹ sɤ²¹lã²¹ po²¹ ɕi³⁵|||你说她？她在我们那一带是䏺屎臭的||38|269|3||||||0..0.1;2..1.1;4..6.2;6..8.3;7..13.2~
-e|nif qiev gaf liaox hanf serlanrdongvdongv|ni³⁵ tɕʰiɛ⁵³ ka³⁵ liau⁵⁵ xã³⁵ sɤ²¹lã²¹tũ⁵³tũ⁵³|||你吃什么了？这么臭屁烘烘的||38|269|3||||||0..0.1;1..2.2;2..1.1;4..6.2~
+e|nif qiev gaf liaox hanf serlanrdongvdongv|ni³⁵ tɕʰiɛ⁵³ ka³⁵ liau⁵⁵ xã³⁵ sɤ²¹lã²¹tũ⁵³tũ⁵³|||你吃什么了？这么臭屁烘烘的||38|269|3||||||0..0.1;1..2.2;2..1.1;4..6.2;5..8.4~
 e|bovlir nier kur gaf serpar liaor, xiexhuix afliix|po⁵³li²¹ niɛ²¹ kʰu²¹ ka³⁵ sɤ²¹pʰa²¹ liau²¹, ɕiɛ⁵⁵xuei⁵⁵ a³⁵liɪ⁵⁵|||孩子的裤子上裹屎了，赶快去换||38|269|3||||||0..0.2;2..3.2;6..10.2~
 e|nif hanf serpar, cix dox tux taxtix|ni³⁵ xã³⁵ sɤ²¹pʰa²¹, tsʰɿ⁵⁵ to⁵⁵ tʰu⁵⁵ tʰa⁵⁵tʰi⁵⁵|||你那么没得用，书都读不好||38|269|3||||||0..0.1;1..1.2;3..7.1;4..8.1;5..9.1~
 e|afnix parpux cuv ongr tav, gof lax niexhevlier karkux sertuvtuv|a³⁵ni⁵⁵ pʰa²¹pʰu⁵⁵ tsʰu⁵³ wũ²¹ tʰa⁵³, ko³⁵ la⁵⁵ niɛ⁵⁵xɤ⁵³liɛ²¹ kʰa²¹kʰu⁵⁵ sɤ²¹tʰu⁵³tʰu⁵³|||我爷爷在家闲不住，他每天都去山里捡粪||38|270|3||||||1..1.2;2..4.1;5..9.1;6..3.1;8..14.2;9..16.2~
@@ -2527,7 +2518,7 @@ e|nif hanf sergurlixduv, qiev rix dox lox parqief dox|ni³⁵ xã³⁵ sɤ²¹ku
 e|nif serkarsongxturliaor, kaovsir dox jifger bor daof|ni³⁵ sɤ²¹kʰa²¹sũ⁵⁵tʰu²¹liau²¹, kʰau⁵³sɿ²¹ to⁵⁵ tɕi³⁵kɤ²¹ po²¹ tau³⁵|||你退到胯裆里了，考试都没有及格了||38|270|3||||||0..0.1;2..8.2;3..10.1;4..13.2;6..11.2~
 e|xiefhuix hxiif gof serlaox liex jiev diuf|ɕiɛ³⁵xuei⁵⁵ ɣɨɪ³⁵ ko³⁵ sɤ²¹lau⁵⁵ liɛ⁵⁵ tɕiɛ⁵³ tiu³⁵|||快走！他从屁股后头追上来了||38|271|3||||||2..3.1;3..5.4;6..11.2~
 e|ngaf loxdiex serlorbiev xir yir bor lar, niexkaxxixlanx mor seif|ŋa³⁵ lo⁵⁵tiɛ⁵⁵ sɤ²¹lo²¹piɛ⁵³ ɕi²¹ ji²¹ po²¹ la²¹, niɛ⁵⁵kʰa⁵⁵ɕi⁵⁵lã⁵⁵ mo²¹ sɤɪ³⁵|||我见过别人脱肛，（他）难受得要死||38|271|3||||||0..0.1;1..3.2;2..5.2;4..1.1;9..14.2~
-e|sertongxkuxlix rarbar|sɤ²¹tʰũ⁵⁵kʰu⁵⁵li⁵⁵ za²¹pa²¹|||短尾巴公鸡||38|271|3||||||1..3.2~
+e|sertongxkuxlix rarbar|sɤ²¹tʰũ⁵⁵kʰu⁵⁵li⁵⁵ za²¹pa²¹|||短尾巴公鸡||38|271|3||||||0..0.3;1..3.2~
 e|saor axhongx gaf liex sercif henv|sau²¹ a⁵⁵xũ⁵⁵ ka³⁵ liɛ⁵⁵ sɤ²¹tsʰɿ³⁵ xẽ⁵³|||吃生红薯后容易打屁||38|271|3||||||0..2.2;1..1.1;2..0.1;4..7.2~
 e|nif ngax dax lir mer jiouf sercif, ngaf youx sarzav dar|ni³⁵ ŋa⁵⁵ ta⁵⁵ li²¹ mɤ²¹ tɕiou³⁵ sɤ²¹tsʰɿ³⁵, ŋa³⁵ jiou⁵⁵ sa²¹tsa⁵³ ta²¹|||你给我说嘛就是打屁，我又不能做主||38|271|3||||||0..0.1;1..2.1;3..3.1;6..7.2;7..10.1;8..11.1;9..14.2~
 e|sav serper|sa⁵³ sɤ²¹pʰɤ²¹|||鸭饱子||38|271|3||||||0..0.1~
@@ -2675,7 +2666,7 @@ e|gaif aoxzix kivgarcarzif liaox, qiev dafcix taof|kai³⁵ au⁵⁵tsɿ⁵⁵ k
 e|corjief barzir wovtar arbar gar laox daf|tsʰo²¹tɕiɛ³⁵ pa²¹tsɿ²¹ wo⁵³tʰa²¹ a²¹pa²¹ ka²¹ lau⁵⁵ ta³⁵|||鞋子上的泥在外面的石头上摔打一下||38|278|3||||||2..6.2;3..14.2;6..12.2~
 e|ngaf coxminrzuf liex jiour tianxjioux yif gaox daf liaox|ŋa³⁵ tsʰo⁵⁵mĩ²¹tsu³⁵ liɛ⁵⁵ tɕiou²¹ tʰiã⁵⁵tɕiou⁵⁵ ji³⁵ kau⁵⁵ ta³⁵ liau⁵⁵|||我一出门就在天井里摔了一跤||38|278|3||||||0..0.1;4..6.2~
 e|ngaf zaoxhux bux tix, tixkux daf siv liaox|ŋa³⁵ tsau⁵⁵xu⁵⁵ pu⁵⁵ tʰi⁵⁵, tʰi⁵⁵kʰu⁵⁵ ta³⁵ sɿ⁵³ liau⁵⁵|||我不小心把坛子摔破了||38|278|3||||||0..0.1;4..5.2~
-e|daf befbex|ta³⁵ pɤ³⁵pɤ⁵⁵|||大伯伯||38|278|3||||||
+e|daf befbex|ta³⁵ pɤ³⁵pɤ⁵⁵|||大伯伯||38|278|3||||||1..1.2~
 e|yif daf paox|ji³⁵ ta³⁵ pʰau⁵⁵|||一大群||38|278|3||||||
 e|sixbax wuv daf baox|sɿ⁵⁵pa⁵⁵ wu⁵³ ta³⁵ pau⁵⁵|||五大包衣服||38|278|3||||||0..3.2~
 e|gev laxcoxlaxlax hufnix kanrkux rof longv liaor, dafcanrhorrix lax hux|kɤ⁵³ la⁵⁵tsʰo⁵⁵la⁵⁵la⁵⁵ xu³⁵ni⁵⁵ kʰã²¹kʰu⁵⁵ zo³⁵ lũ⁵³ liau²¹, ta³⁵tsʰã²¹xo²¹zɿ⁵⁵ la⁵⁵ xu⁵⁵|||他们一家一屋都到山上养羊去了，开始做大场合了||38|279|3||||||0..0.2;2..6.1;3..8.2;4..11.1;5..10.1~
@@ -2859,7 +2850,7 @@ e|jirmirtix dianxdianx tax dianf box|tɕi²¹mi²¹tʰi⁵⁵ tiã⁵⁵tiã⁵�
 e|kuxcax dianxdianx|kʰu⁵⁵tsʰa⁵⁵ tiã⁵⁵tiã⁵⁵|||山颠颠||38|289|3||||||0..0.1;1..1.2~
 e|gof qivmor kursirbar dox daf dax dianxliaox hor|ko³⁵ tɕʰi⁵³mo²¹ kʰu²¹sɿ²¹pa²¹ to⁵⁵ ta³⁵ ta⁵⁵ tiã⁵⁵liau⁵⁵ xo²¹|||她怎么衣服裤子都没穿？癫了吗？||38|289|3||||||1..1.2;2..3.4;3.2.8.1~
 e|biouflixbioufdiex cov hanf tax dianx|piou³⁵li⁵⁵piou³⁵tiɛ⁵⁵ tsʰo⁵³ xã³⁵ tʰa⁵⁵ tiã⁵⁵|||女孩子家在家别这么癫||38|289|3||||||1..5.1;2..7.2;3..6.1~
-e|gof dianxlongxkuanrsir, gof niex sar horlier sar suanf tix|ko³⁵ tiã⁵⁵lũ⁵⁵kʰuã²¹sɿ²¹, ko³⁵ niɛ⁵⁵ sa²¹ xo²¹liɛ²¹ sa²¹ suã³⁵ tʰi⁵⁵|||他癫弄狂式的，不能把他的话算话||38|289|3||||||0..0.1;2..10.1;3..11.1;4..14.1;6..12.1;7..13.1;8..7.2~
+e|gof dianxlongxkuanrsir, gof niex sar horlier sar suanf tix|ko³⁵ tiã⁵⁵lũ⁵⁵kʰuã²¹sɿ²¹, ko³⁵ niɛ⁵⁵ sa²¹ xo²¹liɛ²¹ sa²¹ suã³⁵ tʰi⁵⁵|||他癫弄狂式的，不能把他的话算话||38|289|3||||||0..0.1;1..1.4;2..10.1;3..11.1;4..14.1;6..12.1;7..13.1;8..7.2~
 e|gof loxdiex gox yaof lief mox gaf liaox, dianxsixdianxsax liaox|ko³⁵ lo⁵⁵tiɛ⁵⁵ ko⁵⁵ jiau³⁵ liɛ³⁵ mo⁵⁵ ka³⁵ liau⁵⁵, tiã⁵⁵sɿ⁵⁵tiã⁵⁵sa⁵⁵ liau⁵⁵|||他被人给药吃了，（变得）癫死癫傻的了||38|289|3||||||0..0.1;3..4.1;6..5.1;7..6.1;8..12.4~
 e|bioufdiex lav cairmox hxif dox, dianxsixdianxsax tax gaox|piou³⁵tiɛ⁵⁵ la⁵³ tsʰai²¹mo⁵⁵ ɣɨ³⁵ to⁵⁵, tiã⁵⁵sɿ⁵⁵tiã⁵⁵sa⁵⁵ tʰa⁵⁵ kau⁵⁵|||女孩子家要好好走路，别癫死癫傻的||38|289|3||||||2..5.2;3..7.1;4..4.1;5..11.4;6..10.1~
 e|gof ser duanf tix, aixtax youf dianxqixxieif|ko³⁵ sɤ²¹ tuã³⁵ tʰi⁵⁵, ai⁵⁵tʰa⁵⁵ jiou³⁵ tiã⁵⁵tɕʰi⁵⁵ɕiɛɪ³⁵|||他不能断药，否则又会发癫||38|289|3||||||0..0.1;1..4.1;3..1.2;4..6.2;5..8.1~
@@ -2871,8 +2862,8 @@ e|haxcex dianv|xa⁵⁵tsʰɤ⁵⁵ tiã⁵³|||点菜||38|289|3||||||0..1.1~
 e|nif arsev div nif dor dianv|ni³⁵ a²¹sɤ⁵³ ti⁵³ ni³⁵ to²¹ tiã⁵³|||你要谁你自己点||38|289|3||||||0..0.1;1..2.1;2..1.1;3..3.1;4..4.2~
 e|jiv dianv liaor|tɕi⁵³ tiã⁵³ liau²¹|||几点了？||38|289|3||||||
 e|baf dianv tafcix liaox|pa³⁵ tiã⁵³ tʰa³⁵tsʰɿ⁵⁵ liau⁵⁵|||八点多了||38|289|3||||||2..2.1~
-e|xiafwuv sanx dianvzongx|ɕia³⁵wu⁵³ sã⁵⁵ tiã⁵³tsũ⁵⁵|||下午三点钟||38|289|3||||||0..0.2~
-e|luf dianvzongx zuf liex|lu³⁵ tiã⁵³tsũ⁵⁵ tsu³⁵ liɛ⁵⁵|||六点钟起床||38|289|3||||||2..3.2~
+e|xiafwuv sanx dianvzongx|ɕia³⁵wu⁵³ sã⁵⁵ tiã⁵³tsũ⁵⁵|||下午三点钟||38|289|3||||||0..0.2;2..3.2~
+e|luf dianvzongx zuf liex|lu³⁵ tiã⁵³tsũ⁵⁵ tsu³⁵ liɛ⁵⁵|||六点钟起床||38|289|3||||||1..1.2;2..3.2~
 e|xiexpongx woftux yer dianfkuixdianflaix lanx, lov lav hxir gaf dox pufcir|ɕiɛ⁵⁵pʰũ⁵⁵ wo³⁵tʰu⁵⁵ jiɛ²¹ tiã³⁵kʰuei⁵⁵tiã³⁵lai⁵⁵ lã⁵⁵, lo⁵³ la⁵³ ɣɨ²¹ ka³⁵ to⁵⁵ pʰu³⁵tsʰɿ²¹|||鼎罐里只点里点点个饭，一个人吃都不够||38|290|3||||||0..0.2;1..2.1;5..13.1;8..14.1;9..15.1~
 e|ngaf yer dianrdianxkuix dixxir|ŋa³⁵ jiɛ²¹ tiã²¹tiã⁵⁵kʰuei⁵⁵ ti⁵⁵ɕi²¹|||我只要点点亏饭||38|290|3||||||0..0.1;3..1.2~
 e|gaif tuanr dianrdianxkuix nif bex cov pix cax|kai³⁵ tʰuã²¹ tiã²¹tiã⁵⁵kʰuei⁵⁵ ni³⁵ pɤ⁵⁵ tsʰo⁵³ pʰi⁵⁵ tsʰa⁵⁵|||这点点亏钱你也想买房子？||38|290|3||||||0..0.1;1..4.1;3..5.1;4..6.1;5..9.2~
@@ -2978,7 +2969,7 @@ e|gaif tov gav bur dof box|kai³⁵ tʰo⁵³ ka⁵³ pu²¹ to³⁵ po⁵⁵|||
 e|qierbif yif dof|tɕʰiɛ²¹pi³⁵ ji³⁵ to³⁵|||一摞碗||38|295|3||||||0..2.1~
 e|cixpeix jiv dof|tsʰɿ⁵⁵pʰei⁵⁵ tɕi⁵³ to³⁵|||几摞书||38|295|3||||||0..2.1~
 e|korhar nier lovbif zif henv, nif gox tax dux|kʰo²¹xa²¹ niɛ²¹ lo⁵³pi³⁵ tsɿ³⁵ xẽ⁵³, ni³⁵ ko⁵⁵ tʰa⁵⁵ tu⁵⁵|||阔下的儿子肯哭，你别逗他||38|295|3||||||0..0.2;2..3.2;3..6.1;5..8.1;6..11.1;7..9.1~
-e|befzixkarmongr aof sir dux|pɤ³⁵tsɿ⁵⁵kʰa²¹mũ²¹ au³⁵ sɿ²¹ tu⁵⁵|||二十蔸柏树||38|295|3||||||
+e|befzixkarmongr aof sir dux|pɤ³⁵tsɿ⁵⁵kʰa²¹mũ²¹ au³⁵ sɿ²¹ tu⁵⁵|||二十蔸柏树||38|295|3||||||0..3.2~
 e|gaif duxcair|kai³⁵ tu⁵⁵tsʰai²¹|||这里||38|295|3||||||0..0.1;1..1.1~
 e|aix duxcair|ai⁵⁵ tu⁵⁵tsʰai²¹|||那里||38|295|3||||||0..0.1;1..1.1~
 e|keir duxcair|kʰei²¹ tu⁵⁵tsʰai²¹|||哪里||38|295|3||||||0..0.2~
@@ -3015,7 +3006,7 @@ e|anf ger duanfwuxbifkax duanxwuxtiefbaxkax biev laofrex niex|ã³⁵ kɤ²¹ tu
 e|hof nianv duanf pix|xo³⁵ niã⁵³ tuã³⁵ pʰi⁵⁵|||买两段布||38|297|3||||||0..3.1;1..1.1;3..0.1~
 e|wenrzanx sanx duanf tux liaox|wuẽ²¹tsã⁵⁵ sã⁵⁵ tuã³⁵ tʰu⁵⁵ liau⁵⁵|||读了三段文章||38|297|3||||||0..4.2;3..0.1~
 e|korhar ref duanf dax, gof biouf gav hxir dor gox bor har henr|kʰo²¹xa²¹ zɤ³⁵ tuã³⁵ ta⁵⁵, ko³⁵ piou³⁵ ka⁵³ ɣɨ²¹ to²¹ ko⁵⁵ po²¹ xa²¹ xẽ²¹|||阔下的酒没断，他几个女儿都肯给他买||38|297|3||||||0..0.2;1..3.1;3..4.1;4..7.1;6..8.2;9..15.1~
-e|congfzafqix lox tax duif box|tsʰũ³⁵tsa³⁵tɕʰi⁵⁵ lo⁵⁵ tʰa⁵⁵ tuei³⁵ po⁵⁵|||枪口别对着人||38|297|3||||||1..5.1;2..2.1~
+e|congfzafqix lox tax duif box|tsʰũ³⁵tsa³⁵tɕʰi⁵⁵ lo⁵⁵ tʰa⁵⁵ tuei³⁵ po⁵⁵|||枪口别对着人||38|297|3||||||0..0.2;1..5.1;2..2.1~
 e|lov duif box niev|lo⁵³ tuei³⁵ po⁵⁵ niɛ⁵³|||对着人笑||38|297|3||||||0..2.1~
 e|gaif cixcix arsex dier af box xix nif duif bav|kai³⁵ tsʰɿ⁵⁵tsʰɿ⁵⁵ a²¹sɤ⁵⁵ tiɛ²¹ a³⁵ po⁵⁵ ɕi⁵⁵ ni³⁵ tuei³⁵ pa⁵³|||这字是谁写的？你对对看||38|297|3||||||0..0.1;1..1.1;2..3.1;4..4.1;7..7.1;9..10.1~
 e|gof renf tax ngaf lier gox dax duif|ko³⁵ zẽ³⁵ tʰa⁵⁵ ŋa³⁵ liɛ²¹ ko⁵⁵ ta⁵⁵ tueiɪ³⁵|||她不承认？让我去跟她对||38|297|3||||||1..2.2;3..6.1~
@@ -3035,7 +3026,7 @@ e|miv dongrdongr lof box, ngaf haxcex banf hur|mi⁵³ tũ²¹tũ²¹ lo³⁵ po
 e|aix bovlirdiex dongrdongxkuxlixhar bor hurpar tuf cerzav lar|ai⁵⁵ po⁵³li²¹tiɛ⁵⁵ tũ²¹tũ⁵⁵kʰu⁵⁵li⁵⁵xa²¹ po²¹ xu²¹pʰa²¹ tʰu³⁵ tsʰɤ²¹tsa⁵³ la²¹|||那些孩子们打着光胴胴在河里洗澡||38|298|3||||||0..0.1;1..2.3;4..11.1;6..13.2;7..10.1~
 e|cer guanxzix nganx gaif pif har mor dongrdor|tsʰɤ²¹ kuã⁵⁵tsɿ⁵⁵ ŋã⁵⁵ kai³⁵ pʰi³⁵ xa²¹ mo²¹ tũ²¹to²¹|||安水管这堵墙要打通||38|299|3||||||0..1.1;3..3.1;5..7.1~
 e|loftiex dongr liaor, zirhxer her diuf|lo³⁵tʰiɛ⁵⁵ tũ²¹ liau²¹, tsɿ²¹ɣɤ²¹ xɤ²¹ tiu³⁵|||口袋通了，大米漏出来了||38|299|3||||||0..0.2;3..6.1;5..9.2~
-e|suivnir horlier pif gar nier dongrqixdongrgaf hur bor|suei⁵³ni²¹ xo²¹liɛ²¹ pʰi³⁵ ka²¹ niɛ²¹ tũ²¹tɕʰi⁵⁵tũ²¹ka³⁵ xu²¹ po²¹|||用水泥把墙上的洞里洞洞糊上||38|299|3||||||0..1.2;1..0.1;3..5.1;4..6.1~
+e|suivnir horlier pif gar nier dongrqixdongrgaf hur bor|suei⁵³ni²¹ xo²¹liɛ²¹ pʰi³⁵ ka²¹ niɛ²¹ tũ²¹tɕʰi⁵⁵tũ²¹ka³⁵ xu²¹ po²¹|||用水泥把墙上的洞里洞洞糊上||38|299|3||||||0..1.2;1..0.1;3..5.1;4..6.1;5..7.4~
 e|nif nianfnganv gar lafbiex dongrqixdongrgaf hev bor qiev rix|ni³⁵ niã³⁵ŋã⁵³ ka²¹ la³⁵piɛ⁵⁵ tũ²¹tɕʰi⁵⁵tũ²¹ka³⁵ xɤ⁵³ po²¹ tɕʰiɛ⁵³ zɿ⁵⁵|||你窗户上戳些眼里眼眼干什么？||38|299|3||||||0..0.1;7..11.2~
 e|aif lav dongrqixdongrgaf manx liaox, hxif xixlanx|ai³⁵ la⁵³ tũ²¹tɕʰi⁵⁵tũ²¹ka³⁵ mã⁵⁵ liau⁵⁵, ɣɨ³⁵ ɕi⁵⁵lã⁵⁵|||那条路坑里坑坑满了，不好走||38|299|3||||||1..2.1;5..12.1;6..10.2~
 e|haxcex wov mor caf liaox cer woftux laf dongx dongv nier|xa⁵⁵tsʰɤ⁵⁵ wo⁵³ mo²¹ tsʰa³⁵ liau⁵⁵ tsʰɤ²¹ wo³⁵tʰu⁵⁵ la³⁵ tũ⁵⁵ tũ⁵³ niɛ²¹|||菜洗好了还（要）在水里过一下||38|299|3||||||0..0.1;3..2.1;5..9.1;6..10.1;7..12.1;8..13.1~
@@ -3043,7 +3034,7 @@ e|gof huafqix liaox jiour zafqix dongv bor xir|ko³⁵ xua³⁵tɕʰi⁵⁵ liau
 e|gof dongvdongv zixgex box zaor|ko³⁵ tũ⁵³tũ⁵³ tsɿ⁵⁵kɤ⁵⁵ po⁵⁵ tsau²¹|||他嗵嗵地往前头走了||38|299|3||||||0..0.1;4..7.2~
 e|pofgax lir xir dongv dar mer nif sevlir dor|pʰo³⁵ka⁵⁵ li²¹ ɕi²¹ tũ⁵³ ta²¹ mɤ²¹ ni³⁵ sɤ⁵³li²¹ to²¹|||如果老师讲的你不懂的话你要问||38|299|3||||||0..2.2;1..4.1;2..5.1;6..11.1;8..12.1~
 e|gaif bovlir dongvweif, loxdiex gufsex zerdaof liex gof dor zaor|kai³⁵ po⁵³li²¹ tũ⁵³wuei³⁵, lo⁵⁵tiɛ⁵⁵ ku³⁵sɤ⁵⁵ tsɤ²¹tau³⁵ liɛ⁵⁵ ko³⁵ to²¹ tsau²¹|||这孩子懂味，人家脸色难看了她自己就走了||38|299|3||||||0..0.1;1..1.2;3..6.2;4..8.2;7.2.14.2;9..17.2~
-e|sovper dongvdongv|so⁵³pʰɤ²¹ tũ⁵³tũ⁵³|||雾沉沉||38|299|3||||||
+e|sovper dongvdongv|so⁵³pʰɤ²¹ tũ⁵³tũ⁵³|||雾沉沉||38|299|3||||||0.2.0.3~
 e|safgeix dongvdongv|sa³⁵kei⁵⁵ tũ⁵³tũ⁵³|||热气腾腾||38|299|3||||||
 e|nif gox ref qivmor cuaif dox gof hur tax|ni³⁵ ko⁵⁵ zɤ³⁵ tɕʰi⁵³mo²¹ tsʰuai³⁵ to⁵⁵ ko³⁵ xu²¹ tʰa⁵⁵|||你怎么劝他酒，他都不喝||38|300|3||||||0..0.1;1..4.1;2..5.1;3..1.2;5..8.1;6..7.1;7..10.1~
 e|gof ngax bor caf dax, ngaf gex cux hxif tax|ko³⁵ ŋa⁵⁵ po²¹ tsʰa³⁵ ta⁵⁵, ŋa³⁵ kɤ⁵⁵ tsʰu⁵⁵ ɣɨ³⁵ tʰa⁵⁵|||她对我不好，我不去她家||38|300|3||||||1..2.1;3..4.1;4..3.1;5..6.1;7..10.1~
@@ -3066,7 +3057,7 @@ e|nierbar ngax guanvzoux hxif xix taxyer|niɛ²¹pa²¹ ŋa⁵⁵ kuã⁵³tsou�
 e|ngaf korhar dax taxyex, yir liaor sar lircir taif|ŋa³⁵ kʰo²¹xa²¹ ta⁵⁵ tʰa⁵⁵jiɛ⁵⁵, ji²¹ liau²¹ sa²¹ li²¹tsʰɿ²¹ tʰai³⁵|||我和阔下合不来，见了没有话说的||38|300|3||||||0..0.1;1..2.2;4..8.1;5..9.1;7..13.2;8..10.2~
 e|gof aix bovlir zaofniex xix yir liex tafloxlofbuxcer bievlir diuf|ko³⁵ ai⁵⁵ po⁵³li²¹ tsau³⁵niɛ⁵⁵ ɕi⁵⁵ ji²¹ liɛ⁵⁵ tʰa³⁵lo⁵⁵lo³⁵pu⁵⁵tsʰɤ²¹ piɛ⁵³li²¹ tiu³⁵|||她看见那孩子可怜的样子，不由得泪水掉下来了||38|300|3||||||1..3.1;2..4.2;3..6.2;5..1.2;9..19.2~
 e|gaif sirtier ngax dor lax niex lier qier jir dof, ngaf taflox|kai³⁵ sɿ²¹tʰiɛ²¹ ŋa⁵⁵ to²¹ la⁵⁵ niɛ⁵⁵ liɛ²¹ tɕʰiɛ²¹ tɕi²¹ to³⁵, ŋa³⁵ tʰa³⁵lo⁵⁵|||这块田要我一天耕完，我无法||38|300|3||||||0..0.1;1..2.1;2..4.1;3..3.1;4..5.1;5..6.1;7..7.1;8..8.1;10..10.1;11..11.2~
-e|tuanr congf niex sar ngaf taflongx, nif anx nierbar dax sevlir dor|tʰuã²¹ tsʰũ³⁵ niɛ⁵⁵ sa²¹ ŋa³⁵ tʰa³⁵lũ⁵⁵, ni³⁵ ã⁵⁵ niɛ²¹pa²¹ ta⁵⁵ sɤ⁵³li²¹ to²¹|||借钱的事我做不了主，你要问我父母||38|300|3||||||1..0.2;3..3.1;4..4.1;6..10.1;8..14.2;11..11.1~
+e|tuanr congf niex sar ngaf taflongx, nif anx nierbar dax sevlir dor|tʰuã²¹ tsʰũ³⁵ niɛ⁵⁵ sa²¹ ŋa³⁵ tʰa³⁵lũ⁵⁵, ni³⁵ ã⁵⁵ niɛ²¹pa²¹ ta⁵⁵ sɤ⁵³li²¹ to²¹|||借钱的事我做不了主，你要问我父母||38|300|3||||||1..0.2;3..3.1;4..4.1;5..5.4;6..10.1;8..14.2;11..11.1~
 e|kexwox afdaxmav goxgoxmav taxbiex|kʰɤ⁵⁵wo⁵⁵ a³⁵ta⁵⁵ma⁵³ ko⁵⁵ko⁵⁵ma⁵³ tʰa⁵⁵piɛ⁵⁵|||干力气活女的不如男的||38|300|3||||||3..6.2~
 e|lavhxif cexcix ongr taxbiex|la⁵³ɣɨ³⁵ tsʰɤ⁵⁵tsʰɿ⁵⁵ wũ²¹ tʰa⁵⁵piɛ⁵⁵|||走路不如坐车||38|300|3||||||0..0.2;2..4.1;3..2.2~
 e|ngaf laix sar xief, sef cux gercif taxbiex|ŋa³⁵ lai⁵⁵ sa²¹ ɕiɛ³⁵, sɤ³⁵ tsʰu⁵⁵ kɤ²¹tsʰɿ³⁵ tʰa⁵⁵piɛ⁵⁵|||我今天有事，没有空上你家玩儿||38|300|3||||||0..0.1;1..1.2;2..4.1;3..3.1;5..11.1;6..12.1;7..6.2~
@@ -3111,7 +3102,7 @@ e|lax tax qix|la⁵⁵ tʰa⁵⁵ tɕʰi⁵⁵|||一百斤||38|302|3||||||1..0.2
 e|sixlanxkaxpeix tax koxkix, yif sir jiv tianx dox lax pix tax mor caf tif|sɿ⁵⁵lã⁵⁵kʰa⁵⁵pʰei⁵⁵ tʰa⁵⁵ kʰo⁵⁵kʰɨ⁵⁵, ji³⁵ sɿ²¹ tɕi⁵³ tʰiã⁵⁵ to⁵⁵ la⁵⁵ pʰi⁵⁵ tʰa⁵⁵ mo²¹ tsʰa³⁵ tʰi³⁵|||土花铺盖难织，十几天都织不好一床||38|302|3||||||2..4.1;6..9.1;7..10.1;12..13.1~
 e|qiour laf dioux, tax box|tɕʰiou²¹ la³⁵ tiu⁵⁵, tʰa⁵⁵ po⁵⁵|||球扔过来了，接着！||38|302|3||||||3..6.1;4..7.1~
 e|sef biouf taxgarlaxgar, gof qivmor liaor|sɤ³⁵ piou³⁵ tʰa⁵⁵ka²¹la⁵⁵ka²¹, ko³⁵ tɕʰi⁵³mo²¹ liau²¹|||你女儿痴痴呆呆的，她怎么了？||38|302|3||||||2..3.4;4..10.2~
-e|ngaf kar tongr lax niex bex liex taxgarlaxgar liaor|ŋa³⁵ kʰa²¹ tʰũ²¹ la⁵⁵ niɛ⁵⁵ pɤ⁵⁵ liɛ⁵⁵ tʰa⁵⁵ka²¹la⁵⁵ka²¹ liau²¹|||我搬了一天木头，恼火三天的了||38|302|3||||||0..0.1;1.2.5.2;3..3.1;4..4.1;7..8.4~
+e|ngaf kar tongr lax niex bex liex taxgarlaxgar liaor|ŋa³⁵ kʰa²¹ tʰũ²¹ la⁵⁵ niɛ⁵⁵ pɤ⁵⁵ liɛ⁵⁵ tʰa⁵⁵ka²¹la⁵⁵ka²¹ liau²¹|||我搬了一天木头，恼火三天的了||38|302|3||||||0..0.1;1.2.5.2;3..3.1;4..4.1;5..1.1;7..8.4~
 e|hxextaxhaxcex taxlaxsef henv|ɣɤ⁵⁵tʰa⁵⁵xa⁵⁵tsʰɤ⁵⁵ tʰa⁵⁵la⁵⁵sɤ³⁵ xẽ⁵³|||叶子菜肯折耗||38|302|3||||||0..0.3;1..4.2~
 e|gaif sir yanx liex taxlaxsef liaox, lax sux dox taof|kai³⁵ sɿ²¹ jiã⁵⁵ liɛ⁵⁵ tʰa⁵⁵la⁵⁵sɤ³⁵ liau⁵⁵, la⁵⁵ su⁵⁵ to⁵⁵ tʰaiu³⁵|||这肉腌后折耗了，都没有一碗了||38|302|3||||||0..0.1;1..1.1;4..4.2;6..11.1;7..12.1;8..8.1;9..9.2~
 e|tax lax niex tax lax niex|tʰa⁵⁵ la⁵⁵ niɛ⁵⁵ tʰa⁵⁵ la⁵⁵ niɛ⁵⁵|||似笑非笑||38|303|3||||||
@@ -3120,7 +3111,7 @@ e|gaif rar taxsexlaxhuix, huix longx mor hof tix|kai³⁵ za²¹ tʰa⁵⁵sɤ�
 e|gof yer lax niex rix liex laoxhox liex taxsexlaxhuix mor sar dox lir taxcer|ko³⁵ jiɛ²¹ la⁵⁵ niɛ⁵⁵ zɿ⁵⁵ liɛ⁵⁵ lau⁵⁵xo⁵⁵ liɛ⁵⁵ tʰa⁵⁵sɤ⁵⁵la⁵⁵xuei⁵⁵ mo²¹ sa²¹ to⁵⁵ li²¹ tʰa⁵⁵tsʰɤ²¹|||他干了一天活儿累得蔫头耷脑的，话都不愿说||38|303|3||||||0..0.1;2..3.1;3..4.1;4..1.1;6..7.1;10..15.1;11..16.1;12..19.1~
 e|ngaf laix zuf liex jiour taxzer lier, niexkaxxixlanx|ŋa³⁵ lai⁵⁵ tsu³⁵ liɛ⁵⁵ tɕiou²¹ tʰa⁵⁵tsɤ²¹ liɛ²¹, niɛ⁵⁵kʰa⁵⁵ɕi⁵⁵lã⁵⁵|||我今天一起床就作呕，不舒服||38|303|3||||||0..0.1;1..1.2;2..4.2;5..7.2~
 e|nif korhar zanx bor tax lir, ngaf gox niex mirzif xix liaox dor taxzer|ni³⁵ kʰo²¹xa²¹ tsã⁵⁵ po²¹ tʰa⁵⁵ li²¹, ŋa³⁵ ko⁵⁵ niɛ⁵⁵ mi²¹tsɿ³⁵ ɕi⁵⁵ liau⁵⁵ to²¹ tʰa⁵⁵tsɤ²¹|||你别提阔下，我听到他的名字都作呕||38|303|3||||||0..0.1;1..3.2;6..6.1;7..9.1;10..7.1;13..14.2~
-e|ngaf niex mergur hongxxirlanf, lafxiex lafxiex taxzergaflax|ŋa³⁵ niɛ⁵⁵ mɤ²¹ku²¹ xũ⁵⁵ɕi²¹lã³⁵, la³⁵ɕiɛ⁵⁵ la³⁵ɕiɛ⁵⁵ tʰa⁵⁵tsɤ²¹ka³⁵la⁵⁵|||我的肚子不舒服，一阵一阵作呕作呕的||38|303|3||||||0..0.1;1..1.1;2..2.2;4..10.2;5..8.2;6..12.4~
+e|ngaf niex mergur hongxxirlanf, lafxiex lafxiex taxzergaflax|ŋa³⁵ niɛ⁵⁵ mɤ²¹ku²¹ xũ⁵⁵ɕi²¹lã³⁵, la³⁵ɕiɛ⁵⁵ la³⁵ɕiɛ⁵⁵ tʰa⁵⁵tsɤ²¹ka³⁵la⁵⁵|||我的肚子不舒服，一阵一阵作呕作呕的||38|303|3||||||0..0.1;1..1.1;2..2.2;3..4.3;4..10.2;5..8.2;6..12.4~
 e|ngaf gox yir liaor dox taxzergaflax|ŋa³⁵ ko⁵⁵ ji²¹ liau²¹ to⁵⁵ tʰa⁵⁵tsɤ²¹ka³⁵la⁵⁵|||我看见她都作呕作呕的||38|303|3||||||0..0.1;2..1.2;4..4.1;5..5.4~
 e|parpux dox zif liaox, aixdox gaif davzer yer taxzergaflax rix|pʰa²¹pʰu⁵⁵ to⁵⁵ tsɿ³⁵ liau⁵⁵, ai⁵⁵to⁵⁵ kai³⁵ ta⁵³tsɤ²¹ jiɛ²¹ tʰa⁵⁵tsɤ²¹ka³⁵la⁵⁵ zɿ⁵⁵|||都做爷爷了，还做这种作呕作呕的事||38|303|3||||||0..2.2;1..0.1;4..6.1;5..8.1;8..10.4;9..7.1~
 e|gof taxcixlaxcix, lafxiex sar laf zex lir larnief|ko³⁵ tʰa⁵⁵tsʰɿ⁵⁵la⁵⁵tsʰɿ⁵⁵, la³⁵ɕiɛ⁵⁵ sa²¹ la³⁵ tsɤ⁵⁵ li²¹ la²¹niɛ³⁵|||他要忙不紧的，半天才说一句话||38|303|3||||||0..0.1;1..1.4;3..13.1;4..11.1;5..12.1;6..10.1~
@@ -3201,7 +3192,7 @@ e|longxduxbaiv korhar nier parpux taof|lũ⁵⁵tu⁵⁵pai⁵³ kʰo²¹xa²¹ 
 e|arpif tairtair|a²¹pʰi³⁵ tʰai²¹tʰai²¹|||酸台台（形容气味或味道非常酸）||38|307|3||||||0..0.1~
 e|mefwof tairtair|mɤ³⁵wo³⁵ tʰai²¹tʰai²¹|||阴沉沉||38|307|3||||||
 e|mianrhuar taorzir|miã²¹xua²¹ tʰau²¹tsɿ²¹|||棉花桃子||38|307|3||||||0..0.2;1..2.2~
-e|sixbax taorhongrser loxongxmav daf box bav bor xirlanf|sɿ⁵⁵pa⁵⁵ tʰau²¹xũ²¹sɤ²¹ lo⁵⁵wũ⁵⁵ma⁵³ ta³⁵ po⁵⁵ pa⁵³ po²¹ ɕi²¹lã³⁵|||桃红色的衣服，年纪大的人穿着不好看||38|307|3||||||0..4.2;3..12.1;4..13.1;5..16.1;7..14.2~
+e|sixbax taorhongrser loxongxmav daf box bav bor xirlanf|sɿ⁵⁵pa⁵⁵ tʰau²¹xũ²¹sɤ²¹ lo⁵⁵wũ⁵⁵ma⁵³ ta³⁵ po⁵⁵ pa⁵³ po²¹ ɕi²¹lã³⁵|||桃红色的衣服，年纪大的人穿着不好看||38|307|3||||||0..4.2;1..0.3;2..7.5;3..12.1;4..13.1;5..16.1;7..14.2~
 e|zirhxer taor|tsɿ²¹ɣɤ²¹ tʰau²¹|||淘米||38|307|3||||||0..1.1~
 e|aix qifbux tuf arsarzir xief, nif cairmof laox taordor|ai⁵⁵ tɕʰi³⁵pu⁵⁵ tʰu³⁵ a²¹sa²¹tsɿ²¹ ɕiɛ³⁵, ni³⁵ tsʰai²¹mo³⁵ lau⁵⁵ tʰau²¹to²¹|||那黄豆里有沙子，你要好好淘一下||38|307|3||||||0..0.1;1..1.2;2..3.1;3..5.2;5..8.1;6..10.2~
 e|cuv jiefrix nganrhox laox taovqir, tuanr sivcir taif|tsʰu⁵³ tɕiɛ³⁵zɿ⁵⁵ ŋã²¹xo⁵⁵ lau⁵⁵ tʰau⁵³tɕʰi²¹, tʰuã²¹ sɿ⁵³tsʰɿ²¹ tʰai³⁵|||在家干活儿刚好讨一个吃，没有钱用||38|307|3||||||0..1.1;1..2.2;3..8.2;5..14.1;7..12.2~
@@ -3218,7 +3209,7 @@ e|cox tanxniex cermongf laox xief|tsʰo⁵⁵ tʰã⁵⁵niɛ⁵⁵ tsʰɤ²¹m�
 e|liv qier jif liaox, wuf tanxniex pox liex dor huf|li⁵³ tɕʰiɛ²¹ tɕi³⁵ liau⁵⁵, wu³⁵ tʰã⁵⁵niɛ⁵⁵ pʰo⁵⁵ liɛ⁵⁵ to²¹ xu³⁵|||地耕完了，可以把牛放到翻背去了||38|308|3||||||1..1.1;2..2.2;4..8.1;6..9.1~
 e|ref yif tanr|zɤ³⁵ ji³⁵ tʰã²¹|||一坛酒||38|308|3||||||0..2.1;1..0.1~
 e|nif rix tax, seftaxpar tax tanr|ni³⁵ zɿ⁵⁵ tʰa⁵⁵, sɤ³⁵tʰa⁵⁵pʰa²¹ tʰa⁵⁵ tʰã²¹|||你不做，别在旁边谈||38|308|3||||||0..0.1;1..2.1;2..1.1;3..6.2;4..4.1~
-e|baixdiex tanrgongx tax gercif, lox tanr dor xif gev|pai⁵⁵tiɛ⁵⁵ tʰã²¹kũ⁵⁵ tʰa⁵⁵ kɤ²¹tsʰɿ³⁵, lo⁵⁵ tʰã²¹ to²¹ ɕi³⁵ kɤ⁵³|||小孩别玩弹弓，怕弹着人||38|308|3||||||2..2.1;3..3.1;4..10.1;8..7.1~
+e|baixdiex tanrgongx tax gercif, lox tanr dor xif gev|pai⁵⁵tiɛ⁵⁵ tʰã²¹kũ⁵⁵ tʰa⁵⁵ kɤ²¹tsʰɿ³⁵, lo⁵⁵ tʰã²¹ to²¹ ɕi³⁵ kɤ⁵³|||小孩别玩弹弓，怕弹着人||38|308|3||||||1..4.2;2..2.1;3..3.1;4..10.1;8..7.1~
 e|mianrhuar tanr|miã²¹xua²¹ tʰã²¹|||弹棉花||38|308|3||||||0..1.2~
 e|gof jiefmixtir horlier ngax kaxtixkex gar laf dongx tanr lier|ko³⁵ tɕiɛ³⁵mi⁵⁵tʰi²¹ xo²¹liɛ²¹ ŋa⁵⁵ kʰa⁵⁵tʰi⁵⁵kʰɤ⁵⁵ ka²¹ la³⁵ tũ⁵⁵ tʰã²¹ liɛ²¹|||他用手指头在我额头上弹了一下||38|308|3||||||0..0.1;1..2.3;2..1.1;3..6.1;4..7.2;6..12.1;7..13.1~
 e|korhar aix biouf diefkaxlax xix haov rour liex gof gox tanrtir liaox|kʰo²¹xa²¹ ai⁵⁵ piou³⁵ tiɛ³⁵kʰa⁵⁵la⁵⁵ ɕi⁵⁵ xau⁵³ zɿu²¹ liɛ⁵⁵ ko³⁵ ko⁵⁵ tʰã²¹tʰi²¹ liau⁵⁵|||阔下知道那女孩子品行不好之后，把她甩了||38|309|3||||||0..0.2;1..4.1;5.2.2.2;10..17.1~
@@ -3236,11 +3227,11 @@ e|mefzer tenf tenr daf|mɤ³⁵tsɤ²¹ tʰẽ³⁵ tʰẽ²¹ ta³⁵|||雨停�
 e|ngax longrsanx niex niex tenr liaor mor jirsouv bor songxkox laxniex|ŋa⁵⁵ lũ²¹sã⁵⁵ niɛ⁵⁵ niɛ⁵⁵ tʰẽ²¹ liau²¹ mo²¹ tɕi²¹sou⁵³ po²¹ sũ⁵⁵kʰo⁵⁵ la⁵⁵niɛ⁵⁵|||我在龙山停了两天才回吉首||38|309|3||||||0..0.1;1..2.2;2..6.1;3..7.1;7..10.2;9..9.1;10..8.1~
 e|aix cexzix laxminr tar tenr bor|ai⁵⁵ tsʰɤ⁵⁵tsɿ⁵⁵ la⁵⁵mĩ²¹ tʰa²¹ tʰẽ²¹ po²¹|||把那车停在门口||38|309|3||||||0..1.1;1..2.1;2..5.1~
 e|arkox gox buv hurpar taf tenr bor lar huf|a²¹kʰo⁵⁵ ko⁵⁵ pu⁵³ xu²¹pʰa²¹ tʰa³⁵ tʰẽ²¹ po²¹ la²¹ xu³⁵|||哥哥把船停在了岸边||38|309|3||||||0..0.2;2..3.1;6.2.5.1~
-e|cuv taif, ngaf cuxzongx dox tux jix buvcer jiour tenrxiaof liaox|tsʰu⁵³ tʰai³⁵, ŋa³⁵ tsʰu⁵⁵tsũ⁵⁵ to⁵⁵ tʰu⁵⁵ tɕi⁵⁵ pu⁵³tsʰɤ²¹ tɕiou²¹ tʰẽ²¹ɕiau³⁵ liau⁵⁵|||家里穷，我初中都没读完就停学了||38|309|3||||||2..4.1;4..7.1;5..9.1;6..10.1;9..12.2~
+e|cuv taif, ngaf cuxzongx dox tux jix buvcer jiour tenrxiaof liaox|tsʰu⁵³ tʰai³⁵, ŋa³⁵ tsʰu⁵⁵tsũ⁵⁵ to⁵⁵ tʰu⁵⁵ tɕi⁵⁵ pu⁵³tsʰɤ²¹ tɕiou²¹ tʰẽ²¹ɕiau³⁵ liau⁵⁵|||家里穷，我初中都没读完就停学了||38|309|3||||||2..4.1;3..5.2;4..7.1;5..9.1;6..10.1;9..12.2~
 e|nif niex gongxzor tenrqianxlofbanx liaox mer ngaf jioux cur taxdour|ni³⁵ niɛ⁵⁵ kũ⁵⁵tso²¹ tʰẽ²¹tɕʰiã⁵⁵lo³⁵pã⁵⁵ liau⁵⁵ mɤ²¹ ŋa³⁵ tɕiou⁵⁵ tsʰu²¹ tʰa⁵⁵tou²¹|||你的工作停腔落板了的话我就不要愁了||38|310|3||||||0..0.1;1..1.1;2..2.2;6..11.1~
 e|yerrix jiv dar nief, ngaf mergur tuf tenrqianxlofbanxdax|jiɛ²¹zɿ⁵⁵ tɕi⁵³ ta²¹ niɛ³⁵, ŋa³⁵ mɤ²¹ku²¹ tʰu³⁵ tʰẽ²¹tɕʰiã⁵⁵lo³⁵pã⁵⁵ta⁵⁵|||事情还没做完，我心里不会停腔落板||38|310|3||||||1..5.1;2..3.1;4..7.1;6..9.1~
-e|xiaov gev lief gar tenrtenrtongrtongr mor qiev yex lax, aix arrex mefmongr daxzer|ɕiau⁵³ kɤ⁵³ liɛ³⁵ ka²¹ tʰẽ²¹tʰẽ²¹tʰũ²¹tʰũ²¹ mo²¹ tɕʰiɛ⁵³ jiɛ⁵⁵ la⁵⁵, ai⁵⁵ a²¹zɤ⁵⁵ mɤ³⁵mũ²¹ ta⁵⁵tsɤ²¹|||不知他们在楼上叮叮咚咚地拖什么，那声音像打雷一样||38|310|3||||||0..0.2;1..2.2;2..5.1;3..6.1;6..13.2;8..4.1;9..16.1;12..22.2~
-e|meftaxcer tenrtenrtongrtongr mor lafxiex mefmongr lier|mɤ³⁵tʰa⁵⁵tsʰɤ²¹ tʰẽ²¹tʰẽ²¹tʰũ²¹tʰũ²¹ mo²¹ la³⁵ɕiɛ⁵⁵ mɤ³⁵mũ²¹ liɛ²¹|||雷公叮叮咚咚地响了一阵子||38|310|3||||||0..0.2;3..9.2~
+e|xiaov gev lief gar tenrtenrtongrtongr mor qiev yex lax, aix arrex mefmongr daxzer|ɕiau⁵³ kɤ⁵³ liɛ³⁵ ka²¹ tʰẽ²¹tʰẽ²¹tʰũ²¹tʰũ²¹ mo²¹ tɕʰiɛ⁵³ jiɛ⁵⁵ la⁵⁵, ai⁵⁵ a²¹zɤ⁵⁵ mɤ³⁵mũ²¹ ta⁵⁵tsɤ²¹|||不知他们在楼上叮叮咚咚地拖什么，那声音像打雷一样||38|310|3||||||0..0.2;1..2.2;2..5.1;3..6.1;4..7.4;6..13.2;8..4.1;9..16.1;12..22.2~
+e|meftaxcer tenrtenrtongrtongr mor lafxiex mefmongr lier|mɤ³⁵tʰa⁵⁵tsʰɤ²¹ tʰẽ²¹tʰẽ²¹tʰũ²¹tʰũ²¹ mo²¹ la³⁵ɕiɛ⁵⁵ mɤ³⁵mũ²¹ liɛ²¹|||雷公叮叮咚咚地响了一阵子||38|310|3||||||0..0.2;1..2.4;3..9.2~
 e|laxminr tongf tiux, tenv liex|la⁵⁵mĩ²¹ tʰũ³⁵ tʰiu⁵⁵, tʰẽ⁵³ liɛ⁵⁵|||门打不开了，（把它）撞了||38|310|3||||||0..0.1;1..3.1~
 e|korhar gox gex havlier hongxbax gar tenv sir liaor|kʰo²¹xa²¹ ko⁵⁵ kɤ⁵⁵ xa⁵³liɛ²¹ xũ⁵⁵pa⁵⁵ ka²¹ tʰẽ⁵³ sɿ²¹ liau²¹|||阔下把他的狗在壁板上撞死了||38|310|3||||||0..0.2;1..2.2;3..5.1~
 e|nif mor loxcixbax, yerrix aixdox bovlirdier tenf|ni³⁵ mo²¹ lo⁵⁵tsʰɿ⁵⁵pa⁵⁵, jiɛ²¹zɿ⁵⁵ ai⁵⁵to⁵⁵ po⁵³li²¹tiɛ²¹ tʰẽ³⁵|||你是大人，干活还等小孩子家||38|310|3||||||0..0.1;3..5.2;4..7.1~
@@ -3341,7 +3332,7 @@ e|anf cov nier gev cov dax tiexbixgerdif|ã³⁵ tsʰo⁵³ niɛ²¹ kɤ⁵³ ts
 e|tiexbixgerdifzuxzux mor caf|tʰiɛ⁵⁵pi⁵⁵kɤ²¹ti³⁵tsu⁵⁵tsu⁵⁵ mo²¹ tsʰa³⁵|||面对面站好||38|315|3||||||2..4.1~
 e|anf niex hxix dax tiexbixgerdif ongr bor|ã³⁵ niɛ⁵⁵ ɣɨ⁵⁵ ta⁵⁵ tʰiɛ⁵⁵pi⁵⁵kɤ²¹ti³⁵ wũ²¹ po²¹|||我们两个面对面坐着||38|315|3||||||0.2.0.2;5..7.1;6..8.1~
 e|baoxbux tiexperhar liaor, cairmox laox lanrlanf dox|pau⁵⁵pu⁵⁵ tʰiɛ⁵⁵pʰɤ²¹xa²¹ liau²¹, tsʰai²¹mo⁵⁵ lau⁵⁵ lã²¹lã³⁵ to⁵⁵|||玉米打虫了，要好好晒一下||38|315|3||||||0..0.2;1..2.2;3..7.2;5..9.1;6..6.1~
-e|korhar tiersardongxdongx, bioufdiex gox dax sar lir gev|kʰo²¹xa²¹ tʰiɛ²¹sa²¹tũ⁵⁵tũ⁵⁵, piou³⁵tiɛ⁵⁵ ko⁵⁵ ta⁵⁵ sa²¹ li²¹ kɤ⁵³|||阔下痞话翻天的，女孩子们不敢跟他说话||38|316|3||||||0..0.2;3..15.1;5..17.1;6..16.1~
+e|korhar tiersardongxdongx, bioufdiex gox dax sar lir gev|kʰo²¹xa²¹ tʰiɛ²¹sa²¹tũ⁵⁵tũ⁵⁵, piou³⁵tiɛ⁵⁵ ko⁵⁵ ta⁵⁵ sa²¹ li²¹ kɤ⁵³|||阔下痞话翻天的，女孩子们不敢跟他说话||38|316|3||||||0..0.2;1..2.4;3..15.1;5..17.1;6..16.1~
 e|paxgux tief|pʰa⁵⁵ku⁵⁵ tʰiɛ³⁵|||摘辣子||38|316|3||||||0..1.2;1..0.1~
 e|kaxpeix tief tax|kʰa⁵⁵pʰei⁵⁵ tʰiɛ³⁵ tʰa⁵⁵|||别摘花||38|316|3||||||0..2.1;1..1.1;2..0.1~
 e|baxbax nif lier tief, anf rix hur|pa⁵⁵pa⁵⁵ ni³⁵ liɛ²¹ tʰiɛ³⁵, ã³⁵ zɿ⁵⁵ xu²¹|||粑粑你来出，我们做||38|316|3||||||0..0.2;1..2.1;4..6.2;5..8.1~
@@ -3387,7 +3378,7 @@ e|nif barzir tixkex xiexqixsiv bor tov liex mor xifgaxlaix zif caivxir|ni³⁵ p
 e|nif sarrur tav, sef arbax nix koxbax gar liex toiv|ni³⁵ sa²¹zu²¹ tʰa⁵³, sɤ³⁵ a²¹pa⁵⁵ ni⁵⁵ kʰo⁵⁵pa⁵⁵ ka²¹ liɛ⁵⁵ tʰoɪ⁵³|||你不听话，你父亲要敲你的头||38|318|3||||||0..0.1;1..2.2;4..6.2;5..10.1;6..12.1~
 e|tov laf bux niex sixbax|tʰo⁵³ la³⁵ pu⁵⁵ niɛ⁵⁵ sɿ⁵⁵pa⁵⁵|||一箱子的衣服||38|318|3||||||0..1.2;1..0.1;4..4.2~
 e|tov sox bux niex cixpeix|tʰo⁵³ so⁵⁵ pu⁵⁵ niɛ⁵⁵ tsʰɿ⁵⁵pʰei⁵⁵|||三箱子的书||38|318|3||||||0..1.2;1..0.1;4..4.1~
-e|songfgax bif zux bianx bif bianx tofdox|sũ³⁵ka⁵⁵ pi³⁵ tsu⁵⁵ piã⁵⁵ pi³⁵ piã⁵⁵ tʰo³⁵to⁵⁵|||舂碓时要一边舂一边搅||38|318|3||||||0..1.1;3..4.2;5..7.2~
+e|songfgax bif zux bianx bif bianx tofdox|sũ³⁵ka⁵⁵ pi³⁵ tsu⁵⁵ piã⁵⁵ pi³⁵ piã⁵⁵ tʰo³⁵to⁵⁵|||舂碓时要一边舂一边搅||38|318|3||||||0..1.1;1..0.1;3..4.2;5..7.2~
 e|cuv xiefxiexmuvxief taif, covminrzuf toftoxsoxsuaiv|tsʰu⁵³ ɕiɛ³⁵ɕiɛ⁵⁵mu⁵³ɕiɛ³⁵ tʰai³⁵, tsʰo⁵³mĩ²¹tsu³⁵ tʰo³⁵tʰo⁵⁵so⁵⁵suai⁵³|||家里没有（喂）家禽家畜，出门脱脱甩甩的||38|318|3||||||1..7.4;2..2.2;3..12.2;4..14.4~
 e|nif nianrborxif caf mor tof tofjiaox dax niex|ni³⁵ niã²¹po²¹ɕi³⁵ tsʰa³⁵ mo²¹ tʰo³⁵ tʰo³⁵tɕiau⁵⁵ ta⁵⁵ niɛ⁵⁵|||你感冒好没好脱绞？||38|318|3||||||0..0.1;2..3.1;4..4.1~
 e|tofhur liaox xix nianrkuaif niex|tʰo³⁵xu²¹ liau⁵⁵ ɕi⁵⁵ niã²¹kʰuai³⁵ niɛ⁵⁵|||脱伏了兴许凉快些||38|318|3||||||
@@ -3411,7 +3402,7 @@ e|gaif cixcix gav bur sef ngax lafgux mor tux xiex|kai³⁵ tsʰɿ⁵⁵tsʰɿ�
 e|gaif cixpeix lax peix af box xix caf, nif laox tuxdox|kai³⁵ tsʰɿ⁵⁵pʰei⁵⁵ la⁵⁵ pʰei⁵⁵ a³⁵ po⁵⁵ ɕi⁵⁵ tsʰa³⁵, ni³⁵ lau⁵⁵ tʰu⁵⁵to⁵⁵|||这本书写得好，你应该读一下||38|319|3||||||0..0.1;1..2.1;4..3.1;6..4.1;7..5.1;8..7.1~
 e|sixsur tux|sɿ⁵⁵su²¹ tʰu⁵⁵|||读私塾||38|319|3||||||1..0.1~
 e|gof gaoxzongx dox tuxjiv dar nief|ko³⁵ kau⁵⁵tsũ⁵⁵ to⁵⁵ tʰu⁵⁵tɕi⁵³ ta²¹ niɛ³⁵|||他高中都没读完||38|319|3||||||0..0.1;2..3.1;4..4.1~
-e|tongryourkarmongr hxextax tux lax hux, tongrburlix har dor huf|tʰũ²¹jiou²¹kʰa²¹mũ²¹ ɣɤ⁵⁵tʰa⁵⁵ tʰu⁵⁵ la⁵⁵ xu⁵⁵, tʰũ²¹pu²¹li⁵⁵ xa²¹ to²¹ xu³⁵|||油桐叶子开始枯了，可以摘桐子了||38|319|3||||||1..2.2~
+e|tongryourkarmongr hxextax tux lax hux, tongrburlix har dor huf|tʰũ²¹jiou²¹kʰa²¹mũ²¹ ɣɤ⁵⁵tʰa⁵⁵ tʰu⁵⁵ la⁵⁵ xu⁵⁵, tʰũ²¹pu²¹li⁵⁵ xa²¹ to²¹ xu³⁵|||油桐叶子开始枯了，可以摘桐子了||38|319|3||||||1..2.2;5..12.2~
 e|kaxpeix tuxliex jiour buflix zir tiouf, mefjirtar nier sar hufnix hanfnier|kʰa⁵⁵pʰei⁵⁵ tʰu⁵⁵liɛ⁵⁵ tɕiou²¹ pu³⁵li⁵⁵ tsɿ²¹ tʰiu³⁵, mɤ³⁵tɕi²¹tʰa²¹ niɛ²¹ sa²¹ xu³⁵ni⁵⁵ xã³⁵niɛ²¹|||花谢了就结出果来了，天底下的事情全是这么的||38|319|3||||||0..0.1;6..10.3;8..14.2;10..18.3~
 e|gof cixpeix lax peix tuxtux tir|ko³⁵ tsʰɿ⁵⁵pʰei⁵⁵ la⁵⁵ pʰei⁵⁵ tʰu⁵⁵tʰu⁵⁵ tʰi²¹|||他捡到一本书||38|319|3||||||0..0.1;2..3.1;4..1.1~
 e|mianrhuar tuxtux|miã²¹xua²¹ tʰu⁵⁵tʰu⁵⁵|||捡棉花||38|319|3||||||0..1.2;1..0.1~
@@ -3470,9 +3461,9 @@ e|gaif lav hurber bor tongx box xix|kai³⁵ la⁵³ xu²¹pɤ²¹ po²¹ tʰũ�
 e|gax longx liex longrsanx bex hoxcex tongx hur|ka⁵⁵ lũ⁵⁵ liɛ⁵⁵ lũ²¹sã⁵⁵ pɤ⁵⁵ xo⁵⁵tsʰɤ⁵⁵ tʰũ⁵⁵ xu²¹|||过几年龙山也要通火车了||38|322|3||||||0..1.1;1..2.1;3..3.2;4..5.1;5..8.2;6..7.1;7..6.1~
 e|nif enrqief dongrgaf dox tongx box dax, ongxgor pix box qiev rix|ni³⁵ ẽ²¹tɕʰiɛ³⁵ tũ²¹ka³⁵ to⁵⁵ tʰũ⁵⁵ po⁵⁵ ta⁵⁵, wũ⁵⁵ko²¹ pʰɨ⁵⁵ po⁵⁵ tɕʰiɛ⁵³ zɿ⁵⁵|||你耳朵都没有通眼儿，买耳环做什么？||38|322|3||||||0..0.1;1..1.2;3..3.1;4..6.1;6..4.2;7..11.2;8..10.1;10..14.2;11..13.1~
 e|lavminr gar dongrgar laox tongx|la⁵³mĩ²¹ ka²¹ tũ²¹ka²¹ lau⁵⁵ tʰũ⁵⁵|||在门上通一个眼||38|322|3||||||0..1.1;3..4.2;4..3.1~
-e|nif pif ar lar huf ngax bor tongxzix dox|ni³⁵ pʰɨ³⁵ a²¹ la²¹ xu³⁵ ŋa⁵⁵ po²¹ tʰũ⁵⁵tsɿ⁵⁵ to⁵⁵|||你娶媳妇要通知我||38|323|3||||||0..0.1;1..2.2;5..7.1;8..4.1~
-e|aixliex gaifdixxiex sav tongxqix, laox lur niex qix dor taif|ai⁵⁵liɛ⁵⁵ kai³⁵ti⁵⁵ɕiɛ⁵⁵ sa⁵³ tʰũ⁵⁵tɕʰi⁵⁵, lau⁵⁵ lu²¹ niɛ⁵⁵ tɕʰi⁵⁵ to²¹ tʰai³⁵|||这些鸭子小，平均一只没有两斤||38|323|3||||||2..2.2;5..6.2;9..10.2~
-e|gaif rar tongxqixkuxlix, banf liex lax sux dox taof|kai³⁵ za²¹ tʰũ⁵⁵tɕʰi⁵⁵kʰu⁵⁵li⁵⁵, pã³⁵ liɛ⁵⁵ la⁵⁵ su⁵⁵ to⁵⁵ tʰaiu³⁵|||这鸡小小的，炒了都没有一碗了||38|323|3||||||0..0.1;1..1.1;5..11.1;6..12.1;7..8.1;8..9.2~
+e|nif pif ar lar huf ngax bor tongxzix dox|ni³⁵ pʰɨ³⁵ a²¹ la²¹ xu³⁵ ŋa⁵⁵ po²¹ tʰũ⁵⁵tsɿ⁵⁵ to⁵⁵|||你娶媳妇要通知我||38|323|3||||||0..0.1;1..2.2;5..7.1;7..5.2;8..4.1~
+e|aixliex gaifdixxiex sav tongxqix, laox lur niex qix dor taif|ai⁵⁵liɛ⁵⁵ kai³⁵ti⁵⁵ɕiɛ⁵⁵ sa⁵³ tʰũ⁵⁵tɕʰi⁵⁵, lau⁵⁵ lu²¹ niɛ⁵⁵ tɕʰi⁵⁵ to²¹ tʰai³⁵|||这些鸭子小，平均一只没有两斤||38|323|3||||||2..2.2;3..4.1;5..6.2;9..10.2~
+e|gaif rar tongxqixkuxlix, banf liex lax sux dox taof|kai³⁵ za²¹ tʰũ⁵⁵tɕʰi⁵⁵kʰu⁵⁵li⁵⁵, pã³⁵ liɛ⁵⁵ la⁵⁵ su⁵⁵ to⁵⁵ tʰaiu³⁵|||这鸡小小的，炒了都没有一碗了||38|323|3||||||0..0.1;1..1.1;2..2.2;5..11.1;6..12.1;7..8.1;8..9.2~
 e|axtongr gav tongr|a⁵⁵tʰũ²¹ ka⁵³ tʰũ²¹|||几个板栗球球||38|323|3||||||1..0.2~
 e|kaxpeix niex tongr xief|kʰa⁵⁵pʰei⁵⁵ niɛ⁵⁵ tʰũ²¹ ɕiɛ³⁵|||有两朵花||38|323|3||||||0..3.1~
 e|maxtongrpaox niex tongr|ma⁵⁵tʰũ²¹pʰau⁵⁵ niɛ⁵⁵ tʰũ²¹|||两串马筒蔗||38|323|3||||||
@@ -3482,7 +3473,7 @@ e|wov tongr bor cer guanxzix xiev tiur|wo⁵³ tʰũ²¹ po²¹ tsʰɤ²¹ kuã�
 e|gaif lav laf zix tongr bor wuf niix|kai³⁵ la⁵³ la³⁵ tsɿ⁵⁵ tʰũ²¹ po²¹ wu³⁵ niɪ⁵⁵|||顺着这条路去找牛||38|323|3||||||0..2.1;1..4.1;6..7.1~
 e|ngaf sixbax sefqix gof niex dax tongr daf|ŋa³⁵ sɿ⁵⁵pa⁵⁵ sɤ³⁵tɕʰi⁵⁵ ko³⁵ niɛ⁵⁵ ta⁵⁵ tʰũ²¹ ta³⁵|||我衣服颜色跟她的不同||38|323|3||||||0..0.1;1..1.2;2..3.2~
 e|kartur nianv tongr|kʰa²¹tʰu²¹ niã⁵³ tʰũ²¹|||两筒木头||38|323|3||||||1..0.1~
-e|anf arniex laxbex sixsix sov bor xir tongrcirtongrcir|ã³⁵ a²¹niɛ⁵⁵ la⁵⁵pɤ⁵⁵ sɿ⁵⁵sɿ⁵⁵ so⁵³ po²¹ ɕi²¹ tʰũ²¹tsʰɿ²¹tʰũ²¹tsʰɿ²¹|||我母亲切的萝卜丝丝大筒大筒的||38|323|3||||||1..1.2;2..5.2~
+e|anf arniex laxbex sixsix sov bor xir tongrcirtongrcir|ã³⁵ a²¹niɛ⁵⁵ la⁵⁵pɤ⁵⁵ sɿ⁵⁵sɿ⁵⁵ so⁵³ po²¹ ɕi²¹ tʰũ²¹tsʰɿ²¹tʰũ²¹tsʰɿ²¹|||我母亲切的萝卜丝丝大筒大筒的||38|323|3||||||1..1.2;2..5.2;7..9.4~
 e|rarbif gav tongv|za²¹pi³⁵ ka⁵³ tʰũ⁵³|||几窝小鸡||38|324|3||||||0..2.2~
 e|zivbif niex tongv|tsɿ⁵³pi³⁵ niɛ⁵⁵ tʰũ⁵³|||两窝小猪||38|324|3||||||0..2.2;2..1.1~
 e|sivnirgar tongv|sɿ⁵³ni²¹ka²¹ tʰũ⁵³|||蚂蚁成群||38|324|3||||||
@@ -3499,7 +3490,7 @@ e|tov laox tongf box|tʰo⁵³ lau⁵⁵ tʰũ³⁵ po⁵⁵|||把箱子开一�
 e|havlierbif yivmor longx zuf lofbux tongf dax|xa⁵³liɛ²¹pi³⁵ ji⁵³mo²¹ lũ⁵⁵ tsu³⁵ lo³⁵pu⁵⁵ tʰũ³⁵ ta⁵⁵|||小狗刚生下来时眼睛没开||38|324|3||||||0..0.2;1..2.1;4..7.2;5..10.1;6..9.1~
 e|longrbair anf sirtief gav ker tongf liex|lũ²¹pai²¹ ã³⁵ sɿ²¹tʰiɛ³⁵ ka⁵³ kʰɤ²¹ tʰũ³⁵ liɛ⁵⁵|||今年我们开了几丘田||38|324|3||||||0..0.2;1..2.2;3..6.1;4..7.1;5..4.1~
 e|gof ngairsuir caf, dif liex tongf dox laf dongx tongfmongxdax|ko³⁵ ŋai²¹suei²¹ tsʰa³⁵, ti³⁵ liɛ⁵⁵ tʰũ³⁵ to⁵⁵ la³⁵ tũ⁵⁵ tʰũ³⁵mũ⁵⁵ta⁵⁵|||她特别能忍受，痛了哼都不哼一声||38|324|3||||||3..7.1;6..10.1~
-e|tafkux woftux niex kexsixbaxbax tongfqixhuvhuv, bax liex gaf cax|tʰa³⁵kʰu⁵⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ kʰɤ⁵⁵sɿ⁵⁵pa⁵⁵pa⁵⁵ tʰũ³⁵tɕʰi⁵⁵xu⁵³xu⁵³, pa⁵⁵ liɛ⁵⁵ ka³⁵ tsʰa⁵⁵|||锅子里的蒿子粑粑热气乎乎的，看样子好吃||38|324|3||||||0..0.2;1..2.1;5..14.1;7..18.1;8..17.1~
+e|tafkux woftux niex kexsixbaxbax tongfqixhuvhuv, bax liex gaf cax|tʰa³⁵kʰu⁵⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ kʰɤ⁵⁵sɿ⁵⁵pa⁵⁵pa⁵⁵ tʰũ³⁵tɕʰi⁵⁵xu⁵³xu⁵³, pa⁵⁵ liɛ⁵⁵ ka³⁵ tsʰa⁵⁵|||锅子里的蒿子粑粑热气乎乎的，看样子好吃||38|324|3||||||0..0.2;1..2.1;4..8.4;5..14.1;7..18.1;8..17.1~
 e|cafcav karmongr gar bor jixjiev lur|tsʰa³⁵tsʰa⁵³ kʰa²¹mũ²¹ ka²¹ po²¹ tɕi⁵⁵tɕiɛ⁵³ lu²¹|||喜鹊飞到树上去了||38|325|3||||||0..0.2;1..4.1;4..2.1;5..6.2~
 e|laxsaxdiex sivnirgar jixjieiv xir|la⁵⁵sa⁵⁵tiɛ⁵⁵ sɿ⁵³ni²¹ka²¹ tɕi⁵⁵tɕiɛɪ⁵³ ɕi²¹|||有的蚂蚁可以飞||38|325|3||||||0..0.2;3..4.2~
 e|mef gar huixjix laox jixjiev lar|mɤ³⁵ ka²¹ xuei⁵⁵tɕi⁵⁵ lau⁵⁵ tɕi⁵⁵tɕiɛ⁵³ la²¹|||天上一架飞机在飞||38|325|3||||||0..0.1;1..1.1;2..4.2;4..7.1;5..6.1~
@@ -3533,7 +3524,7 @@ e|civkax jirtar|tsʰɿ⁵³kʰa⁵⁵ tɕi²¹tʰa²¹|||年脚下（年底）||
 e|laxsix jirtar|la⁵⁵sɿ⁵⁵ tɕi²¹tʰa²¹|||月脚下（月底）||38|326|3||||||1..1.2~
 e|ngaf gax niex bor liex, lax hxif jirtaxlaxyex lier|ŋa³⁵ ka⁵⁵ niɛ⁵⁵ po²¹ liɛ⁵⁵, la⁵⁵ ɣɨ³⁵ tɕi²¹tʰa⁵⁵la⁵⁵jiɛ⁵⁵ liɛ²¹|||我拉了几天肚子，走路老是拖脚||38|326|3||||||0..0.1;1..3.1;2..4.1;5..9.1;6..8.1;7..12.2~
 e|korhar jirtarbirbav lanr, gof baixdiex bor cixcixpanr tax|kʰo²¹xa²¹ tɕi²¹tʰa²¹pi²¹pa⁵³ lã²¹, ko³⁵ pai⁵⁵tiɛ⁵⁵ po²¹ tsʰɿ⁵⁵tsʰɿ⁵⁵pʰã²¹ tʰa⁵⁵|||阔下只看脚边，不送孩子读书||38|326|3||||||0..0.2~
-e|girzuf ngaf anf rongx dax jirtor bor nief lax|kɨ²¹tsu³⁵ ŋa³⁵ ã³⁵ zũ⁵⁵ ta⁵⁵ tɕi²¹tʰo²¹ po²¹ niɛ³⁵ la⁵⁵|||夏天我和妹妹各睡一头||38|326|3||||||0..0.2;1..2.1;7..7.1;8..8.1~
+e|girzuf ngaf anf rongx dax jirtor bor nief lax|kɨ²¹tsu³⁵ ŋa³⁵ ã³⁵ zũ⁵⁵ ta⁵⁵ tɕi²¹tʰo²¹ po²¹ niɛ³⁵ la⁵⁵|||夏天我和妹妹各睡一头||38|326|3||||||0..0.2;1..2.1;3..4.2;7..7.1;8..8.1~
 e|savzuf ngaf huanf anf axmax bor jirtor lar|sa⁵³tsu³⁵ ŋa³⁵ xuã³⁵ ã³⁵ a⁵⁵ma⁵⁵ po²¹ tɕi²¹tʰo²¹ la²¹|||冬天，我总是给奶奶熰脚||38|326|3||||||0..0.2;1..3.1;2..4.2;4..7.2~
 e|ngaf niex baiv ngax jirjievhenv, wovtar zuf zux gox liex mor haovrir taxtix|ŋa³⁵ niɛ⁵⁵ pai⁵³ ŋa⁵⁵ tɕi²¹tɕiɛ⁵³xẽ⁵³, wo⁵³tʰa²¹ tsu³⁵ tsu⁵⁵ ko⁵⁵ liɛ⁵⁵ mo²¹ xau⁵³zɿ²¹ tʰa⁵⁵tʰi⁵⁵|||我的孩子肯赶我的脚，出门时不能让他知道||38|327|3||||||0..0.1;1..1.1;2..2.2;3..6.1;5..11.1;6..10.1;8..16.1;11..17.2;12..13.2~
 e|ngaf jirqix, gaif corjier lax rux lax longx daf liaox dox caif caif|ŋa³⁵ tɕi²¹tɕʰi⁵⁵, kai³⁵ tsʰo²¹tɕiɛ²¹ la⁵⁵ zu⁵⁵ la⁵⁵ lũ⁵⁵ ta³⁵ liau⁵⁵ to⁵⁵ tsʰai³⁵ tsʰai³⁵|||我脚轻，这双鞋穿了一年了都还好好的||38|327|3||||||0..0.1;2..4.1;5..5.1;6..9.1;7..10.1;8..7.1;10..12.1;11..15.2;12..14.1~
@@ -3605,7 +3596,7 @@ e|gaif cixpeix jiafziv hxar caf, af box xix caf dax|kai³⁵ tsʰɿ⁵⁵pʰei�
 e|gaif gafmex jiafziv dianf taif|kai³⁵ ka³⁵mɤ⁵⁵ tɕia³⁵tsɿ⁵³ tiã³⁵ tʰai³⁵|||这个官没一点儿架子||38|331|3||||||0..0.2;1..2.1;2..7.2;3..4.2~
 e|gof gafmex hef bar rix, loxzux jiafzivbaivdar|ko³⁵ ka³⁵mɤ⁵⁵ xɤ³⁵ pa²¹ zɿ⁵⁵, lo⁵⁵tsu⁵⁵ tɕia³⁵tsɿ⁵³pai⁵³ta²¹|||他做了那么大的官，（但）从来没有摆架子||38|331|3||||||0..0.1;1..7.1;2..3.2;3..5.1;5..12.2~
 e|sifzix buflix axhongx jiafkouv lier gaf tix|sɿ³⁵tsɿ⁵⁵ pu³⁵li⁵⁵ a⁵⁵xũ⁵⁵ tɕia³⁵kʰou⁵³ liɛ²¹ ka³⁵ tʰi⁵⁵|||生柿子涩口，不能吃||38|331|3||||||0.2.1.2;2..0.1;3..3.2;5..8.1;6..6.2~
-e|gaif sirlaxrux longxduxbaix nier, jiafkouv lar hur|kai³⁵ sɿ²¹la⁵⁵zu⁵⁵ lũ⁵⁵tu⁵⁵pai⁵⁵ niɛ²¹, tɕia³⁵kʰou⁵³ la²¹ xu²¹|||这腊肉是去年的，开始哈喉了||38|331|3||||||0..0.1;1..1.2~
+e|gaif sirlaxrux longxduxbaix nier, jiafkouv lar hur|kai³⁵ sɿ²¹la⁵⁵zu⁵⁵ lũ⁵⁵tu⁵⁵pai⁵⁵ niɛ²¹, tɕia³⁵kʰou⁵³ la²¹ xu²¹|||这腊肉是去年的，开始哈喉了||38|331|3||||||0..0.1;1..1.2;2..4.2~
 e|haxcex yif jiaox|xa⁵⁵tsʰɤ⁵⁵ ji³⁵ tɕiau⁵⁵|||一夹菜||38|331|3||||||0..2.1;1..0.1~
 e|mianf nianv daf jiaox|miã³⁵ niã⁵³ ta³⁵ tɕiau⁵⁵|||两大夹面条||38|331|3||||||0..3.2;1..0.1~
 e|ngaf yanxsix nix bor jiaox box|ŋa³⁵ jiã⁵⁵sɿ⁵⁵ ni⁵⁵ po²¹ tɕiau⁵⁵ po⁵⁵|||我把钥匙交给你||38|331|3||||||0..0.1;1..2.2;2..6.1~
@@ -3651,7 +3642,7 @@ e|afnix gof aix yerhxexmav jianvsir liex|a³⁵ni⁵⁵ ko³⁵ ai⁵⁵ jiɛ²�
 e|soxtix jianvcar|so⁵⁵tʰi⁵⁵ tɕiã⁵³tsʰa²¹|||检查身体||38|334|3||||||
 e|sanfpax jianvcaor|sã³⁵pʰa⁵⁵ tɕiã⁵³tsʰau²¹|||上巴笕槽（人中）||38|334|3||||||0.2.5.2~
 e|gof niex rav aix niefbix gar jianf dor liaor|ko³⁵ niɛ⁵⁵ za⁵³ ai⁵⁵ niɛ³⁵pi⁵⁵ ka²¹ tɕiã³⁵ to²¹ liau²¹|||他的箭射中那鸟了||38|334|3||||||0..0.1;1..1.1;2..2.1;3..5.1;4..6.1;7..3.2~
-e|laix laor cix xir henx liaox, livpif jianfgongx dax|lai⁵⁵ lau²¹ tsʰɿ⁵⁵ ɕi²¹ xẽ⁵⁵ liau⁵⁵, li⁵³pʰi³⁵ tɕiã³⁵kũ⁵⁵ ta⁵⁵|||今天太阳太大了，薅草不见功||38|334|3||||||0..0.2;1..2.2;6..8.2~
+e|laix laor cix xir henx liaox, livpif jianfgongx dax|lai⁵⁵ lau²¹ tsʰɿ⁵⁵ ɕi²¹ xẽ⁵⁵ liau⁵⁵, li⁵³pʰi³⁵ tɕiã³⁵kũ⁵⁵ ta⁵⁵|||今天太阳太大了，薅草不见功||38|334|3||||||0..0.2;1..2.2;6..8.2;7..11.2~
 e|cov wuf laox xief, ngaf jianftianx kanrkux hxif dox|tsʰo⁵³ wu³⁵ lau⁵⁵ ɕiɛ³⁵, ŋa³⁵ tɕiã³⁵tʰiã⁵⁵ kʰã²¹kʰu⁵⁵ ɣɨ³⁵ to⁵⁵|||家里有一头牛，我见天都要去山里||38|334|3||||||4..7.1;5..8.2;6..13.2;8..11.1~
 e|sixbax qif baf jianf|sɿ⁵⁵pa⁵⁵ tɕʰi³⁵ pa³⁵ tɕiã³⁵|||七八件衣服||38|334|3||||||0..3.2~
 e|ngaoxzix sanx jianf|ŋau⁵⁵tsɿ⁵⁵ sã⁵⁵ tɕiã³⁵|||三件棉袄||38|334|3||||||
@@ -3742,7 +3733,7 @@ e|hufnix rix lax, nif qivmor jiefcax box zuxzux bor|xu³⁵ni⁵⁵ zɿ⁵⁵ la
 e|ngaf jiefcav, tuanr cenr dor taxtix|ŋa³⁵ tɕiɛ³⁵tsʰa⁵³, tʰuã²¹ tsʰẽ²¹ to²¹ tʰa⁵⁵tʰi⁵⁵|||我手松，存不了钱||38|339|3||||||0..0.1;1..1.2;2..7.1~
 e|gof huanxxiv lier jiefwuxjirwux, cairxir yif tor tuxtux tir daxzer|ko³⁵ xuã⁵⁵ɕi⁵³ liɛ²¹ tɕiɛ³⁵wu⁵⁵tɕi²¹wu⁵⁵, tsʰai²¹ɕi²¹ ji³⁵ tʰo²¹ tʰu⁵⁵tʰu⁵⁵ tʰi²¹ ta⁵⁵tsɤ²¹|||他高兴得舞手舞脚的，好像捡到一堆钱财||38|339|3||||||0..0.1;1..1.2;3..4.4;7..12.1~
 e|garbar jif xix jiefwuxjirwux|ka²¹pa²¹ tɕi³⁵ ɕi⁵⁵ tɕiɛ³⁵wu⁵⁵tɕi²¹wu⁵⁵|||哑巴急得舞手舞脚的||38|339|3||||||0..0.2;3..4.4~
-e|ngaf karbur baix, jiefongrgar xiflanx|ŋa³⁵ kʰa²¹pu²¹ paɪ⁵⁵, tɕiɛ³⁵wũ²¹ka²¹ ɕi³⁵lã⁵⁵|||我去看外婆，空手不好意思||38|340|3||||||0..0.1;1..3.2;4..8.4~
+e|ngaf karbur baix, jiefongrgar xiflanx|ŋa³⁵ kʰa²¹pu²¹ paɪ⁵⁵, tɕiɛ³⁵wũ²¹ka²¹ ɕi³⁵lã⁵⁵|||我去看外婆，空手不好意思||38|340|3||||||0..0.1;1..3.2;3..6.2;4..8.4~
 e|gof jiefhxex, kaxpeix qiev davzer dox tax dir divxir|ko³⁵ tɕiɛ³⁵ɣɤ⁵⁵, kʰa⁵⁵pʰei⁵⁵ tɕʰiɛ⁵³ ta⁵³tsɤ²¹ to⁵⁵ tʰa⁵⁵ ti²¹ ti⁵³ɕi²¹|||她手巧，什么样的花都能织||38|340|3||||||1..1.2;2..8.1;3..4.2;8..10.1~
 e|anf yer yir daof, parpux huanf jiefhar bor baix|ã³⁵ jiɛ²¹ ji²¹ tau³⁵, pʰa²¹pʰu⁵⁵ xuã³⁵ tɕiɛ³⁵xa²¹ po²¹ paɪ⁵⁵|||我家丢东西了，爷爷总是要打手算算||38|340|3||||||1..3.2;4..7.2;5..9.2;6..12.2~
 e|bovlirdier huanf jiefhanrjianf, cuv qievlir lier ger buvbur enxgex buvbur|po⁵³li²¹tiɛ²¹ xuã³⁵ tɕiɛ³⁵xã²¹tɕiã³⁵, tsʰu⁵³ tɕʰiɛ⁵³li²¹ liɛ²¹ kɤ²¹ pu⁵³pu²¹ ẽ⁵⁵kɤ⁵⁵ pu⁵³pu²¹|||孩子家总是手寒贱，一进屋就这里摸摸那里摸摸||38|340|3||||||1..3.2;6..13.2;8..17.2~
@@ -3805,7 +3796,7 @@ e|baixdiex guanx nif gox niex cixcix jinv dor|pai⁵⁵tiɛ⁵⁵ kuã⁵⁵ ni�
 e|gaif corxier hxeflaxloftix huv bor xif jinvgarlax, hif tiux|kai³⁵ tsʰo²¹ɕiɛ²¹ ɣɤ³⁵la⁵⁵lo³⁵tʰi⁵⁵ xu⁵³ po²¹ ɕi³⁵ tɕĩ⁵³ka²¹la⁵⁵, xɨ³⁵ tʰiu⁵⁵|||这鞋带的结系得紧紧的，解不开了||38|343|3||||||0..0.1;1..1.1;6..7.2~
 e|gaif lav laf zix jinf niex, hxif koxkix niex|kai³⁵ la⁵³ la³⁵ tsɿ⁵⁵ tɕĩ³⁵ niɛ⁵⁵, ɣɨ³⁵ kʰo⁵⁵kʰɨ⁵⁵ niɛ⁵⁵|||这条路近些，（但）难走些||38|343|3||||||0..0.1;1..2.1;6..10.1;7..9.1~
 e|baoxguxsaox jinf civ|pau⁵⁵ku⁵⁵sau⁵⁵ tɕĩ³⁵ tsʰɿ⁵³|||玉米酿制的烧酒劲大||38|343|3||||||2..8.1~
-e|arniex hongxxirlanf dox yer jinf box rix lax|a²¹niɛ⁵⁵ xũ⁵⁵ɕi²¹lã³⁵ to⁵⁵ jiɛ²¹ tɕĩ³⁵ po⁵⁵ zɿ⁵⁵ la⁵⁵|||母亲不舒服都在挣着干活||38|343|3||||||0..0.2;2..5.1;7..6.1~
+e|arniex hongxxirlanf dox yer jinf box rix lax|a²¹niɛ⁵⁵ xũ⁵⁵ɕi²¹lã³⁵ to⁵⁵ jiɛ²¹ tɕĩ³⁵ po⁵⁵ zɿ⁵⁵ la⁵⁵|||母亲不舒服都在挣着干活||38|343|3||||||0..0.2;1..2.3;2..5.1;7..6.1~
 e|pursar jinf|pʰu²¹sa²¹ tɕĩ³⁵|||敬菩萨||38|343|3||||||0..1.2;1..0.1~
 e|gaif kuxcax gar niex kar jinfkix jinf box xix, tax tix|kai³⁵ kʰu⁵⁵tsʰa⁵⁵ ka²¹ niɛ⁵⁵ kʰa²¹ tɕĩ³⁵kʰɨ⁵⁵ tɕĩ³⁵ po⁵⁵ ɕi⁵⁵, tʰa⁵⁵ tʰi⁵⁵|||这山上的树全是禁着的，不能砍||38|343|3||||||0..0.1;1..1.1;9..11.1;10..12.1~
 e|anf arniex jinfganrmofganr mor boxzox bov lar|ã³⁵ a²¹niɛ⁵⁵ tɕĩ³⁵kã²¹mo³⁵kã²¹ mo²¹ po⁵⁵tso⁵⁵ po⁵³ la²¹|||我母亲“劲干磨干”地在推磨||38|343|3||||||1..1.2;2..4.4;6..10.1~
@@ -3850,11 +3841,11 @@ e|nif qiev xief lov daxbax lir, lov taxniex qirqircurcur tax gaov|ni³⁵ tɕʰi
 e|ngaf niex mergur lifax mor qirkoxpir liaor|ŋa³⁵ niɛ⁵⁵ mɤ²¹ku²¹ li³⁵a⁵⁵ mo²¹ tɕʰi²¹kʰo⁵⁵pʰi²¹ liau²¹|||我的肚子饿得瘪瘪的了||38|346|3||||||0..0.1;1..1.1;2..2.2;5..6.2~
 e|gaif qifbux axper qirkoxpir, woftux xinx yer taif|kai³⁵ tɕʰi³⁵pu⁵⁵ a⁵⁵pʰɤ²¹ tɕʰi²¹kʰo⁵⁵pʰi²¹, wo³⁵tʰu⁵⁵ ɕĩ⁵⁵ jiɛ²¹ tʰai³⁵|||这黄豆荚瘪瘪的，里面兴许没有豆子||38|346|3||||||0..0.1;1..1.2;3..4.2;4..8.2;5..10.2;7..12.2~
 e|anf gaix hurpar qiv hxif|ã³⁵ kai⁵⁵ xu²¹pʰa²¹ tɕʰi⁵³ ɣɨ³⁵|||我们顺（着）这条河走||38|346|3||||||0..0.2;2..8.1;4..9.1~
-e|sefbaxrix zux jir qivtursongvtur mor rix dox|sɤ³⁵pa⁵⁵zɿ⁵⁵ tsu⁵⁵ tɕi²¹ tɕʰi⁵³tʰu²¹sũ⁵³tʰu²¹ mo²¹ zɿ⁵⁵ to⁵⁵|||跳摆手舞时脚要倒一下顺一下地跳||38|346|3||||||0..1.3;2..5.1;6..6.1~
+e|sefbaxrix zux jir qivtursongvtur mor rix dox|sɤ³⁵pa⁵⁵zɿ⁵⁵ tsu⁵⁵ tɕi²¹ tɕʰi⁵³tʰu²¹sũ⁵³tʰu²¹ mo²¹ zɿ⁵⁵ to⁵⁵|||跳摆手舞时脚要倒一下顺一下地跳||38|346|3||||||0..1.3;2..5.1;3..7.6;6..6.1~
 e|nif hurpar tar jiv qivtursongvtur qiev gaov|ni³⁵ xu²¹pʰa²¹ tʰa²¹ tɕi⁵³ tɕʰi⁵³tʰu²¹sũ⁵³tʰu²¹ tɕʰiɛ⁵³ kau⁵³|||你老是在河边顺转倒转干什么？||38|346|3||||||0..0.1;1..4.1;5..11.2~
 e|gof lax niex dor gaofcair qixkuxloxsongxkuxlox|ko³⁵ la⁵⁵ niɛ⁵⁵ to²¹ kau³⁵tsʰai²¹ tɕʰi⁵⁵kʰu⁵⁵lo⁵⁵sũ⁵⁵kʰu⁵⁵lo⁵⁵|||他一天都在这儿顺走倒走的||38|346|3||||||0..0.1;1..1.1;2..2.1;4..5.2~
-e|ngaf gox hxif hxiif tax havtaif, gof qivlirsongxlir|ŋa³⁵ ko⁵⁵ ɣɨ³⁵ ɣɨɪ³⁵ tʰa⁵⁵ xa⁵³tʰai³⁵, ko³⁵ tɕʰi⁵³li²¹sũ⁵⁵li²¹|||我不晓得她会不会去，她倒讲顺讲的||38|346|3||||||0..0.1~
-e|gof loxongx liaox, sar lir qivlirsongxlir lar huf|ko³⁵ lo⁵⁵wũ⁵⁵ liau⁵⁵, sa²¹ li²¹ tɕʰi⁵³li²¹sũ⁵⁵li²¹ la²¹ xu³⁵|||她老了，说话开始倒讲顺讲的了||38|346|3||||||3..5.1;4..4.1~
+e|ngaf gox hxif hxiif tax havtaif, gof qivlirsongxlir|ŋa³⁵ ko⁵⁵ ɣɨ³⁵ ɣɨɪ³⁵ tʰa⁵⁵ xa⁵³tʰai³⁵, ko³⁵ tɕʰi⁵³li²¹sũ⁵⁵li²¹|||我不晓得她会不会去，她倒讲顺讲的||38|346|3||||||0..0.1;7..11.4~
+e|gof loxongx liaox, sar lir qivlirsongxlir lar huf|ko³⁵ lo⁵⁵wũ⁵⁵ liau⁵⁵, sa²¹ li²¹ tɕʰi⁵³li²¹sũ⁵⁵li²¹ la²¹ xu³⁵|||她老了，说话开始倒讲顺讲的了||38|346|3||||||1..1.1;3..5.1;4..4.1;5..8.4~
 e|gaif zirhxer laf zix gaix dux xief laox qiv|kai³⁵ tsɿ²¹ɣɤ²¹ la³⁵ tsɿ⁵⁵ kai⁵⁵ tu⁵⁵ ɕiɛ³⁵ lau⁵⁵ tɕʰi⁵³|||称一下这袋米有多重||38|346|3||||||0..3.1;1..5.1;2..1.1~
 e|gof cixkax zux mor sir qianf qiv larnief|ko³⁵ tsʰɿ⁵⁵kʰa⁵⁵ tsu⁵⁵ mo²¹ sɿ²¹ tɕʰiã³⁵ tɕʰi⁵³ la²¹niɛ³⁵|||他过年时才称点儿肉||38|346|3||||||0..0.1;1..1.2;4..8.1;6..5.1~
 e|panr laoxgax laox qiv liaox|pʰã²¹ lau⁵⁵ka⁵⁵ lau⁵⁵ tɕʰi⁵³ liau⁵⁵|||起了一个大疙瘩||38|346|3||||||0..5.2;1..4.1;2..2.2~
@@ -3896,8 +3887,8 @@ e|nif jinx ngax tax qif|ni³⁵ tɕĩ⁵⁵ ŋa⁵⁵ tʰa⁵⁵ tɕʰi³⁵|||�
 e|nif gox coxzix laox renx liex jiouf gof qifxiaox lax hur|ni³⁵ ko⁵⁵ tsʰo⁵⁵tsɿ⁵⁵ lau⁵⁵ zẽ⁵⁵ liɛ⁵⁵ tɕiou³⁵ ko³⁵ tɕʰi³⁵ɕiau⁵⁵ la⁵⁵ xu²¹|||你给她认个错，她就会消气||38|348|3||||||0..0.1;8..10.2~
 e|nif mergur tuf niexkaxxixlanx, bovlir bor tax qifxiaox|ni³⁵ mɤ²¹ku²¹ tʰu³⁵ niɛ⁵⁵kʰa⁵⁵ɕi⁵⁵lã⁵⁵, po⁵³li²¹ po²¹ tʰa⁵⁵ tɕʰi³⁵ɕiau⁵⁵|||你心里不痛快，别对着孩子消气||38|348|3||||||0..0.1;4..10.2;6..7.1;7..12.2~
 e|gof qifpex taif, gev lovbir dox parqief mor bongflongx tix|ko³⁵ tɕʰi³⁵pʰɤ⁵⁵ tʰai³⁵, kɤ⁵³ lo⁵³pi²¹ to⁵⁵ pʰa²¹tɕʰiɛ³⁵ mo²¹ pũ³⁵lũ⁵⁵ tʰi⁵⁵|||他没有气魄，连他儿子都指使不动||38|348|3||||||0..0.1;1..3.2;2..1.2;4..8.2;5..10.1;6..11.2;8..14.1~
-e|arbar haiv bifkuix lax bux dox bex tix, nif zardox qifpex taif|a²¹pa²¹ xai⁵³ pi³⁵kʰuei⁵⁵ la⁵⁵ pu⁵⁵ to⁵⁵ pɤ⁵⁵ tʰi⁵⁵, ni³⁵ tsa²¹to⁵⁵ tɕʰi³⁵pʰɤ⁵⁵ tʰai³⁵|||这么小的一个石头都搬不动，你真的没气魄||38|348|3||||||0..6.2;1..0.2;2..2.1;3..4.1;4..5.1;5..8.1;8..13.1;9..14.2;10..17.2~
-e|gof qifdongvdongv mor qievlir diuf, anf hufnix gox sevlir xir gev|ko³⁵ tɕʰi³⁵tũ⁵³tũ⁵³ mo²¹ tɕʰiɛ⁵³li²¹ tiu³⁵, ã³⁵ xu³⁵ni⁵⁵ ko⁵⁵ sɤ⁵³li²¹ ɕi²¹ kɤ⁵³|||他气冲冲地进来了，我们大家都不敢问他||38|348|3||||||0..0.1;3..5.1;4..6.2;6..9.4;7..17.1~
+e|arbar haiv bifkuix lax bux dox bex tix, nif zardox qifpex taif|a²¹pa²¹ xai⁵³ pi³⁵kʰuei⁵⁵ la⁵⁵ pu⁵⁵ to⁵⁵ pɤ⁵⁵ tʰi⁵⁵, ni³⁵ tsa²¹to⁵⁵ tɕʰi³⁵pʰɤ⁵⁵ tʰai³⁵|||这么小的一个石头都搬不动，你真的没气魄||38|348|3||||||0..6.2;1..0.2;2..2.1;3..4.1;4..5.1;5..8.1;6..9.1;8..13.1;9..14.2;10..17.2~
+e|gof qifdongvdongv mor qievlir diuf, anf hufnix gox sevlir xir gev|ko³⁵ tɕʰi³⁵tũ⁵³tũ⁵³ mo²¹ tɕʰiɛ⁵³li²¹ tiu³⁵, ã³⁵ xu³⁵ni⁵⁵ ko⁵⁵ sɤ⁵³li²¹ ɕi²¹ kɤ⁵³|||他气冲冲地进来了，我们大家都不敢问他||38|348|3||||||0..0.1;1..1.3;3..5.1;4..6.2;6..9.4;7..17.1~
 e|nif tax qifwux, sar xief cairmox lir|ni³⁵ tʰa⁵⁵ tɕʰi³⁵wu⁵⁵, sa²¹ ɕiɛ³⁵ tsʰai²¹mo⁵⁵ li²¹|||你别发脾气，有话好好说||38|348|3||||||0..0.1;1..1.1;2..2.3;3..7.1;4..6.1;5..8.2;6..10.1~
 e|gof gaif sar xix liex qifhextiexhextiex|ko³⁵ kai³⁵ sa²¹ ɕi⁵⁵ liɛ⁵⁵ tɕʰi³⁵xɤ⁵⁵tʰiɛ⁵⁵xɤ⁵⁵tʰiɛ⁵⁵|||她一听到这个事情就火冒三丈的||38|348|3||||||1..4.2;2..6.2;3..2.1;5..9.4~
 e|anf arbav qifhevhev mor aoxcair ongr bor mor anf zef dox tongf gev|ã³⁵ a²¹pa⁵³ tɕʰi³⁵xɤ⁵³xɤ⁵³ mo²¹ au⁵⁵tsʰai²¹ wũ²¹ po²¹ mo²¹ ã³⁵ tsɤ³⁵ to⁵⁵ tʰũ³⁵ kɤ⁵³|||我父亲气呼呼地坐在那里，我们都不敢吭声||38|348|3||||||1..1.2;2..3.3;4..9.2;5..7.1;8..12.2~
@@ -3945,7 +3936,7 @@ e|nif tiefbaxbifbix qianxcex box hor liex mor ngaf lur caixxir|ni³⁵ tʰiɛ³�
 e|paofzur yif qianx|pʰau³⁵tsu²¹ ji³⁵ tɕʰiã⁵⁵|||一圈爆竹||38|351|3||||||0..2.2~
 e|dianfxiafhxeflax nianv qianx|tiã³⁵ɕia³⁵ɣɤ³⁵la⁵⁵ niã⁵³ tɕʰiã⁵⁵|||两圈电线||38|351|3||||||1..0.1~
 e|afnix aix cov weir bor qianxqianxkuxlixyerlor|a³⁵ni⁵⁵ ai⁵⁵ tsʰo⁵³ wuei²¹ po²¹ tɕʰiã⁵⁵tɕʰiã⁵⁵kʰu⁵⁵li⁵⁵jiɛ²¹lo²¹|||我们围着那房子转圈圈||38|351|3||||||0..0.2;1..4.1;2..5.2;5..7.3~
-e|hortongr qianx|xo²¹tʰũ²¹ tɕʰiã⁵⁵|||签合同||38|351|3||||||
+e|hortongr qianx|xo²¹tʰũ²¹ tɕʰiã⁵⁵|||签合同||38|351|3||||||0..1.2~
 e|nif minrzif qianx dax niex|ni³⁵ mĩ²¹tsɿ³⁵ tɕʰiã⁵⁵ ta⁵⁵ niɛ⁵⁵|||你还没有签名||38|351|3||||||0..0.1;3..2.1;4..1.1~
 e|qianx qiour|tɕʰiã⁵⁵ tɕʰiou²¹|||求签||38|351|3||||||
 e|arsex hxiif anf dax laox qianxcoux|a²¹sɤ⁵⁵ ɣɨɪ³⁵ ã³⁵ ta⁵⁵ lau⁵⁵ tɕʰiã⁵⁵tsʰou⁵⁵|||谁去？我们抽个签||38|351|3||||||0..0.1;2..3.2~
@@ -4003,7 +3994,7 @@ e|qioux dax niex, aixdox zofsix giif niex|tɕʰiou⁵⁵ ta⁵⁵ niɛ⁵⁵, ai
 e|gaif biouf qioux qioux dix, hufnix gox huanxxinv|kai³⁵ piou³⁵ tɕʰiou⁵⁵ tɕʰiou⁵⁵ ti⁵⁵, xu³⁵ni⁵⁵ ko⁵⁵ xuã⁵⁵ɕĩ⁵³|||这女孩子秋秋的，大家都喜欢她||38|355|3||||||0..0.1;5..8.2~
 e|gof qioux xinxtaif, sar lir qixdux dox hxeflaxyevyev|ko³⁵ tɕʰiou⁵⁵ ɕĩ⁵⁵tʰai³⁵, sa²¹ li²¹ tɕʰi⁵⁵tu⁵⁵ to⁵⁵ ɣɤ³⁵la⁵⁵jiɛ⁵³jiɛ⁵³|||她秋得不得了，说话什么时候都拖腔拖调的||38|355|3||||||3..8.1;4..7.1;5..9.4;6..13.1~
 e|gof jiouf biouf laox qiouxlaxqixqix, loxzux dox sexbuxdiex har|ko³⁵ tɕiou³⁵ piou³⁵ lau⁵⁵ tɕʰiou⁵⁵la⁵⁵tɕʰi⁵⁵tɕʰi⁵⁵, lo⁵⁵tsu⁵⁵ to⁵⁵ sɤ⁵⁵pu⁵⁵tiɛ⁵⁵ xa²¹|||他就一个秋拉秋气的女儿，从来都舍不得打||38|355|3||||||0..0.1;3..2.2;5..12.2;6..14.1;7..15.3;8..18.1~
-e|nif dox zongxxiaor tux liaox, qiouxlaxqixqix tax gaov|ni³⁵ to⁵⁵ tsũ⁵⁵ɕiau²¹ tʰu⁵⁵ liau⁵⁵, tɕʰiou⁵⁵la⁵⁵tɕʰi⁵⁵tɕʰi⁵⁵ tʰa⁵⁵ kau⁵³|||你都读中学了，别秋拉秋气的||38|355|3||||||0..0.1;1..1.1;3..2.1;6..7.1~
+e|nif dox zongxxiaor tux liaox, qiouxlaxqixqix tax gaov|ni³⁵ to⁵⁵ tsũ⁵⁵ɕiau²¹ tʰu⁵⁵ liau⁵⁵, tɕʰiou⁵⁵la⁵⁵tɕʰi⁵⁵tɕʰi⁵⁵ tʰa⁵⁵ kau⁵³|||你都读中学了，别秋拉秋气的||38|355|3||||||0..0.1;1..1.1;2..3.2;3..2.1;6..7.1~
 e|sar xief cairmox lir, qiouxlaxguaifsix tax gaox|sa²¹ ɕiɛ³⁵ tsʰai²¹mo⁵⁵ li²¹, tɕʰiou⁵⁵la⁵⁵kuai³⁵sɿ⁵⁵ tʰa⁵⁵ kau⁵⁵|||有话好好说，别秋拉怪式的||38|355|3||||||0..1.1;1..0.1;2..2.2;3..4.1;5..6.1~
 e|lox qiour gofdor qiour taxbiex|lo⁵⁵ tɕʰiou²¹ ko³⁵to²¹ tɕʰiou²¹ tʰa⁵⁵piɛ⁵⁵|||求人不如求自己||38|355|3||||||0..1.1;2..5.2;4..2.2~
 e|sav cer woftux qiour lier|sa⁵³ tsʰɤ²¹ wo³⁵tʰu⁵⁵ tɕʰiou²¹ liɛ²¹|||鸭子在水里不停地泅||38|355|3||||||0..0.2;1..3.1;2..4.1~
@@ -4126,14 +4117,14 @@ e|gaif rar zaflaxtaif, zirhxer lax sux zaf liex aixdox dix|kai³⁵ za²¹ tsa³
 e|aix bovlir zaflaxtaif, loxdiex nier yer gof bex dix|ai⁵⁵ po⁵³li²¹ tsa³⁵la⁵⁵tʰai³⁵, lo⁵⁵tiɛ⁵⁵ niɛ²¹ jiɛ²¹ ko³⁵ pɤ⁵⁵ ti⁵⁵|||那孩子没有规矩，别人的东西他也要||38|362|3||||||0..0.1;1..1.2;2..3.4;3..8.2;4..10.1;5..11.2;6..13.1;7..14.1;8..15.1~
 e|aix rov anf gox zafsaix pif liaox, pifcixpiflax manv taox|ai⁵⁵ zo⁵³ ã³⁵ ko⁵⁵ tsa³⁵sai⁵⁵ pʰɨ³⁵ liau⁵⁵, pʰɨ³⁵tsʰɿ⁵⁵pʰɨ³⁵la⁵⁵ mã⁵³ tʰaiu⁵⁵|||那块地我们锄了好多了，已没有多少锄的了||38|362|3||||||0..0.1;2..3.2;4..7.2~
 e|sef sirtier anf niex zafsaix rir daf|sɤ³⁵ sɿ²¹tʰiɛ²¹ ã³⁵ niɛ⁵⁵ tsa³⁵sai⁵⁵ zɿ²¹ ta³⁵|||我家的田比你家的没多多少||38|362|3||||||1..3.1;5..9.1;6..8.1~
-e|congf zafqix|tsʰũ³⁵ tsa³⁵tɕʰi⁵⁵|||枪口||38|362|3||||||0..0.1~
+e|congf zafqix|tsʰũ³⁵ tsa³⁵tɕʰi⁵⁵|||枪口||38|362|3||||||0..0.1;1..1.1~
 e|rafcexqixkux zafqix|za³⁵tsʰɤ⁵⁵tɕʰi⁵⁵kʰu⁵⁵ tsa³⁵tɕʰi⁵⁵|||茶壶嘴子||38|362|3||||||
 e|jiaov qivmor nier havtaif ngaf gaif gax niex huanf zafqixyertarhongf|tɕiau⁵³ tɕʰi⁵³mo²¹ niɛ²¹ xa⁵³tʰai³⁵ ŋa³⁵ kai³⁵ ka⁵⁵ niɛ⁵⁵ xuã³⁵ tsa³⁵tɕʰi⁵⁵jiɛ²¹tʰa²¹xũ³⁵|||不知怎么的了？我这几天总是嘴巴不要饭||38|362|3||||||1..2.2;2..4.1;4..7.1;5..8.1;6..9.1;7..10.1;8..11.2~
 e|nif sif tax keir box hxif zafqixguanxsoxtaif mor gaf|ni³⁵ sɿ³⁵ tʰa⁵⁵ kʰei²¹ po⁵⁵ ɣɨ³⁵ tsa³⁵tɕʰi⁵⁵kuã⁵⁵so⁵⁵tʰai³⁵ mo²¹ ka³⁵|||你怎能不胖呢？你嘴巴没有管束地吃||38|362|3||||||0..0.1;8..15.1~
 e|gof zafqixguanxsoxtaif, liif xir nier xir lir tif niex xix ker luanf lir|ko³⁵ tsa³⁵tɕʰi⁵⁵kuã⁵⁵so⁵⁵tʰai³⁵, liɪ³⁵ ɕi²¹ niɛ²¹ ɕi²¹ li²¹ tʰi³⁵ niɛ⁵⁵ ɕi⁵⁵ kʰɤ²¹ luã³⁵ li²¹|||她嘴巴没有管束，能讲的不能讲的到处乱讲||38|362|3||||||5..8.1;6..9.1;11..17.1~
 e|nif yer rix mor cof liaox aixdox zafqixkiv lar|ni³⁵ jiɛ²¹ zɿ⁵⁵ mo²¹ tsʰo³⁵ liau⁵⁵ ai⁵⁵to⁵⁵ tsa³⁵tɕʰi⁵⁵kʰɨ⁵³ la²¹|||你做错了还嘴巴硬？||38|363|3||||||0..0.1;2..1.1;6..4.1;7..5.3~
 e|gof zafqixkiv, lovgir liex dox yer niex sux gaf divxir nier|ko³⁵ tsa³⁵tɕʰi⁵⁵kʰɨ⁵³, lo⁵³kɨ²¹ liɛ⁵⁵ to⁵⁵ jiɛ²¹ niɛ⁵⁵ su⁵⁵ ka³⁵ ti⁵³ɕi²¹ niɛ²¹|||她嘴巴硬，发烧了都还能吃两碗饭||38|363|3||||||1..1.3;2..5.2;4..8.1;6..9.1;8..11.1;9..10.1~
-e|nif muflanx jioux hanf zafqixkorkor, loxongx liaox yefgenx|ni³⁵ mu³⁵lã⁵⁵ tɕiou⁵⁵ xã³⁵ tsa³⁵tɕʰi⁵⁵kʰo²¹kʰo²¹, lo⁵⁵wũ⁵⁵ liau⁵⁵ jiɛ³⁵kẽ⁵⁵|||你现在就这么嘴巴嗑嗑，老了越发（多）||38|363|3||||||0..0.1;1..1.2;3..4.2;4..6.4~
+e|nif muflanx jioux hanf zafqixkorkor, loxongx liaox yefgenx|ni³⁵ mu³⁵lã⁵⁵ tɕiou⁵⁵ xã³⁵ tsa³⁵tɕʰi⁵⁵kʰo²¹kʰo²¹, lo⁵⁵wũ⁵⁵ liau⁵⁵ jiɛ³⁵kẽ⁵⁵|||你现在就这么嘴巴嗑嗑，老了越发（多）||38|363|3||||||0..0.1;1..1.2;3..4.2;4..6.4;5..11.1~
 e|yer gaf liex zafqix laox lax dox|jiɛ²¹ ka³⁵ liɛ⁵⁵ tsa³⁵tɕʰi⁵⁵ lau⁵⁵ la⁵⁵ to⁵⁵|||吃饭后要荡一下嘴巴||38|363|3||||||0..0.1;1..1.1;3..7.2;5..5.1;6..3.1~
 e|nif zafqixlafdax lanx manx, haof lircir xief|ni³⁵ tsa³⁵tɕʰi⁵⁵la³⁵ta⁵⁵ lã⁵⁵ mã⁵⁵, xau³⁵ li²¹tsʰɿ²¹ ɕiɛ³⁵|||你也只一张嘴巴嘛，有这么多说的！||38|363|3||||||0..0.1;1..3.4;4..10.3;5..13.2~
 e|gaif biouf nganrhox zafqixlafdax, gof bex rix taxtix|kai³⁵ piou³⁵ ŋã²¹xo⁵⁵ tsa³⁵tɕʰi⁵⁵la³⁵ta⁵⁵, ko³⁵ pɤ⁵⁵ zɿ⁵⁵ tʰa⁵⁵tʰi⁵⁵|||这姑娘仅仅一张嘴巴，她也不会做||38|363|3||||||0..0.1;3..5.4;5..11.1;6..14.1~
@@ -4152,7 +4143,7 @@ e|gaif sar nif haxtaif, zafqix tax rir|kai³⁵ sa²¹ ni³⁵ xa⁵⁵tʰai³�
 e|gof anf cux zaix box xix, jiev dor jiev mor laf tix|ko³⁵ ã³⁵ tsʰu⁵⁵ tsai⁵⁵ po⁵⁵ ɕi⁵⁵, tɕiɛ⁵³ to²¹ tɕiɛ⁵³ mo²¹ la³⁵ tʰi⁵⁵|||他是栽在我家的，赶都赶不走||38|364|3||||||0..0.1;2..5.1;6..10.1;8..8.1~
 e|havlier nix gaf diux, nif gox xiefhuix arbar hor zair|xa⁵³liɛ²¹ ni⁵⁵ ka³⁵ tiu⁵⁵, ni³⁵ ko⁵⁵ ɕiɛ³⁵xuei⁵⁵ a²¹pa²¹ xo²¹ tsai²¹|||狗咬你来了，你快用石头砸它||38|364|3||||||0..0.1;1..2.1;3..3.2;4..6.1;7..9.2~
 e|nif gox gaif hxeflax laf zix loflioux liex zaiv liex|ni³⁵ ko⁵⁵ kai³⁵ ɣɤ³⁵la⁵⁵ la³⁵ tsɿ⁵⁵ lo³⁵liou⁵⁵ liɛ⁵⁵ tsai⁵³ liɛ⁵⁵|||你把这条绳子从中间截了||38|364|3||||||0..0.1;1..1.1;2..2.1;3..4.2~
-e|gaifdixdiex ongxbax niex jivlar tuvcongr dor zaiv mor dier nier xif|kai³⁵ti⁵⁵tiɛ⁵⁵ wũ⁵⁵pa⁵⁵ niɛ⁵⁵ tɕi⁵³la²¹ tʰu⁵³tsʰũ²¹ to²¹ tsai⁵³ mo²¹ tiɛ²¹ niɛ²¹ ɕi³⁵|||这些高粱的根是被地老虎截断的||38|364|3||||||0..0.2;1..2.2~
+e|gaifdixdiex ongxbax niex jivlar tuvcongr dor zaiv mor dier nier xif|kai³⁵ti⁵⁵tiɛ⁵⁵ wũ⁵⁵pa⁵⁵ niɛ⁵⁵ tɕi⁵³la²¹ tʰu⁵³tsʰũ²¹ to²¹ tsai⁵³ mo²¹ tiɛ²¹ niɛ²¹ ɕi³⁵|||这些高粱的根是被地老虎截断的||38|364|3||||||0..0.2;1..2.2;4..8.3~
 e|lax qix zaif|la⁵⁵ tɕʰi⁵⁵ tsai³⁵|||一斤左右||38|364|3||||||2..2.2~
 e|niex sextongx zaif|niɛ⁵⁵ sɤ⁵⁵tʰũ⁵⁵ tsai³⁵|||两岁左右||38|364|3||||||1..1.1;2..2.2~
 e|muv bav zaif|mu⁵³ pa⁵³ tsai³⁵|||亩把||38|364|3||||||
@@ -4170,7 +4161,7 @@ e|gaif bovlir zaif dox lox niex yer gaf tax|kai³⁵ po⁵³li²¹ tsai³⁵ to�
 e|wuf six tax pix, gof zaif dox gaf tax|wu³⁵ sɿ⁵⁵ tʰa⁵⁵ pʰɨ⁵⁵, ko³⁵ tsai³⁵ to⁵⁵ ka³⁵ tʰa⁵⁵|||别买牛肉，她再都不吃牛肉||38|364|3||||||2..0.1;3..1.1;5..6.1;6..7.1;7..9.1;8..8.1~
 e|sevmeif lovrix hxef, zaifsix dox gevzer pif niex diefkaxlax lir tax|sɤ⁵³mei³⁵ lo⁵³zɿ⁵⁵ ɣɤ³⁵, tsai³⁵sɿ⁵⁵ to⁵⁵ kɤ⁵³tsɤ²¹ pʰi³⁵ niɛ⁵⁵ tiɛ³⁵kʰa⁵⁵la⁵⁵ li²¹ tʰa⁵⁵|||舍妹会做人，再世都不会说她媳妇的坏话||38|365|3||||||0..0.2;1..3.2;3..6.2;4..8.1;6..13.2;9..11.1~
 e|covminrzuf xiaxjianx mor seif, ngaf zaifsix dox hxiif taox|tsʰo⁵³mĩ²¹tsu³⁵ ɕia⁵⁵tɕiã⁵⁵ mo²¹ sɤɪ³⁵, ŋa³⁵ tsai³⁵sɿ⁵⁵ to⁵⁵ ɣɨɪ³⁵ tʰau⁵⁵|||外出打工下贱得要死，我再世都不去了||38|365|3||||||0..2.2;3..7.2;4..10.1;5..11.2;6..13.1~
-e|gof zaifhorqirzongx, hanf sir dax ber hanf weix dax|ko³⁵ tsai³⁵xo²¹tɕʰi²¹tsũ⁵⁵, xã³⁵ sɿ²¹ ta⁵⁵ pɤ²¹ xã³⁵ wuei⁵⁵ ta⁵⁵|||她适中，不怎么胖也不怎么瘦||38|365|3||||||7..12.1~
+e|gof zaifhorqirzongx, hanf sir dax ber hanf weix dax|ko³⁵ tsai³⁵xo²¹tɕʰi²¹tsũ⁵⁵, xã³⁵ sɿ²¹ ta⁵⁵ pɤ²¹ xã³⁵ wuei⁵⁵ ta⁵⁵|||她适中，不怎么胖也不怎么瘦||38|365|3||||||1..1.2;7..12.1~
 e|gof ngax yir liaor zaoxhux dox laox har daf|ko³⁵ ŋa⁵⁵ ji²¹ liau²¹ tsau⁵⁵xu⁵⁵ to⁵⁵ lau⁵⁵ xa²¹ ta³⁵|||他见我了招呼都没打一个||38|365|3||||||0..0.1;1..2.1;2..1.1;4..4.2;5..6.1;6..9.2;7..8.1;8..7.1~
 e|lovdifboxxix zaoxhux|lo⁵³ti³⁵po⁵⁵ɕi⁵⁵ tsau⁵⁵xu⁵⁵|||招呼病人||38|365|3||||||0..2.2;1..0.2~
 e|nif cuv zaoxhux box, ngaf paxyoux laox hxiif|ni³⁵ tsʰu⁵³ tsau⁵⁵xu⁵⁵ po⁵⁵, ŋa³⁵ pʰa⁵⁵jiou⁵⁵ lau⁵⁵ ɣɨɪ³⁵|||你招呼着家里，我去一下街上||38|365|3||||||0..0.1;2..1.2;4..7.1;5..11.2~
@@ -4180,7 +4171,7 @@ e|sef bor zaoxhuxhar bor xif, qivmor aixdox hanf rix dox|sɤ³⁵ po²¹ tsau⁵
 e|anf parpux loxzux yer laf bux zaoxtav tav|ã³⁵ pʰa²¹pʰu⁵⁵ lo⁵⁵tsu⁵⁵ jiɛ²¹ la³⁵ pu⁵⁵ tsau⁵⁵tʰa⁵³ tʰa⁵³|||我爷爷从来不糟蹋一颗粮食||38|366|3||||||1..1.2;2..3.2;3..10.2;4..8.1;5..9.1;6..6.2~
 e|cairmox anxkav hof tax zaoxtav|tsʰai²¹mo⁵⁵ ã⁵⁵kʰa⁵³ xo³⁵ tʰa⁵⁵ tsau⁵⁵tʰa⁵³|||好好剪，别糟蹋布||38|366|3||||||0..0.2;2..7.1;3..4.1;4..5.2~
 e|korhar nier biouf kanrkux lox dor zaoxtav liaox|kʰo²¹xa²¹ niɛ²¹ piou³⁵ kʰã²¹kʰu⁵⁵ lo⁵⁵ to²¹ tsau⁵⁵tʰa⁵³ liau⁵⁵|||阔下的女儿在山里被人糟蹋了||38|366|3||||||0..0.2;3..6.2;4..9.1;6..10.2~
-e|savzuf, refsux liex ngaf bixtax gar tafpax dox zaoxtongf|sa⁵³tsu³⁵, zɤ³⁵su⁵⁵ liɛ⁵⁵ ŋa³⁵ pi⁵⁵tʰa⁵⁵ ka²¹ tʰa³⁵pʰa⁵⁵ to⁵⁵ tsau⁵⁵tʰũ³⁵|||冬天，风刮得我大腿上的皮肤都焦痛||38|366|3||||||0..0.2;1..3.1;3..6.1;4..7.2;6..11.1;7..13.1~
+e|savzuf, refsux liex ngaf bixtax gar tafpax dox zaoxtongf|sa⁵³tsu³⁵, zɤ³⁵su⁵⁵ liɛ⁵⁵ ŋa³⁵ pi⁵⁵tʰa⁵⁵ ka²¹ tʰa³⁵pʰa⁵⁵ to⁵⁵ tsau⁵⁵tʰũ³⁵|||冬天，风刮得我大腿上的皮肤都焦痛||38|366|3||||||0..0.2;1..3.1;3..6.1;4..7.2;6..11.1;7..13.1;8..14.2~
 e|cexzix zaor, nif qivmor yivmor hxif laxniex|tsʰɤ⁵⁵tsɿ⁵⁵ tsau²¹, ni³⁵ tɕʰi⁵³mo²¹ ji⁵³mo²¹ ɣɨ³⁵ la⁵⁵niɛ⁵⁵|||车子已经走了，你怎么现在才来？||38|366|3||||||0..0.2;2..7.1;3..8.2;5..4.1;6..12.1~
 e|coxkex suanv nier xif keir box zaor|tsʰo⁵⁵kʰɤ⁵⁵ suã⁵³ niɛ²¹ ɕi³⁵ kʰei²¹ po⁵⁵ tsau²¹|||小凳子都到哪里去了？||38|366|3||||||0..1.2;1..0.1;4..5.2;6..7.2~
 e|gaif bexliexsix gof laf zex gaf liex yifbanx tafcix zaor|kai³⁵ pɤ⁵⁵liɛ⁵⁵sɿ⁵⁵ ko³⁵ la³⁵ tsɤ⁵⁵ ka³⁵ liɛ⁵⁵ ji³⁵pã⁵⁵ tʰa³⁵tsʰɿ⁵⁵ tsau²¹|||这个梨他咬一口去了一大半||38|366|3||||||0..0.2;1..2.1;2..3.1;3..5.1;4..6.1;9..7.2~
@@ -4243,7 +4234,7 @@ e|ngaf yer mex gaf liaox, zanfguaf dax niex|ŋa³⁵ jiɛ²¹ mɤ⁵⁵ ka³⁵ 
 e|mergur zanfliex niexkaxxixlanx|mɤ²¹ku²¹ tsã³⁵liɛ⁵⁵ niɛ⁵⁵kʰa⁵⁵ɕi⁵⁵lã⁵⁵|||肚子胀得不舒服||38|369|3||||||0..0.2~
 e|nif ziv bor zivbovzir heflanr tuf box, gox zanf six|ni³⁵ tsɿ⁵³ po²¹ tsɿ⁵³po⁵³tsɿ²¹ xɤ³⁵lã²¹ tʰu³⁵ po⁵⁵, ko⁵⁵ tsã³⁵ sɿ⁵⁵|||你给猪倒这么多猪食，会胀死它（的）||38|369|3||||||0..0.1;1..2.1;3..7.2;4..4.3;5..3.1;9..12.1~
 e|cer hur xif rir liaof mergur zanfgaxlax|tsʰɤ²¹ xu²¹ ɕi³⁵ zɿ²¹ liau³⁵ mɤ²¹ku²¹ tsã³⁵ka⁵⁵la⁵⁵|||水喝多了肚子胀胀的||38|369|3||||||0..0.1;1..1.1;3..2.1;5..4.2;6..6.2~
-e|ngaf laiv hongxxirlanf mor seif, koxbax zanfgaxlax|ŋa³⁵ lai⁵³ xũ⁵⁵ɕi²¹lã³⁵ mo²¹ sɤɪ³⁵, kʰo⁵⁵pa⁵⁵ tsã³⁵ka⁵⁵la⁵⁵|||我今天不舒服得很，脑袋涨涨的||38|369|3||||||0..0.1;1..1.2;5..9.2;6..11.2~
+e|ngaf laiv hongxxirlanf mor seif, koxbax zanfgaxlax|ŋa³⁵ lai⁵³ xũ⁵⁵ɕi²¹lã³⁵ mo²¹ sɤɪ³⁵, kʰo⁵⁵pa⁵⁵ tsã³⁵ka⁵⁵la⁵⁵|||我今天不舒服得很，脑袋涨涨的||38|369|3||||||0..0.1;1..1.2;2..3.3;5..9.2;6..11.2~
 e|gaif lanrqiour har zenx henv dor|kai³⁵ lã²¹tɕʰiou²¹ xa²¹ tsẽ⁵⁵ xẽ⁵³ to²¹|||打这篮球要肯争||38|369|3||||||0..1.1;2..0.1;5..4.1~
 e|senxyix laox zenx|sẽ⁵⁵ji⁵⁵ lau⁵⁵ tsẽ⁵⁵|||争一笔生意||38|369|3||||||0..3.2~
 e|jiv zenx lar liaor|tɕi⁵³ tsẽ⁵⁵ la²¹ liau²¹|||缝了几针||38|369|3||||||
@@ -4260,7 +4251,7 @@ e|gaif zenf wux, aix pianxsox|kai³⁵ tsẽ³⁵ wu⁵⁵, ai⁵⁵ pʰiã⁵�
 e|sif aox dianv zenf|sɿ³⁵ au⁵⁵ tiã⁵³ tsẽ³⁵|||十二点正||38|369|3||||||
 e|gaif cixkixtax lax yer zenf huanv dox aif xir|kai³⁵ tsʰɿ⁵⁵kʰɨ⁵⁵tʰa⁵⁵ la⁵⁵ jiɛ²¹ tsẽ³⁵ xuã⁵³ to⁵⁵ aɪ³⁵ ɕi²¹|||这种纸正反都可以写||38|369|3||||||0..0.1;1..2.1;6..5.1;8..6.2~
 e|gof zenf xiaofzanv, huf dix sour daf|ko³⁵ tsẽ³⁵ ɕiau³⁵tsã⁵³, xu³⁵ ti⁵⁵ sou²¹ ta³⁵|||他是正校长，不是副的||38|369|3||||||0..0.1;2..3.2;3..8.2;5..7.1;6..6.1~
-e|nif maofzix diex mor pianx liaox, laox zenf|ni³⁵ mau³⁵tsɿ⁵⁵ tiɛ⁵⁵ mo²¹ pʰiã⁵⁵ liau⁵⁵, lau⁵⁵ tsẽ³⁵|||你帽子戴偏了，正了一下||38|369|3||||||0..0.1;1..1.2~
+e|nif maofzix diex mor pianx liaox, laox zenf|ni³⁵ mau³⁵tsɿ⁵⁵ tiɛ⁵⁵ mo²¹ pʰiã⁵⁵ liau⁵⁵, lau⁵⁵ tsẽ³⁵|||你帽子戴偏了，正了一下||38|369|3||||||0..0.1;1..1.2;4..4.1~
 e|nif zenfgaxlax ongr bor, pianxgaxcar tax gaov bor|ni³⁵ tsẽ³⁵ka⁵⁵la⁵⁵ wũ²¹ po²¹, pʰiã⁵⁵ka⁵⁵tsʰa²¹ tʰa⁵⁵ kau⁵³ po²¹|||你正正地坐着，别偏偏的搞着||38|370|3||||||0..0.1;1..1.2;2..4.1;3..5.1;5..7.1;6..11.1~
 e|nif lox nier biouf afcix, nif lox dax zenfminrzenflux lir dor|ni³⁵ lo⁵⁵ niɛ²¹ piou³⁵ a³⁵tsʰɿ⁵⁵, ni³⁵ lo⁵⁵ ta⁵⁵ tsẽ³⁵mĩ²¹tsẽ³⁵lu⁵⁵ li²¹ to²¹|||你爱别人的女儿，你要正门正路地跟别人提亲||38|370|3||||||0..0.1;1..3.1;2..4.1;4..1.1;5..8.1;6..17.1;8..10.4;10..9.1~
 e|zenfsir bivsaif|tsẽ³⁵sɿ²¹ pi⁵³sai³⁵|||正式比赛||38|370|3||||||0..0.2;1..2.2~
@@ -4269,9 +4260,9 @@ e|gaif sar ngaf gox dax zenfsir lir lier|kai³⁵ sa²¹ ŋa³⁵ ko⁵⁵ ta⁵
 e|gaif gax niex zenfzaix gir zuf, dianfsanf suxsux tix|kai³⁵ ka⁵⁵ niɛ⁵⁵ tsẽ³⁵tsai⁵⁵ kɨ²¹ tsu³⁵, tiã³⁵sã³⁵ su⁵⁵su⁵⁵ tʰi⁵⁵|||这几天是正在热的时候，电扇不能收||38|370|3||||||0..0.1;1..1.1;2..2.1;3..4.2;4..6.2;5..8.2;6..11.2;7..15.1;8..13.2~
 e|ngaf yer gaif zux gof zenfzaix sixbax zaf lax|ŋa³⁵ jiɛ²¹ kai³⁵ tsu⁵⁵ ko³⁵ tsẽ³⁵tsai⁵⁵ sɿ⁵⁵pa⁵⁵ tsa³⁵ la⁵⁵|||我去吃饭的时候，她正在洗衣服||38|370|3||||||0..0.1;3..5.2;5..9.2;6..12.2~
 e|ngaf qievlir zur cer zenfzaix pev lar|ŋa³⁵ tɕʰiɛ⁵³li²¹ tsu²¹ tsʰɤ²¹ tsẽ³⁵tsai⁵⁵ pʰɤ⁵³ la²¹|||我进去的时候水正在沸腾||38|370|3||||||0..0.1;3..6.1;4..7.2~
-e|anf zenfzongx niex bifzixkar|ã³⁵ tsẽ³⁵tsũ⁵⁵ niɛ⁵⁵ pi³⁵tsɿ⁵⁵kʰa²¹|||我们是正宗的土家族||38|370|3||||||0..0.2;3..6.3~
-e|gaif sirlarrur xianxlivsov rix box xix, zenfzongx|kai³⁵ sɿ²¹la²¹zu²¹ ɕiã⁵⁵li⁵³so⁵³ zɿ⁵⁵ po⁵⁵ ɕi⁵⁵, tsẽ³⁵tsũ⁵⁵|||这腊肉是乡下人做的，正宗||38|370|3||||||0..0.1;1..1.2;2..4.3;3..7.1~
-e|gongxsex zenfminr laox kaix|kũ⁵⁵sɤ⁵⁵ tsẽ³⁵mĩ²¹ lau⁵⁵ kʰai⁵⁵|||到乡政府开个证明||38|370|3||||||1..6.2;3..4.1~
+e|anf zenfzongx niex bifzixkar|ã³⁵ tsẽ³⁵tsũ⁵⁵ niɛ⁵⁵ pi³⁵tsɿ⁵⁵kʰa²¹|||我们是正宗的土家族||38|370|3||||||0..0.2;1..3.2;3..6.3~
+e|gaif sirlarrur xianxlivsov rix box xix, zenfzongx|kai³⁵ sɿ²¹la²¹zu²¹ ɕiã⁵⁵li⁵³so⁵³ zɿ⁵⁵ po⁵⁵ ɕi⁵⁵, tsẽ³⁵tsũ⁵⁵|||这腊肉是乡下人做的，正宗||38|370|3||||||0..0.1;1..1.2;2..4.3;3..7.1;6..10.2~
+e|gongxsex zenfminr laox kaix|kũ⁵⁵sɤ⁵⁵ tsẽ³⁵mĩ²¹ lau⁵⁵ kʰai⁵⁵|||到乡政府开个证明||38|370|3||||||0..1.3;1..6.2;3..4.1~
 e|rar lifbux gav xir zix box|za²¹ li³⁵pu⁵⁵ ka⁵³ ɕi²¹ tsɿ⁵⁵ po⁵⁵|||注意鸡吃稻谷||38|370|3||||||0..2.1~
 e|yanrbir lax zix|jiã²¹pi²¹ la⁵⁵ tsɿ⁵⁵|||一根铅笔||38|370|3||||||1..0.1;2..1.1~
 e|ganxbir sox zix|kã⁵⁵pi²¹ so⁵⁵ tsɿ⁵⁵|||三根钢笔||38|370|3||||||0..2.2~
@@ -4299,7 +4290,7 @@ e|ngaf aixdox sar xief niex, ngaf zixgex gav zer lir|ŋa³⁵ ai⁵⁵to⁵⁵ s
 e|nif zixgex hxif, ngaf jiouf enrzir hur|ni³⁵ tsɿ⁵⁵kɤ⁵⁵ ɣɨ³⁵, ŋa³⁵ tɕiou³⁵ ẽ²¹tsɿ²¹ xu²¹|||你打先走，我就来了||38|372|3||||||0..0.1;2..3.1;3..5.1~
 e|gof aix afrex zixzixkuix, jier lier nif lixkoxlox dox berbeix liaox|ko³⁵ ai⁵⁵ a³⁵zɤ⁵⁵ tsɿ⁵⁵tsɿ⁵⁵kʰuei⁵⁵, tɕiɛ²¹ liɛ²¹ ni³⁵ li⁵⁵kʰo⁵⁵lo⁵⁵ to⁵⁵ pɤ²¹pei⁵⁵ liau⁵⁵|||她那声音娇滴滴的，喊得你心都软了||38|372|3||||||1..1.1;2..2.2;3..4.3;4..9.1;6..11.1;7..12.1;8..13.1;9..14.1~
 e|gaif biouf zixzixkuix, ngaf gox dax mefjier|kai³⁵ piou³⁵ tsɿ⁵⁵tsɿ⁵⁵kʰuei⁵⁵, ŋa³⁵ ko⁵⁵ ta⁵⁵ mɤ³⁵tɕiɛ²¹|||这女儿娇滴滴的，我拿她没有办法||38|372|3||||||0..0.1;2..3.3;3..8.1;5..11.2~
-e|gaif kartongr zir liaor, zoryongr manv taof|kai³⁵ kʰa²¹tʰũ²¹ tsɿ²¹ liau²¹, tso²¹jiũ²¹ mã⁵³ tʰaiu³⁵|||这根木头朽了，已没什么用了||38|373|3||||||0..0.1;1..2.2~
+e|gaif kartongr zir liaor, zoryongr manv taof|kai³⁵ kʰa²¹tʰũ²¹ tsɿ²¹ liau²¹, tso²¹jiũ²¹ mã⁵³ tʰaiu³⁵|||这根木头朽了，已没什么用了||38|373|3||||||0..0.1;1..2.2;4..11.1~
 e|gaif hxeflax zir liaor, laf dongx cixcax liex jiour dier liaor|kai³⁵ ɣɤ³⁵la⁵⁵ tsɿ²¹ liau²¹, la³⁵ tũ⁵⁵ tsʰɿ⁵⁵tsʰa⁵⁵ liɛ⁵⁵ tɕiou²¹ tiɛ²¹ liau²¹|||这根绳子脆了，一扯就断了||38|373|3||||||0..0.1;1..2.2;4..7.1;6..8.1;9..10.1~
 e|gaif karbar zirpargaif liaor, denxzix zaix tiux|kai³⁵ kʰa²¹pa²¹ tsɿ²¹pʰa²¹kai³⁵ liau²¹, tẽ⁵⁵tsɿ⁵⁵ tsai⁵⁵ tʰiu⁵⁵|||这木板朽朽的了，已不能钉钉子了||38|373|3||||||0..0.1;1..1.2;4..12.2;6..9.2~
 e|gaif hof zirpargaif, laf dongx buvbur liex jiour dier liaor|kai³⁵ xo³⁵ tsɿ²¹pʰa²¹kai³⁵, la³⁵ tũ⁵⁵ pu⁵³pu²¹ liɛ⁵⁵ tɕiou²¹ tiɛ²¹ liau²¹|||这布脆脆的，摸一下就烂了||38|373|3||||||0..0.1;1..1.1;3..7.1;4..8.1;5..6.1~
@@ -4315,7 +4306,7 @@ e|gaif karmongr bexliexsix zir mor manx liaox|kai³⁵ kʰa²¹mũ²¹ pɤ⁵⁵
 e|cifgax zir|tsʰɿ³⁵ka⁵⁵ tsɿ²¹|||生疮||38|373|3||||||
 e|laxtiex zir|la⁵⁵tʰiɛ⁵⁵ tsɿ²¹|||生癞子||38|373|3||||||0..1.2~
 e|ongxgor zir bor|wũ⁵⁵ko²¹ tsɿ²¹ po²¹|||戴耳环||38|373|3||||||0..1.2~
-e|wuf longxkuxlix laox zir bor|wu³⁵ lũ⁵⁵kʰu⁵⁵li⁵⁵ lau⁵⁵ tsɿ²¹ po²¹|||给牛戴一个铃铛||38|373|3||||||0..1.1;2..3.2~
+e|wuf longxkuxlix laox zir bor|wu³⁵ lũ⁵⁵kʰu⁵⁵li⁵⁵ lau⁵⁵ tsɿ²¹ po²¹|||给牛戴一个铃铛||38|373|3||||||0..1.1;1..5.2;2..3.2~
 e|gof sar lir zirgarzirlaif, ngaf xiv mor jinxsenrhuif|ko³⁵ sa²¹ li²¹ tsɿ²¹ka²¹tsɿ²¹lai³⁵, ŋa³⁵ ɕi⁵³ mo²¹ tɕĩ⁵⁵sẽ²¹xuei³⁵|||他说话颠三倒四的，我听得费劲||38|374|3||||||0..0.1;1..2.1;2..1.1;4..9.1;5..10.1~
 e|ongvgar gaf ziv yex liaox|wũ⁵³ka²¹ ka³⁵ tsɿ⁵³ jiɛ⁵⁵ liau⁵⁵|||到吃中饭的时候了||38|374|3||||||0..2.2;1..1.1;2..5.2;3..0.1~
 e|congf zivziv|tsʰũ³⁵ tsɿ⁵³tsɿ⁵³|||枪子子||38|374|3||||||0..0.1;1..1.2~
@@ -4465,8 +4456,8 @@ e|cixkax anf gax max dax zuanfzuanxtartar gaf|tsʰɿ⁵⁵kʰa⁵⁵ ã³⁵ ka�
 e|gaif wuf keir box zaor ngaf zuanfzuanxtartar nix jiv liaor dox yir daf|kai³⁵ wu³⁵ kʰei²¹ po⁵⁵ tsau²¹ ŋa³⁵ tsuã³⁵tsuã⁵⁵tʰa²¹tʰa²¹ ni⁵⁵ tɕi⁵³ liau²¹ to⁵⁵ ji²¹ ta³⁵|||这牛到哪里去了？我转转达达地找遍了都没看见||38|382|3||||||0..0.1;1..1.1;2..3.2;4..5.2;5..8.1;6..9.4;7..14.1;10..17.1;11..19.2;12..18.1~
 e|tuanr zuanf|tʰuã²¹ tsuã³⁵|||赚钱||38|382|3||||||0..1.1;1..0.1~
 e|ziv cixkax zux bif dox, yer zarzar zuix box dox|tsɿ⁵³ tsʰɿ⁵⁵kʰa⁵⁵ tsu⁵⁵ pɨ³⁵ to⁵⁵, jiɛ²¹ tsa²¹tsa²¹ tsuei⁵⁵ po⁵⁵ to⁵⁵|||猪过年要杀，饲料要使劲地追||38|382|3||||||0..0.1;1..1.2;3..4.1;4..3.1;5..6.2;7..12.1;9..8.1~
-e|xiaov qiongv liaor havtaif korhar ngax yir liaor jiouf zuirzuir|ɕiau⁵³ tɕʰiũ⁵³ liau²¹ xa⁵³tʰai³⁵ kʰo²¹xa²¹ ŋa⁵⁵ ji²¹ liau²¹ tɕiou³⁵ tsuei²¹tsuei²¹|||不知怎么了？阔下看见我就啧啧||38|382|3||||||0..0.2;4..6.2;5..10.1;6..8.2~
-e|zuif dongxbianxlaxbir|tsuei³⁵ tũ⁵⁵piã⁵⁵la⁵⁵pi²¹|||最东边||38|383|3||||||0..0.1~
+e|xiaov qiongv liaor havtaif korhar ngax yir liaor jiouf zuirzuir|ɕiau⁵³ tɕʰiũ⁵³ liau²¹ xa⁵³tʰai³⁵ kʰo²¹xa²¹ ŋa⁵⁵ ji²¹ liau²¹ tɕiou³⁵ tsuei²¹tsuei²¹|||不知怎么了？阔下看见我就啧啧||38|382|3||||||0..0.2;1..2.2;4..6.2;5..10.1;6..8.2~
+e|zuif dongxbianxlaxbir|tsuei³⁵ tũ⁵⁵piã⁵⁵la⁵⁵pi²¹|||最东边||38|383|3||||||0..0.1;1..1.2~
 e|lafyexganx zuif sav|la³⁵jiɛ⁵⁵kã⁵⁵ tsuei³⁵ sa⁵³|||腊月间最冷||38|383|3||||||1..3.1;2..4.1~
 e|bovlirdiex hurpar tar gercif zuif cer zaoxhux box dox|po⁵³li²¹tiɛ⁵⁵ xu²¹pʰa²¹ tʰa²¹ kɤ²¹tsʰɿ³⁵ tsuei³⁵ tsʰɤ²¹ tsau⁵⁵xu⁵⁵ po⁵⁵ to⁵⁵|||小孩家在河边玩最要当心水||38|383|3||||||1..4.1;3..6.1;4..7.1;5..11.1;6..9.2;8..8.1~
 e|girzuf ngaf lax niex zuifdix cer yix gaox zav|kɨ²¹tsu³⁵ ŋa³⁵ la⁵⁵ niɛ⁵⁵ tsuei³⁵ti⁵⁵ tsʰɤ²¹ ji⁵⁵ kau⁵⁵ tsa⁵³|||夏天，我一天最低洗一个澡||38|383|3||||||0..0.2;1..3.1;2..4.1;3..5.1;4..6.2~
@@ -4479,7 +4470,7 @@ e|gaif kur zongv liaox|kai³⁵ kʰu²¹ tsũ⁵³ liau⁵⁵|||这裤子短了|
 e|girzuf niev hxer pef zongv|kɨ²¹tsu³⁵ niɛ⁵³ ɣɤ²¹ pʰɤ³⁵ tsũ⁵³|||夏天昼长夜短||38|383|3||||||0..0.2;2..3.1~
 e|gaif hxeflax zongvkorkuix, sirkarcar lax pax dox bur dor taxtix|kai³⁵ ɣɤ³⁵la⁵⁵ tsũ⁵³kʰo²¹kʰuei⁵⁵, sɿ²¹kʰa²¹tsʰa²¹ la⁵⁵ pʰa⁵⁵ to⁵⁵ pu²¹ to²¹ tʰa⁵⁵tʰi⁵⁵|||这绳子短短的，一把草都捆不到||38|383|3||||||0..0.1;1..1.2;3..9.1;4..7.1;5..8.1;6..10.1~
 e|tortor zongvkuir|tʰo²¹tʰo²¹ tsũ⁵³kʰuei²¹|||短刀||38|383|3||||||0..1.1~
-e|gaif sixbax zongvkuir liaor, nif daf tix|kai³⁵ sɿ⁵⁵pa⁵⁵ tsũ⁵³kʰuei²¹ liau²¹, ni³⁵ ta³⁵ tʰi⁵⁵|||这衣服短了，你不能穿||38|383|3||||||0..0.1;1..1.2;4..6.1;5..9.1;6..7.2~
+e|gaif sixbax zongvkuir liaor, nif daf tix|kai³⁵ sɿ⁵⁵pa⁵⁵ tsũ⁵³kʰuei²¹ liau²¹, ni³⁵ ta³⁵ tʰi⁵⁵|||这衣服短了，你不能穿||38|383|3||||||0..0.1;1..1.2;2..3.1;4..6.1;5..9.1;6..7.2~
 e|cerlar kuanx dax, nif zanvjinf laf dongx zongf liex jiour af dioux|tsʰɤ²¹la²¹ kʰuã⁵⁵ ta⁵⁵, ni³⁵ tsã⁵³tɕĩ³⁵ la³⁵ tũ⁵⁵ tsũ³⁵ liɛ⁵⁵ tɕiou²¹ a³⁵ tiu⁵⁵|||水沟不宽，你使劲纵一下就过来了||38|384|3||||||0..0.2;1..3.1;3..5.1;5..9.1;6..10.1~
 e|ngaf gav dongr zongf liex dor qiourlanrlanx buvbur tir bor daf|ŋa³⁵ ka⁵³ tũ²¹ tsũ³⁵ liɛ⁵⁵ to²¹ tɕʰiou²¹lã²¹lã⁵⁵ pu⁵³pu²¹ tʰi²¹ po²¹ ta³⁵|||我纵了几下都没有摸到篮圈||38|384|3||||||0..0.1;1..3.1;2..4.1;7..8.1;10..6.2~
 e|cer gav zex hur|tsʰɤ²¹ ka⁵³ tsɤ⁵⁵ xu²¹|||喝几口水||38|384|3||||||0..3.1;3..0.1~
@@ -4523,8 +4514,8 @@ e|sir haiv dianf lanx ngax gaf tax, gaf liev daof zeflaxzivlar|sɿ²¹ xai⁵³ 
 e|korhar zeflaoxjinx, tuanr taif congf box dor yer pix box gaif|kʰo²¹xa²¹ tsɤ³⁵lau⁵⁵tɕĩ⁵⁵, tʰuã²¹ tʰai³⁵ tsʰũ³⁵ po⁵⁵ to²¹ jiɛ²¹ pʰɨ⁵⁵ po⁵⁵ kaɪ³⁵|||阔下尽嘴巴，没有钱借钱都要买东西吃||38|386|3||||||0..0.2;2..8.1;3..6.2;4..9.2;6..12.1;7..14.2;10..16.1~
 e|boxlir zefloxnianr mer huxsix koxkix|po⁵⁵li²¹ tsɤ³⁵lo⁵⁵niã²¹ mɤ²¹ xu⁵⁵sɿ⁵⁵ kʰo⁵⁵kʰɨ⁵⁵|||孩子嘴巴络连的话，就难伺候||38|386|3||||||0..0.2;4..10.1~
 e|sef cux lov sox laxhuv lanx yer gaf, zefbifbiv|sɤ³⁵ tsʰu⁵⁵ lo⁵³ so⁵⁵ la⁵⁵xu⁵³ lã⁵⁵ jiɛ²¹ ka³⁵, tsɤ³⁵pi³⁵pi⁵³|||你家只三个人吃饭，家口轻||38|386|3||||||1..1.1;2..5.1;6..6.1;7..7.1~
-e|gof tuanr taif liex canrganv loxzux zefbongflongx dax|ko³⁵ tʰuã²¹ tʰai³⁵ liɛ⁵⁵ tsʰã²¹kã⁵³ lo⁵⁵tsu⁵⁵ tsɤ³⁵pũ³⁵lũ⁵⁵ ta⁵⁵|||他没有钱，赶场从来没有动嘴巴||38|386|3||||||0..0.1;1..3.1;2..1.2;4..5.2;5..7.2;7..9.2~
-e|nif zefbongflongx divxir, jief bongflongx taxdor|ni³⁵ tsɤ³⁵pũ³⁵lũ⁵⁵ ti⁵³ɕi²¹, tɕiɛ³⁵ pũ³⁵lũ⁵⁵ tʰa⁵⁵to²¹|||你只要动嘴巴，不要动手||38|386|3||||||0..0.1;2..1.2;4..9.1;5..7.2~
+e|gof tuanr taif liex canrganv loxzux zefbongflongx dax|ko³⁵ tʰuã²¹ tʰai³⁵ liɛ⁵⁵ tsʰã²¹kã⁵³ lo⁵⁵tsu⁵⁵ tsɤ³⁵pũ³⁵lũ⁵⁵ ta⁵⁵|||他没有钱，赶场从来没有动嘴巴||38|386|3||||||0..0.1;1..3.1;2..1.2;4..5.2;5..7.2;6..11.3;7..9.2~
+e|nif zefbongflongx divxir, jief bongflongx taxdor|ni³⁵ tsɤ³⁵pũ³⁵lũ⁵⁵ ti⁵³ɕi²¹, tɕiɛ³⁵ pũ³⁵lũ⁵⁵ tʰa⁵⁵to²¹|||你只要动嘴巴，不要动手||38|386|3||||||0..0.1;1..3.3;2..1.2;4..9.1;5..7.2~
 e|nif laoxrenxgaxdiex dax sar lir zefberbeix lir dor|ni³⁵ lau⁵⁵zẽ⁵⁵ka⁵⁵tiɛ⁵⁵ ta⁵⁵ sa²¹ li²¹ tsɤ³⁵pɤ²¹pei⁵⁵ li²¹ to²¹|||你和老人家讲话要轻言细语地讲||38|386|3||||||0..0.1;3..6.1;4..5.1;5..8.4;6..13.1;7..7.1~
 e|nif rix mex rix, rix tax mer hanfhur, ngaf nix dax zefpinx niex hur taif|ni³⁵ zɿ⁵⁵ mɤ⁵⁵ zɿ⁵⁵, zɿ⁵⁵ tʰa⁵⁵ mɤ²¹ xã³⁵xu²¹, ŋa³⁵ ni⁵⁵ ta⁵⁵ tsɤ³⁵pʰĩ⁵⁵ niɛ⁵⁵ xu²¹ tʰai³⁵|||你如果做的话就做，不做就算了，我没时间和你拼嘴巴骨||38|386|3||||||0..0.1;1..3.1;3..7.1;4..10.1;5..9.1;7..12.2;8..15.1;9..20.1;10..16.1;11..21.4~
 e|gaif bovlir zefdanx, gaif gaf dax, aix bex gaf dax|kai³⁵ po⁵³li²¹ tsɤ³⁵tã⁵⁵, kai³⁵ ka³⁵ ta⁵⁵, ai⁵⁵ pɤ⁵⁵ ka³⁵ ta⁵⁵|||这孩子口淡，这也不吃，那也不吃||38|386|3||||||0..0.1;1..1.2;2..3.2;3..6.1;4..9.1;6..11.1;7..12.1;8..14.1~
@@ -4533,7 +4524,7 @@ e|aix kur zefhaf liaox, daf tix|ai⁵⁵ kʰu²¹ tsɤ³⁵xa³⁵ liau⁵⁵, t
 e|gaif haxcex banf box xix zefhof, gaf cax|kai³⁵ xa⁵⁵tsʰɤ⁵⁵ pã³⁵ po⁵⁵ ɕi⁵⁵ tsɤ³⁵xo³⁵, ka³⁵ tsʰa⁵⁵|||这菜办得合口，好吃||38|386|3||||||0..0.1;1..1.1;2..2.1;5..4.2;6..8.1;7..7.1~
 e|nif sixbax laox zef|ni³⁵ sɿ⁵⁵pa⁵⁵ lau⁵⁵ tsɤ³⁵|||你折一下衣服||38|386|3||||||0..0.1;1..4.2~
 e|zuf liex sixlanx cairmof zef box dox|tsu³⁵ liɛ⁵⁵ sɿ⁵⁵lã⁵⁵ tsʰai²¹mo³⁵ tsɤ³⁵ po⁵⁵ to⁵⁵|||起床后要把被子好好折着||38|386|3||||||0..0.2;2..5.2;3..7.2;4.2.9.1~
-e|xinf zefzexlixlix liex xinfhongx woftux cuv bor|ɕĩ³⁵ tsɤ³⁵tsɤ⁵⁵li⁵⁵li⁵⁵ liɛ⁵⁵ ɕĩ³⁵xũ⁵⁵ wo³⁵tʰu⁵⁵ tsʰu⁵³ po²¹|||把信折好后装在信封里||38|386|3||||||0..1.1;1..2.2;4..9.1;5..5.1~
+e|xinf zefzexlixlix liex xinfhongx woftux cuv bor|ɕĩ³⁵ tsɤ³⁵tsɤ⁵⁵li⁵⁵li⁵⁵ liɛ⁵⁵ ɕĩ³⁵xũ⁵⁵ wo³⁵tʰu⁵⁵ tsʰu⁵³ po²¹|||把信折好后装在信封里||38|386|3||||||0..1.1;1..2.2;3..7.2;4..9.1;5..5.1~
 e|corxier hxer nier xif xiaof, jiouf dianf zef|tsʰo²¹ɕiɛ²¹ ɣɤ²¹ niɛ²¹ ɕi³⁵ ɕiɛu³⁵, tɕiou³⁵ tiã³⁵ tsɤ³⁵|||鞋长的够了，就（是有）点儿窄||38|386|3||||||0..0.1;1..1.1~
 e|gevzer cuv zefgaxlax, lox heflanr dax qivmor ongr doif|kɤ⁵³tsɤ²¹ tsʰu⁵³ tsɤ³⁵ka⁵⁵la⁵⁵, lo⁵⁵ xɤ³⁵lã²¹ ta⁵⁵ tɕʰi⁵³mo²¹ wũ²¹ toɪ³⁵|||他屋子窄窄的，那么多人怎么住得下？||38|387|3||||||0..0.1;1..1.2;2..3.2;3..10.1;6..11.2~
 e|longrbair longr caf dax, ngaf jief gar qiaf zefbix liaox|lũ²¹pai²¹ lũ²¹ tsʰa³⁵ ta⁵⁵, ŋa³⁵ tɕiɛ³⁵ ka²¹ tɕʰia³⁵ tsɤ³⁵pi⁵⁵ liau⁵⁵|||今年年成不好，我手上有点儿窄逼了||38|387|3||||||0..0.2;1..2.2;2..5.1;3..4.1;4..7.1;5..8.1;6..9.1;8..13.2~
@@ -4557,7 +4548,7 @@ e|gaof tax zefziv, bovlir niexbiex bor lar|kau³⁵ tʰa⁵⁵ tsɤ³⁵tsɿ⁵�
 e|aoftixkux gev bifbaxdier niex hxix dax youf zefziv diouf|au³⁵tʰi⁵⁵kʰu⁵⁵ kɤ⁵³ pi³⁵pa⁵⁵tiɛ²¹ niɛ⁵⁵ ɣɨ⁵⁵ ta⁵⁵ jiou³⁵ tsɤ³⁵tsɿ⁵³ tiu³⁵|||奥梯枯他们父子俩又吵起来了||38|387|3||||||0..0.1;1..3.2;2..5.2;6..8.1;7..9.1~
 e|gaif bovlir wortongr tuf zefziv lar hur|kai³⁵ po⁵³li²¹ wo²¹tʰũ²¹ tʰu³⁵ tsɤ³⁵tsɿ⁵³ la²¹ xu²¹|||这孩子在摇窝里闹口了||38|387|3||||||0..0.1;1..1.2;2..4.2;3..6.1;5.2.3.1~
 e|aix porpaxceix laxniexlaxniex zefziv, hufnix gox gev|ai⁵⁵ pʰo²¹pʰa⁵⁵tsʰei⁵⁵ la⁵⁵niɛ⁵⁵la⁵⁵niɛ⁵⁵ tsɤ³⁵tsɿ⁵³, xu³⁵ni⁵⁵ ko⁵⁵ kɤ⁵³|||那老人整天唠唠叨叨，大家都怕她||38|387|3||||||0..0.1;1..1.2;2..3.2;4..10.2;6..13.1~
-e|anf niex hxix laxkux yir liaor, arsex dor arsex zefhongf buxcer|ã³⁵ niɛ⁵⁵ ɣɨ⁵⁵ la⁵⁵kʰu⁵⁵ ji²¹ liau²¹, a²¹sɤ⁵⁵ to²¹ a²¹sɤ⁵⁵ tsɤ³⁵xũ³⁵ pu⁵⁵tsʰɤ²¹|||我们两个路上见了，谁都没理谁||38|388|3||||||0.2.0.2;3..4.2;4..6.1;5..7.1;6..9.1;8..13.1~
+e|anf niex hxix laxkux yir liaor, arsex dor arsex zefhongf buxcer|ã³⁵ niɛ⁵⁵ ɣɨ⁵⁵ la⁵⁵kʰu⁵⁵ ji²¹ liau²¹, a²¹sɤ⁵⁵ to²¹ a²¹sɤ⁵⁵ tsɤ³⁵xũ³⁵ pu⁵⁵tsʰɤ²¹|||我们两个路上见了，谁都没理谁||38|388|3||||||0.2.0.2;3..4.2;4..6.1;5..7.1;6..9.1;8..13.1;9..12.1~
 e|niefbiex cax|niɛ³⁵piɛ⁵⁵ tsʰa⁵⁵|||想睡觉||38|389|3||||||
 e|gof sir laxniexhexlier gaf cax dax|ko³⁵ sɿ²¹ la⁵⁵niɛ⁵⁵xɤ⁵⁵liɛ²¹ ka³⁵ tsʰa⁵⁵ ta⁵⁵|||他不想天天吃肉||38|389|3||||||0..0.1;3..5.1~
 e|bexliexsix tief dox tartif, caxziv horlier cax lox|pɤ⁵⁵liɛ⁵⁵sɿ⁵⁵ tʰiɛ³⁵ to⁵⁵ tʰa²¹tʰi³⁵, tsʰa⁵⁵tsɿ⁵³ xo²¹liɛ²¹ tsʰa⁵⁵ lo⁵⁵|||梨子摘不着，用叉子叉吧||38|389|3||||||0..0.1;1..2.1;5..6.1~
@@ -4657,28 +4648,28 @@ e|nif sixbax daf mor cenxbox dax, cairmof laox cixcir|ni³⁵ sɿ⁵⁵pa⁵⁵ 
 e|sixbax cenxcenxtuxtux lanflanf box dox|sɿ⁵⁵pa⁵⁵ tsʰẽ⁵⁵tsʰẽ⁵⁵tʰu⁵⁵tʰu⁵⁵ lã³⁵lã³⁵ po⁵⁵ to⁵⁵|||衣服要抻抻敞敞地晒着||38|395|3||||||0..0.2;4..2.1~
 e|nif gaif sar gox dax lir mor cenxtuv box dox|ni³⁵ kai³⁵ sa²¹ ko⁵⁵ ta⁵⁵ li²¹ mo²¹ tsʰẽ⁵⁵tʰu⁵³ po⁵⁵ to⁵⁵|||你应该把这个事情跟她讲抻敞||38|395|3||||||0..0.1;1..4.2;2..6.2;5..10.1;7..12.1~
 e|gaif biouf sir bor xif cenxtuv, bav caf|kai³⁵ piou³⁵ sɿ²¹ po²¹ ɕi³⁵ tsʰẽ⁵⁵tʰu⁵³, pa⁵³ tsʰa³⁵|||这女孩长得抻敞，好看||38|395|3||||||0..0.1;5..6.1;6..9.1;7..8.1~
-e|laiv yer banf mor cenxtuv, hufnix lafdongxliex gaf jix liaox|lai⁵³ jiɛ²¹ pã³⁵ mo²¹ tsʰẽ⁵⁵tʰu⁵³, xu³⁵ni⁵⁵ la³⁵tũ⁵⁵liɛ⁵⁵ ka³⁵ tɕi⁵⁵ liau⁵⁵|||今天的饭菜做得抻敞，大家一下就全吃光了||38|395|3||||||0..0.2;4..8.1;5..10.2;7..16.1~
+e|laiv yer banf mor cenxtuv, hufnix lafdongxliex gaf jix liaox|lai⁵³ jiɛ²¹ pã³⁵ mo²¹ tsʰẽ⁵⁵tʰu⁵³, xu³⁵ni⁵⁵ la³⁵tũ⁵⁵liɛ⁵⁵ ka³⁵ tɕi⁵⁵ liau⁵⁵|||今天的饭菜做得抻敞，大家一下就全吃光了||38|395|3||||||0..0.2;4..8.1;5..10.2;6..12.2;7..16.1~
 e|nif ngax tiv nianxdir, ngaf gaif sar rix mor cenxtuv liex jiour hxif|ni³⁵ ŋa⁵⁵ tʰi⁵³ niã⁵⁵ti²¹, ŋa³⁵ kai³⁵ sa²¹ zɿ⁵⁵ mo²¹ tsʰẽ⁵⁵tʰu⁵³ liɛ⁵⁵ tɕiou²¹ ɣɨ³⁵|||你等我一下，我把这些事做抻敞了就走||38|395|3||||||0..0.1;1..2.1;2..1.1;4..6.1;5..8.2;6..10.1;7..11.1;9..13.1;12..16.1~
 e|sixbax pix liex jiour daf dox, tov tuf tax cenr bor|sɿ⁵⁵pa⁵⁵ pʰɨ⁵⁵ liɛ⁵⁵ tɕiou²¹ ta³⁵ to⁵⁵, tʰo⁵³ tʰu³⁵ tʰa⁵⁵ tsʰẽ²¹ po²¹|||衣服买了就要穿，别存到箱子里||38|395|3||||||0..0.2;1..2.1;4..6.1;6..11.2;7..13.1~
 e|mef tiefbax zer lief suivcir tuf cer lafbiex cenr bor dor|mɤ³⁵ tʰiɛ³⁵pa⁵⁵ tsɤ²¹ liɛ³⁵ suei⁵³tsʰɿ²¹ tʰu³⁵ tsʰɤ²¹ la³⁵piɛ⁵⁵ tsʰẽ²¹ po²¹ to²¹|||下大雨了，水池里要存一些水||38|395|3||||||1..1.1;4..5.2;5..7.1;6..12.1;7..10.2;10..8.1~
 e|tuanr yinrhanr tuf cenr bor xix caf niex|tʰuã²¹ jĩ²¹xã²¹ tʰu³⁵ tsʰẽ²¹ po²¹ ɕi⁵⁵ tsʰa³⁵ niɛ⁵⁵|||钱存在银行里好一些||38|395|3||||||0..0.1;1..3.2;2..5.1;6..6.1~
 e|anf arkox niex zov cenr liaor, savzuf aif|ã³⁵ a²¹kʰo⁵⁵ niɛ⁵⁵ tso⁵³ tsʰẽ²¹ liau²¹, sa⁵³tsu³⁵ aɪ³⁵|||我哥哥的亲事成了，冬天将娶（亲）||38|395|3||||||1..1.2;3..4.2;4..6.1;6..9.2~
 e|sir cenr woftux niex qif cenr|sɿ²¹ tsʰẽ²¹ wo³⁵tʰu⁵⁵ niɛ⁵⁵ tɕʰi³⁵ tsʰẽ²¹|||十成里面的七成（百分之七十）||38|395|3||||||2..2.2~
-e|longrbair longr caf, biv longxduxbaix lier nianv cenr rir nief|lũ²¹pai²¹ lũ²¹ tsʰa³⁵, pi⁵³ lũ⁵⁵tu⁵⁵pai⁵⁵ liɛ²¹ niã⁵³ tsʰẽ²¹ zɿ²¹ niɛ³⁵|||今年年成好，比去年增加了两成||38|395|3||||||0..0.2;1..2.2;2..4.1;3..6.1;6..12.1~
+e|longrbair longr caf, biv longxduxbaix lier nianv cenr rir nief|lũ²¹pai²¹ lũ²¹ tsʰa³⁵, pi⁵³ lũ⁵⁵tu⁵⁵pai⁵⁵ liɛ²¹ niã⁵³ tsʰẽ²¹ zɿ²¹ niɛ³⁵|||今年年成好，比去年增加了两成||38|395|3||||||0..0.2;1..2.2;2..4.1;3..6.1;4..7.2;6..12.1~
 e|cefsix zif xix caf, karmongr gar cenrtorsir liaor|tsʰɤ³⁵sɿ⁵⁵ tsɿ³⁵ ɕi⁵⁵ tsʰa³⁵, kʰa²¹mũ²¹ ka²¹ tsʰẽ²¹tʰo²¹sɿ²¹ liau²¹|||橘子结得好，树上成坨坨了||38|395|3||||||0..0.2;2..3.1;3..4.1;4..6.1;6..8.3~
 e|ngaf sixbax mex poxlax, cenrhanr nier xif lax pix taif|ŋa³⁵ sɿ⁵⁵pa⁵⁵ mɤ⁵⁵ pʰo⁵⁵la⁵⁵, tsʰẽ²¹xã²¹ niɛ²¹ ɕi³⁵ la⁵⁵ pʰi⁵⁵ tʰai³⁵|||我衣服虽多，但没有一件成行的||38|395|3||||||0..0.1;1..1.2;3..4.1;7..9.1;8..10.1;9..7.2~
 e|nianv cenr rix mor mir bor|niã⁵³ tsʰẽ²¹ zɿ⁵⁵ mo²¹ mi²¹ po²¹|||叠成两层铺着||38|395|3||||||0..2.1;4..4.1~
-e|sef banfgongxsir keif yif cenr gaf|sɤ³⁵ pã³⁵kũ⁵⁵sɿ²¹ kʰei³⁵ ji³⁵ tsʰẽ²¹ ka³⁵|||你们办公室在哪一层？||38|395|3||||||0..0.2~
+e|sef banfgongxsir keif yif cenr gaf|sɤ³⁵ pã³⁵kũ⁵⁵sɿ²¹ kʰei³⁵ ji³⁵ tsʰẽ²¹ ka³⁵|||你们办公室在哪一层？||38|395|3||||||0..0.2;1..2.3~
 e|bormor yif cenr|po²¹mo²¹ ji³⁵ tsʰẽ²¹|||一层薄膜||38|395|3||||||0..2.2~
 e|burcir yif cenr gur liaor|pu²¹tsʰɿ²¹ ji³⁵ tsʰẽ²¹ ku²¹ liau²¹|||落了一层灰尘||38|395|3||||||0..4.2~
-e|cenrlircenrsif woftux ongr bor qiev dor pix dox|tsʰẽ²¹li²¹tsʰẽ²¹sɿ³⁵ wo³⁵tʰu⁵⁵ wũ²¹ po²¹ tɕʰiɛ⁵³ to²¹ pʰi⁵⁵ to⁵⁵|||住在城里城市里什么都要买||38|396|3||||||0..4.2;4..7.2;6..11.1~
+e|cenrlircenrsif woftux ongr bor qiev dor pix dox|tsʰẽ²¹li²¹tsʰẽ²¹sɿ³⁵ wo³⁵tʰu⁵⁵ wũ²¹ po²¹ tɕʰiɛ⁵³ to²¹ pʰi⁵⁵ to⁵⁵|||住在城里城市里什么都要买||38|396|3||||||0..4.2;2.2.1.1;4..7.2;6..11.1~
 e|suxkux mor liex cenrtarcenrtar|su⁵⁵kʰu⁵⁵ mo²¹ liɛ⁵⁵ tsʰẽ²¹tʰa²¹tsʰẽ²¹tʰa²¹|||柴刀磨得亮光光的||38|396|3||||||0..0.2;3..4.3~
 e|cenrsif niex lanrqixzaix dox cenrtarcenrtar|tsʰẽ²¹sɿ³⁵ niɛ⁵⁵ lã²¹tɕʰi⁵⁵tsai⁵⁵ to⁵⁵ tsʰẽ²¹tʰa²¹tsʰẽ²¹tʰa²¹|||城市的夜晚都亮堂堂的||38|396|3||||||0..0.2;3..5.1~
 e|aix qievxier cenrtaix dianf xief|ai⁵⁵ tɕʰiɛ⁵³ɕiɛ²¹ tsʰẽ²¹tʰai⁵⁵ tiã³⁵ ɕiɛ³⁵|||那是什么？有点儿闪下闪下的||38|396|3||||||0..0.1;2..8.4~
 e|laiv lartief xixbuflix cenrtaixcenrtaix|lai⁵³ la²¹tʰiɛ³⁵ ɕi⁵⁵pu³⁵li⁵⁵ tsʰẽ²¹tʰai⁵⁵tsʰẽ²¹tʰai⁵⁵|||今晚星星亮晶晶的||38|396|3||||||1..0.2;2..2.2;3..4.3~
 e|sixbax gar nier ngox xixtax cenrtaixcenrtaix|sɿ⁵⁵pa⁵⁵ ka²¹ niɛ²¹ ŋo⁵⁵ ɕi⁵⁵tʰa⁵⁵ tsʰẽ²¹tʰai⁵⁵tsʰẽ²¹tʰai⁵⁵|||衣服上的银片儿亮闪闪的||38|396|3||||||0..0.2;1..2.1;2..3.1~
 e|afxix cenrcenr|a³⁵ɕi⁵⁵ tsʰẽ²¹tsʰẽ²¹|||新崭崭||38|396|3||||||0..0.1~
-e|longxgaxlax cenrcenr|lũ⁵⁵ka⁵⁵la⁵⁵ tsʰẽ²¹tsʰẽ²¹|||烂兮兮||38|396|3||||||
+e|longxgaxlax cenrcenr|lũ⁵⁵ka⁵⁵la⁵⁵ tsʰẽ²¹tsʰẽ²¹|||烂兮兮||38|396|3||||||0.2.0.3~
 e|jief niex cix horlier hafpaxgaix cenf box|tɕiɛ³⁵ niɛ⁵⁵ tsʰɿ⁵⁵ xo²¹liɛ²¹ xa³⁵pʰa⁵⁵kai⁵⁵ tsʰẽ³⁵ po⁵⁵|||用双手撑着下巴||38|396|3||||||3..0.1;5..3.1~
 e|gaif zixcov woxhaix, kartongr niex zix horlier cenf box|kai³⁵ tsɿ⁵⁵tsʰo⁵³ wo⁵⁵xaɪ⁵⁵, kʰa²¹tʰũ²¹ niɛ⁵⁵ tsɿ⁵⁵ xo²¹liɛ²¹ tsʰẽ³⁵ po⁵⁵|||这猪圈快要倒塌了，用两根木头撑着||38|396|3||||||0..0.1;3..12.2;5..1.1;6..9.1;7..14.1~
 e|niev cix|niɛ⁵³ tsʰɿ⁵⁵|||笑料||38|396|3||||||
@@ -4795,7 +4786,7 @@ e|barmianfsanx aox kuxcax curcur|pa²¹miã³⁵sã⁵⁵ au⁵⁵ kʰu⁵⁵ts�
 e|gof mievraf liex dox maxpar curcur liaor|ko³⁵ miɛ⁵³za³⁵ liɛ⁵⁵ to⁵⁵ ma⁵⁵pʰa²¹ tsʰu²¹tsʰu²¹ liau²¹|||他气得胡子都竖了||38|403|3||||||0..0.1;1..1.1;3..5.1;4..3.2;5..6.1~
 e|axliex afnix curcur lir henr, qixtixkuxtux cixhxex|a⁵⁵liɛ⁵⁵ a³⁵ni⁵⁵ tsʰu²¹tsʰu²¹ li²¹ xẽ²¹, tɕʰi⁵⁵tʰi⁵⁵kʰu⁵⁵tʰu⁵⁵ tsʰɿ⁵⁵ɣɤ⁵⁵|||我们喜欢直直地讲，不会拐弯抹角||38|403|3||||||1..0.2;3..7.1;5..11.4;6..9.2~
 e|sevmeif curcurlarlar, qiev daf box dox bavcaf|sɤ⁵³mei³⁵ tsʰu²¹tsʰu²¹la²¹la²¹, tɕʰiɛ⁵³ ta³⁵ po⁵⁵ to⁵⁵ pa⁵³tsʰa³⁵|||舍妹高高条条的，穿什么都好看||38|403|3||||||0..0.2;1..2.4;2..9.2;3..8.1;5..11.1;6..12.2~
-e|aix dianfxianxkartongr laf zix curcurlarlar aoxcair zuxzux bor lar|ai⁵⁵ tiã³⁵ɕiã⁵⁵kʰa²¹tʰũ²¹ la³⁵ tsɿ⁵⁵ tsʰu²¹tsʰu²¹la²¹la²¹ au⁵⁵tsʰai²¹ tsu⁵⁵tsu⁵⁵ po²¹ la²¹|||那根电线杆高高条条地立在那里||38|403|3||||||0..0.1;4..5.4;5..12.2;7.2.11.1~
+e|aix dianfxianxkartongr laf zix curcurlarlar aoxcair zuxzux bor lar|ai⁵⁵ tiã³⁵ɕiã⁵⁵kʰa²¹tʰũ²¹ la³⁵ tsɿ⁵⁵ tsʰu²¹tsʰu²¹la²¹la²¹ au⁵⁵tsʰai²¹ tsu⁵⁵tsu⁵⁵ po²¹ la²¹|||那根电线杆高高条条地立在那里||38|403|3||||||0..0.1;1..2.3;4..5.4;5..12.2;7.2.11.1~
 e|gaif kar laf zix curcurpar, pixkix jievlax riv xir|kai³⁵ kʰa²¹ la³⁵ tsɿ⁵⁵ tsʰu²¹tsʰu²¹pʰa²¹, pʰɨ⁵⁵kʰɨ⁵⁵ tɕiɛ⁵³la⁵⁵ zɿ⁵³ ɕi²¹|||这根木头直溜溜的，可以做薅锄把||38|403|3||||||0..0.1;1..2.2;4..4.3;5..12.2;7..11.1;8..9.2~
 e|ngaf lir arsex wor curcurpar liex ngaf zixgex zuxzux bor lar|ŋa³⁵ li²¹ a²¹sɤ⁵⁵ wo²¹ tsʰu²¹tsʰu²¹pʰa²¹ liɛ⁵⁵ ŋa³⁵ tsɿ⁵⁵kɤ⁵⁵ tsu⁵⁵tsu⁵⁵ po²¹ la²¹|||我说是谁啊？直杆杆地站在我前面的||38|403|3||||||0..0.1;1..1.1;2..3.1;6..12.1;7..13.2;8..10.1;9.2.11.1~
 e|gof aoxcair curcurcarcar zuxzux bor|ko³⁵ au⁵⁵tsʰai²¹ tsʰu²¹tsʰu²¹tsʰa²¹tsʰa²¹ tsu⁵⁵tsu⁵⁵ po²¹|||他矗矗插插地在那里站着||38|403|3||||||0..0.1;1..7.2;2..1.4;3..9.1~
@@ -4811,8 +4802,8 @@ e|gaif cov wortur yer heflanr cuv dor tar tif|kai³⁵ tsʰo⁵³ wo²¹tʰu²¹
 e|gaofcair ngaiv nier, mefzer lier jiour cer cuv|kau³⁵tsʰai²¹ ŋai⁵³ niɛ²¹, mɤ³⁵tsɤ²¹ liɛ²¹ tɕiou²¹ tsʰɤ²¹ tsʰu⁵³|||这里低些，一下雨就装水||38|404|3||||||0..0.2;3..6.2;6..10.1~
 e|caivhuar cuf|tsʰai⁵³xua²¹ tsʰu³⁵|||出谜语||38|404|3||||||0..1.2;1..0.1~
 e|ngaf nix cixcix gav bur cuf, nif af af dix taxtix laox bav bav|ŋa³⁵ ni⁵⁵ tsʰɿ⁵⁵tsʰɿ⁵⁵ ka⁵³ pu²¹ tsʰu³⁵, ni³⁵ a³⁵ a³⁵ ti⁵⁵ tʰa⁵⁵tʰi⁵⁵ lau⁵⁵ pa⁵³ pa⁵³|||我给你出几个字，看一下你写得来写不来？||38|404|3||||||0..0.1;1..2.1;2..6.1;3..4.2;5..3.1;6..11.1;7..15.1;8..12.1;12..8.1~
-e|zaov bor daof, cufgongx dox hux|tsau⁵³ po²¹ tau³⁵, tsʰu³⁵kũ⁵⁵ to⁵⁵ xu⁵⁵|||不早了，可以出工了||38|404|3||||||4.2.4.2~
-e|jiftivhuaf zux afnix laxniexhevlier cufgongx dox|tɕi³⁵tʰi⁵³xua³⁵ tsu⁵⁵ a³⁵ni⁵⁵ la⁵⁵niɛ⁵⁵xɤ⁵³liɛ²¹ tsʰu³⁵kũ⁵⁵ to⁵⁵|||集体化时我们每天都要出工||38|404|3||||||2..4.2;5..9.1~
+e|zaov bor daof, cufgongx dox hux|tsau⁵³ po²¹ tau³⁵, tsʰu³⁵kũ⁵⁵ to⁵⁵ xu⁵⁵|||不早了，可以出工了||38|404|3||||||3..6.2;4.2.4.2~
+e|jiftivhuaf zux afnix laxniexhevlier cufgongx dox|tɕi³⁵tʰi⁵³xua³⁵ tsu⁵⁵ a³⁵ni⁵⁵ la⁵⁵niɛ⁵⁵xɤ⁵³liɛ²¹ tsʰu³⁵kũ⁵⁵ to⁵⁵|||集体化时我们每天都要出工||38|404|3||||||2..4.2;4..10.2;5..9.1~
 e|nif lifbux songfgax woftux laox cuax, pif mor pifpix zix xix zaoxhux box|ni³⁵ li³⁵pu⁵⁵ sũ³⁵ka⁵⁵ wo³⁵tʰu⁵⁵ lau⁵⁵ tsʰua⁵⁵, pʰi³⁵ mo²¹ pʰi³⁵pʰi⁵⁵ tsɿ⁵⁵ ɕi⁵⁵ tsau⁵⁵xu⁵⁵ po⁵⁵|||你把稻谷在碓里𣀔一下，小心别舂成粉粉||38|404|3||||||0..0.1;1..2.2;2..5.1;3..6.1;8..17.2~
 e|laiv ngaf benvlair tarhongf nier xif, gev jinv cuaif|lai⁵³ ŋa³⁵ pẽ⁵³lai²¹ tʰa²¹xũ³⁵ niɛ²¹ ɕi³⁵, kɤ⁵³ tɕĩ⁵³ tsʰuai³⁵|||今天我本来不要的，他们老是劝||38|404|3||||||0..0.2;1..2.1;2..3.2;3..5.2;6..9.2~
 e|paxgux yif cuanx|pʰa⁵⁵ku⁵⁵ ji³⁵ tsʰuã⁵⁵|||一串辣椒||38|404|3||||||0..2.2~
@@ -4844,19 +4835,19 @@ e|arbur pifpix congx|a²¹pu²¹ pʰi³⁵pʰi⁵⁵ tsʰũ⁵⁵|||冲葛粉||3
 e|refpax cernianrsuir dax congx box hur cax|zɤ³⁵pʰa⁵⁵ tsʰɤ²¹niã²¹suei²¹ ta⁵⁵ tsʰũ⁵⁵ po⁵⁵ xu²¹ tsʰa⁵⁵|||用凉水冲甜酒好喝||38|406|3||||||3..3.1;6..6.1~
 e|corxier wov barzif cer horlier laox congx pier|tsʰo²¹ɕiɛ²¹ wo⁵³ pa²¹tsɿ³⁵ tsʰɤ²¹ xo²¹liɛ²¹ lau⁵⁵ tsʰũ⁵⁵ pʰiɛ²¹|||洗鞋泥巴先用水冲一下||38|406|3||||||0..1.1;2..2.2;3..6.1;4..5.1;6..7.1~
 e|ngaf jir congx liaox, laf dongx lav lier jiour kuixkuix laox xief|ŋa³⁵ tɕi²¹ tsʰũ⁵⁵ liau⁵⁵, la³⁵ tũ⁵⁵ la⁵³ liɛ²¹ tɕiou²¹ kʰuei⁵⁵kʰuei⁵⁵ lau⁵⁵ ɕiɛ³⁵|||我脚肿了，一按就有一个窝儿||38|406|3||||||0..0.1;1..1.1;6..5.1;10..9.2~
-e|wuf ongx tix, congxbanxtianxlivqier ngaf dor siv dor|wu³⁵ wũ⁵⁵ tʰi⁵⁵, tsʰũ⁵⁵pã⁵⁵tʰiã⁵⁵li⁵³tɕʰiɛ²¹ ŋa³⁵ to²¹ sɿ⁵³ to²¹|||牛不能借，春耕我自己要用||38|406|3||||||0..0.1;1..3.1;2..1.2;4..8.2;5..7.1;6..11.1;7..10.1~
-e|laofrex bavmav congrsanrzongr, ngaf qievlir tir|lau³⁵zɤ⁵⁵ pa⁵³ma⁵³ tsʰũ²¹sã²¹tsũ²¹, ŋa³⁵ tɕʰiɛ⁵³li²¹ tʰi²¹|||看热闹的人重山重的，我进不去||38|407|3||||||0..1.2;3..10.1~
-e|ngaf congrdurbortux liex mor dafxiaor kaov tir larniex|ŋa³⁵ tsʰũ²¹tu²¹po²¹tʰu⁵⁵ liɛ⁵⁵ mo²¹ ta³⁵ɕiau²¹ kʰau⁵³ tʰi²¹ la²¹niɛ⁵⁵|||我复读后才考上大学||38|407|3||||||0..0.1;4..7.2;7..4.1~
+e|wuf ongx tix, congxbanxtianxlivqier ngaf dor siv dor|wu³⁵ wũ⁵⁵ tʰi⁵⁵, tsʰũ⁵⁵pã⁵⁵tʰiã⁵⁵li⁵³tɕʰiɛ²¹ ŋa³⁵ to²¹ sɿ⁵³ to²¹|||牛不能借，春耕我自己要用||38|406|3||||||0..0.1;1..3.1;2..1.2;3..5.2;4..8.2;5..7.1;6..11.1;7..10.1~
+e|laofrex bavmav congrsanrzongr, ngaf qievlir tir|lau³⁵zɤ⁵⁵ pa⁵³ma⁵³ tsʰũ²¹sã²¹tsũ²¹, ŋa³⁵ tɕʰiɛ⁵³li²¹ tʰi²¹|||看热闹的人重山重的，我进不去||38|407|3||||||0..1.2;2..5.3;3..10.1~
+e|ngaf congrdurbortux liex mor dafxiaor kaov tir larniex|ŋa³⁵ tsʰũ²¹tu²¹po²¹tʰu⁵⁵ liɛ⁵⁵ mo²¹ ta³⁵ɕiau²¹ kʰau⁵³ tʰi²¹ la²¹niɛ⁵⁵|||我复读后才考上大学||38|407|3||||||0..0.1;1..1.2;4..7.2;7..4.1~
 e|ganxcaxgenx nianv congf|kã⁵⁵tsʰa⁵⁵kẽ⁵⁵ niã⁵³ tsʰũ³⁵|||两节甘蔗||38|407|3||||||1..0.1~
 e|muvnier yif congf|mu⁵³niɛ²¹ ji³⁵ tsʰũ³⁵|||一节竹子||38|407|3||||||0..2.2~
-e|muxnier congfcongx|mu⁵⁵niɛ²¹ tsʰũ³⁵tsʰũ⁵⁵|||竹子节节||38|407|3||||||0..0.2~
+e|muxnier congfcongx|mu⁵⁵niɛ²¹ tsʰũ³⁵tsʰũ⁵⁵|||竹子节节||38|407|3||||||0..0.2;1..2.2~
 e|aix bovlir jir congfcongxhxer|ai⁵⁵ po⁵³li²¹ tɕi²¹ tsʰũ³⁵tsʰũ⁵⁵ɣɤ²¹|||那孩子腿节节长||38|407|3||||||0..0.1;1..1.2~
 e|ngaf nix dax tuanr dianf congf liex zix piix|ŋa³⁵ ni⁵⁵ ta⁵⁵ tʰuã²¹ tiã³⁵ tsʰũ³⁵ liɛ⁵⁵ tsɿ⁵⁵ pʰiɪ⁵⁵|||我向你借点钱去买猪||38|407|3||||||0..0.1;1..2.1;3..5.1;7..8.1~
 e|ngaf gox bor tuanr yif bex kuaiv congf liex tox dav niex|ŋa³⁵ ko⁵⁵ po²¹ tʰuã²¹ ji³⁵ pɤ⁵⁵ kʰuai⁵³ tsʰũ³⁵ liɛ⁵⁵ tʰo⁵⁵ ta⁵³ niɛ⁵⁵|||我给他借了一百块钱，（他）还没还||38|407|3||||||0..0.1;1..2.1;3..8.1;5..5.2;6..7.1;7..3.1;9..13.1;11..15.1~
-e|nif baixdiex peiv dianf lor, dianf congf dox|ni³⁵ pai⁵⁵tiɛ⁵⁵ pʰei⁵³ tiã³⁵ lo²¹, tiã³⁵ tsʰũ³⁵ to⁵⁵|||你要少骂一点儿小孩儿，多鼓励一点儿||38|407|3||||||0..0.1;2..2.1;3..4.2;4..3.1;5..14.2~
-e|korhar boxlirdiex congf liex lov nier yer hxef henv|kʰo²¹xa²¹ po⁵⁵li²¹tiɛ⁵⁵ tsʰũ³⁵ liɛ⁵⁵ lo⁵³ niɛ²¹ jiɛ²¹ ɣɤ³⁵ xẽ⁵³|||阔下经常怂恿孩子们偷别人的东西||38|407|3||||||0..0.2;1..6.3;4..11.1;6..13.2;7..9.1~
+e|nif baixdiex peiv dianf lor, dianf congf dox|ni³⁵ pai⁵⁵tiɛ⁵⁵ pʰei⁵³ tiã³⁵ lo²¹, tiã³⁵ tsʰũ³⁵ to⁵⁵|||你要少骂一点儿小孩儿，多鼓励一点儿||38|407|3||||||0..0.1;2..2.1;3..4.2;4..3.1;5..14.2;6..12.2~
+e|korhar boxlirdiex congf liex lov nier yer hxef henv|kʰo²¹xa²¹ po⁵⁵li²¹tiɛ⁵⁵ tsʰũ³⁵ liɛ⁵⁵ lo⁵³ niɛ²¹ jiɛ²¹ ɣɤ³⁵ xẽ⁵³|||阔下经常怂恿孩子们偷别人的东西||38|407|3||||||0..0.2;1..6.3;2..4.2;4..11.1;6..13.2;7..9.1~
 e|gof wurguxcenrcenr ngax lor, xinx congfcaifhaxcexgaf liaox|ko³⁵ wu²¹ku⁵⁵tsʰẽ²¹tsʰẽ²¹ ŋa⁵⁵ lo²¹, ɕĩ⁵⁵ tsʰũ³⁵tsʰai³⁵xa⁵⁵tsʰɤ⁵⁵ka³⁵ liau⁵⁵|||他平白无故地骂我，兴许吃冲菜了||38|407|3||||||0..0.1;1..1.4;2..7.1;3..6.1;4..9.2~
-e|gof bovlir nier befbex, gaif sar lir cex|ko³⁵ po⁵³li²¹ niɛ²¹ pɤ³⁵pɤ⁵⁵, kai³⁵ sa²¹ li²¹ tsʰɤ⁵⁵|||他是孩子的伯伯，这事该说||38|407|3||||||0..0.1;1..2.2;4..8.1;5..9.1;6..11.1~
+e|gof bovlir nier befbex, gaif sar lir cex|ko³⁵ po⁵³li²¹ niɛ²¹ pɤ³⁵pɤ⁵⁵, kai³⁵ sa²¹ li²¹ tsʰɤ⁵⁵|||他是孩子的伯伯，这事该说||38|407|3||||||0..0.1;1..2.2;3..5.2;4..8.1;5..9.1;6..11.1~
 e|nif hanf sarrur tax, har cex|ni³⁵ xã³⁵ sa²¹zu²¹ tʰa⁵⁵, xa²¹ tsʰɤ⁵⁵|||你这么不听话，该打||38|407|3||||||0..0.1;1..1.2;2..4.2;3..3.1;4..8.1~
 e|cer laf cex|tsʰɤ²¹ la³⁵ tsʰɤ⁵⁵|||一瓢水||38|407|3||||||0..2.1~
 e|poxtax niex cex|pʰo⁵⁵tʰa⁵⁵ niɛ⁵⁵ tsʰɤ⁵⁵|||两瓢糠||38|407|3||||||0..2.1~
@@ -4882,7 +4873,7 @@ e|gaif yanryif dianv xir, cerlar senx xix henx liaox caf dax|kai³⁵ jiã²¹ji
 e|mef gar liaor, cerlar woftux niex cer dox gar jir liaox|mɤ³⁵ ka²¹ liau²¹, tsʰɤ²¹la²¹ wo³⁵tʰu⁵⁵ niɛ⁵⁵ tsʰɤ²¹ to⁵⁵ ka²¹ tɕi²¹ liau⁵⁵|||天旱了，沟里的水都干了||38|408|3||||||0..0.1;1..1.1;6..7.1;7..8.1~
 e|gaif lanrcanr wuanvtianr cer xief, nif bavliex air arbar gar cerlar xief|kai³⁵ lã²¹tsʰã²¹ wuã⁵³tʰiã²¹ tsʰɤ²¹ ɕiɛ³⁵, ni³⁵ pa⁵³liɛ⁵⁵ ai²¹ a²¹pa²¹ ka²¹ tsʰɤ²¹la²¹ ɕiɛ³⁵|||这地方以前有水，你看那石头上有水路||38|408|3||||||0..0.1;1..1.2;3..6.1;5..8.1;8..11.2;10..15.2~
 e|nif gaif kaxbiexliex cerluxlux, zirhxerbuflix gav bur yir daf|ni³⁵ kai³⁵ kʰa⁵⁵piɛ⁵⁵liɛ⁵⁵ tsʰɤ²¹lu⁵⁵lu⁵⁵, tsɿ²¹ɣɤ²¹pu³⁵li⁵⁵ ka⁵³ pu²¹ ji²¹ ta³⁵|||你这稀饭稀溜溜的，没看见几颗米||38|408|3||||||0..0.1;1..1.1;2..2.2;3..4.3;4..14.1;7..10.2;8..9.1~
-e|mef laf pex tiefbax zer liex laixhuanxlanx cerlongxcerdor liaor|mɤ³⁵ la³⁵ pʰɤ⁵⁵ tʰiɛ³⁵pa⁵⁵ tsɤ²¹ liɛ⁵⁵ lai⁵⁵xuã⁵⁵lã⁵⁵ tsʰɤ²¹lũ⁵⁵tsʰɤ²¹to²¹ liau²¹|||下一夜大雨后，今早上满河大水了||38|408|3||||||1..1.1;2..2.1;3..3.1;6..7.2~
+e|mef laf pex tiefbax zer liex laixhuanxlanx cerlongxcerdor liaor|mɤ³⁵ la³⁵ pʰɤ⁵⁵ tʰiɛ³⁵pa⁵⁵ tsɤ²¹ liɛ⁵⁵ lai⁵⁵xuã⁵⁵lã⁵⁵ tsʰɤ²¹lũ⁵⁵tsʰɤ²¹to²¹ liau²¹|||下一夜大雨后，今早上满河大水了||38|408|3||||||1..1.1;2..2.1;3..3.1;6..7.2;7..10.4~
 e|girzuf anf huanf cernianrsuirhur xif|kɨ²¹tsu³⁵ ã³⁵ xuã³⁵ tsʰɤ²¹niã²¹suei²¹xu²¹ ɕi³⁵|||夏天，我们总是喝凉水||38|409|3||||||0..0.2;1..3.2;2..5.2;3..7.3~
 e|parpax lir miefgor canf afnix parpux cernianrsuirhur|pʰa²¹pʰa⁵⁵ li²¹ miɛ³⁵ko²¹ tsʰã³⁵ a³⁵ni⁵⁵ pʰa²¹pʰu⁵⁵ tsʰɤ²¹niã²¹suei²¹xu²¹|||讲故事唱山歌我爷爷（像）喝凉水||38|409|3||||||0..1.2;3..3.1;5..7.2;6..12.3~
 e|gaif sir xinx cer har liaor, cerbaorzir|kai³⁵ sɿ²¹ ɕĩ⁵⁵ tsʰɤ²¹ xa²¹ liau²¹, tsʰɤ²¹pau²¹tsɿ²¹|||这肉可能注水了，水渍渍的||38|409|3||||||0..0.1;1..1.1;3..5.1;6..8.3~
@@ -4890,7 +4881,7 @@ e|havlierjiefdaxwuv cerpaivkuaif niex|xa⁵³liɛ²¹tɕiɛ³⁵ta⁵⁵wu⁵³ 
 e|gaif bexliexsix cerpaorpaor, gaf cax|kai³⁵ pɤ⁵⁵liɛ⁵⁵sɿ⁵⁵ tsʰɤ²¹pʰau²¹pʰau²¹, ka³⁵ tsʰa⁵⁵|||这梨水汪汪的，好吃||38|409|3||||||0..0.1;1..1.1;2..2.3;3..8.1;4..7.1~
 e|gaofcair cerpircerpar, nif gaof tax gaov, nif niex corxier kavbieiv|kau³⁵tsʰai²¹ tsʰɤ²¹pʰi²¹tsʰɤ²¹pʰa²¹, ni³⁵ kau³⁵ tʰa⁵⁵ kau⁵³, ni³⁵ niɛ⁵⁵ tsʰo²¹ɕiɛ²¹ kʰa⁵³piɛɪ⁵³|||这儿水渍水渍的，你别待在这儿，会弄湿你的鞋||38|409|3||||||0..0.2;1..2.4;2..8.1;4..9.1;6..18.1;7..19.1;8..20.1~
 e|gaif lifbux aixdox cerperliexliex, gaxniex tix liaox mor har caixxir|kai³⁵ li³⁵pu⁵⁵ ai⁵⁵to⁵⁵ tsʰɤ²¹pʰɤ²¹liɛ⁵⁵liɛ⁵⁵, ka⁵⁵niɛ⁵⁵ tʰi⁵⁵ liau⁵⁵ mo²¹ xa²¹ tsʰai⁵⁵ɕi²¹|||这稻谷还穗嫩嫩的，要等一阵子才能收割||38|409|3||||||0..0.1;1..1.2;2..3.1;5..10.1;8..16.2~
-e|mef yif paox zer liex aix wuanrgarsir cerperliexliex liex ongf tiux|mɤ³⁵ ji³⁵ pʰau⁵⁵ tsɤ²¹ liɛ⁵⁵ ai⁵⁵ wuã²¹ka²¹sɿ²¹ tsʰɤ²¹pʰɤ²¹liɛ⁵⁵liɛ⁵⁵ liɛ⁵⁵ wũ³⁵ tʰiu⁵⁵|||一场雨后那黄瓜已水灵灵地长起来了||38|409|3||||||1..0.1;2..1.1;5..4.1;6..5.2;9..12.1~
+e|mef yif paox zer liex aix wuanrgarsir cerperliexliex liex ongf tiux|mɤ³⁵ ji³⁵ pʰau⁵⁵ tsɤ²¹ liɛ⁵⁵ ai⁵⁵ wuã²¹ka²¹sɿ²¹ tsʰɤ²¹pʰɤ²¹liɛ⁵⁵liɛ⁵⁵ liɛ⁵⁵ wũ³⁵ tʰiu⁵⁵|||一场雨后那黄瓜已水灵灵地长起来了||38|409|3||||||0..2.1;1..0.1;2..1.1;5..4.1;6..5.2;9..12.1~
 e|korhar nier biouf cerperliexliex, ngaf zardox gox dianf afcix lax|kʰo²¹xa²¹ niɛ²¹ piou³⁵ tsʰɤ²¹pʰɤ²¹liɛ⁵⁵liɛ⁵⁵, ŋa³⁵ tsa²¹to⁵⁵ ko⁵⁵ tiã³⁵ a³⁵tsʰɿ⁵⁵ la⁵⁵|||阔下的女儿水灵灵的，我真的有点儿爱她||38|409|3||||||0..0.2;4..10.1;5..11.2;8..16.1~
 e|gaif bovlir cersirxier lier, tanrgar laox weir bor dor|kai³⁵ po⁵³li²¹ tsʰɤ²¹sɿ²¹ɕiɛ²¹ liɛ²¹, tʰã²¹ka²¹ lau⁵⁵ wuei²¹ po²¹ to²¹|||这孩子涎水流得厉害，要围一个围嘴儿||38|409|3||||||0..0.1;1..1.2;4..14.3;5..12.2;6..11.1;8..10.1~
 e|gaif bovlir cersirlaxlax, xinx sixsix sir dix hur|kai³⁵ po⁵³li²¹ tsʰɤ²¹sɿ²¹la⁵⁵la⁵⁵, ɕĩ⁵⁵ sɿ⁵⁵sɿ⁵⁵ sɿ²¹ ti⁵⁵ xu²¹|||这孩子涎水拉拉的，兴许要长牙齿了||38|409|3||||||0..0.1;1..1.2;2..3.4;3..9.2;4..13.2;6..11.1~
@@ -4904,12 +4895,12 @@ e|nif gaofcair bor cerqiour xief|ni³⁵ kau³⁵tsʰai²¹ po²¹ tsʰɤ²¹tɕ
 e|anf havlier cerqiour dixxir|ã³⁵ xa⁵³liɛ²¹ tsʰɤ²¹tɕʰiou²¹ ti⁵⁵ɕi²¹|||我家的狗能泅水||38|410|3||||||1..3.1;3..4.1~
 e|gir lier, anf dax hurpar tuf cerzaiv yar|kɨ²¹ liɛ²¹, ã³⁵ ta⁵⁵ xu²¹pʰa²¹ tʰu³⁵ tsʰɤ²¹tsaɪ⁵³ jia²¹|||热得很，我们一起去河里洗澡啊！||38|410|3||||||0..0.1;2..4.2;3..6.2;4..9.1;6..11.2~
 e|ruanf gir xir gev, certanrtanx woftux cerzav henv|zuã³⁵ kɨ²¹ ɕi²¹ kɤ⁵³, tsʰɤ²¹tʰã²¹tʰã⁵⁵ wo³⁵tʰu⁵⁵ tsʰɤ²¹tsa⁵³ xẽ⁵³|||水牛怕热，喜欢在水塘里滚澡||38|410|3||||||0..0.2;5..10.1;6..12.1~
-e|mef gax niex zer liex keir dox cercarcar|mɤ³⁵ ka⁵⁵ niɛ⁵⁵ tsɤ²¹ liɛ⁵⁵ kʰei²¹ to⁵⁵ tsʰɤ²¹tsʰa²¹tsʰa²¹|||下了几天雨，哪里都水嚓嚓的||38|410|3||||||1..2.1;2..3.1;5..6.2;6..8.1;7..9.3~
+e|mef gax niex zer liex keir dox cercarcar|mɤ³⁵ ka⁵⁵ niɛ⁵⁵ tsɤ²¹ liɛ⁵⁵ kʰei²¹ to⁵⁵ tsʰɤ²¹tsʰa²¹tsʰa²¹|||下了几天雨，哪里都水嚓嚓的||38|410|3||||||0..4.1;1..2.1;2..3.1;5..6.2;6..8.1;7..9.3~
 e|mefzer, sixbax lax niex lanrlanf liaox aixdox cercanrcanr|mɤ³⁵tsɤ²¹, sɿ⁵⁵pa⁵⁵ la⁵⁵ niɛ⁵⁵ lã²¹lã³⁵ liau⁵⁵ ai⁵⁵to⁵⁵ tsʰɤ²¹tsʰã²¹tsʰã²¹|||下雨，衣服晒了一天还是湿漉漉的||38|410|3||||||0..0.2;1..3.2;2..7.1;3..8.1;4..5.1;6..9.1;7..11.3~
 e|jianfguax horlier cercir|tɕiã³⁵kua⁵⁵ xo²¹liɛ²¹ tsʰɤ²¹tsʰɿ²¹|||用西红柿打汤||38|410|3||||||0..1.3;1..0.1~
 e|nif dor rix tax mer hanfhur, lox bor cer wufqix tax tuf|ni³⁵ to²¹ zɿ⁵⁵ tʰa⁵⁵ mɤ²¹ xã³⁵xu²¹, lo⁵⁵ po²¹ tsʰɤ²¹ wu³⁵tɕʰi⁵⁵ tʰa⁵⁵ tʰu³⁵|||你自己不做就算了，别给别人倒冷水||38|411|3||||||0..0.1;1..1.2;2..4.1;3..3.1;5..6.2;6..12.1;8..15.1;9..14.1;10..11.1;11..13.1~
-e|gaif cirzir lixpix cairmof tix bor daf, cerongr tav|kai³⁵ tsʰɿ²¹tsɿ²¹ li⁵⁵pʰɨ⁵⁵ tsʰai²¹mo³⁵ tʰi⁵⁵ po²¹ ta³⁵, tsʰɤ²¹wũ²¹ tʰa⁵³|||这水池底子没弄好，不坐水||38|411|3||||||0..0.1;2..3.2;3..7.1;6..5.1~
-e|tianxjioux ranf gaif lax kex ngaiv nier, mefzer liaor jiour huanf cerongr|tʰiã⁵⁵tɕiou⁵⁵ zã³⁵ kai³⁵ la⁵⁵ kʰɤ⁵⁵ ŋai⁵³ niɛ²¹, mɤ³⁵tsɤ²¹ liau²¹ tɕiou²¹ xuã³⁵ tsʰɤ²¹wũ²¹|||天井数这一块最低，一下雨就总是坐水||38|411|3||||||0..0.2;2..3.1;3..9.1;7..10.2;10..13.2~
+e|gaif cirzir lixpix cairmof tix bor daf, cerongr tav|kai³⁵ tsʰɿ²¹tsɿ²¹ li⁵⁵pʰɨ⁵⁵ tsʰai²¹mo³⁵ tʰi⁵⁵ po²¹ ta³⁵, tsʰɤ²¹wũ²¹ tʰa⁵³|||这水池底子没弄好，不坐水||38|411|3||||||0..0.1;2..3.2;3..7.1;6..5.1;7..10.2~
+e|tianxjioux ranf gaif lax kex ngaiv nier, mefzer liaor jiour huanf cerongr|tʰiã⁵⁵tɕiou⁵⁵ zã³⁵ kai³⁵ la⁵⁵ kʰɤ⁵⁵ ŋai⁵³ niɛ²¹, mɤ³⁵tsɤ²¹ liau²¹ tɕiou²¹ xuã³⁵ tsʰɤ²¹wũ²¹|||天井数这一块最低，一下雨就总是坐水||38|411|3||||||0..0.2;2..3.1;3..9.1;7..10.2;10..13.2;11..15.2~
 e|nif gaif cifgax hanf cerharharliaor, aixdox sexzoxbaix tax|ni³⁵ kai³⁵ tsʰɿ³⁵ka⁵⁵ xã³⁵ tsʰɤ²¹xa²¹xa²¹liau²¹, ai⁵⁵to⁵⁵ sɤ⁵⁵tso⁵⁵paɪ⁵⁵ tʰa⁵⁵|||你这疮都这么水下下的了，还不去看医生！||38|411|3||||||0..0.1;1..1.1;2..2.1;3..4.2;5..12.1~
 e|gaif kixtix lixpix gar dongrgar laox xiaof, cerher|kai³⁵ kʰɨ⁵⁵tʰi⁵⁵ li⁵⁵pʰɨ⁵⁵ ka²¹ tũ²¹ka²¹ lau⁵⁵ ɕiɛu³⁵, tsʰɤ²¹xɤ²¹|||这盆子底子上有一个眼了，漏水||38|411|3||||||0..0.1;1..1.2;2..3.2;5..7.2;7..12.2~
 e|gaif cov wuav dur tir bor daf, mefzer lier jiour cerher|kai³⁵ tsʰo⁵³ wua⁵³ tu²¹ tʰi²¹ po²¹ ta³⁵, mɤ³⁵tsɤ²¹ liɛ²¹ tɕiou²¹ tsʰɤ²¹xɤ²¹|||这房子瓦没盖好，一下雨就漏雨||38|411|3||||||0..0.1;1..1.2;2..3.1;3..5.1;6..4.1;7..9.2~
@@ -4975,7 +4966,7 @@ e|nif tax guxdux bor, gaofcair hxexsexhxexdir|ni³⁵ tʰa⁵⁵ ku⁵⁵tu⁵�
 e|aix hxexsexhxexdir laf liex, cov woftux tax suxsux bor|ai⁵⁵ ɣɤ⁵⁵sɤ⁵⁵ɣɤ⁵⁵ti²¹ la³⁵ liɛ⁵⁵, tsʰo⁵³ wo³⁵tʰu⁵⁵ tʰa⁵⁵ su⁵⁵su⁵⁵ po²¹|||把那些脏里脏的扔掉，别在家里收着||38|415|3||||||0..1.1;1..3.4;6..10.1;7..14.1~
 e|laxbexsix hxextax|la⁵⁵pɤ⁵⁵sɿ⁵⁵ ɣɤ⁵⁵tʰa⁵⁵|||萝卜菜缨子||38|416|3||||||0..0.3;1..3.2~
 e|ngaf gaif gaxniex jinv hxexcexsor, sexzox laox baiv|ŋa³⁵ kai³⁵ ka⁵⁵niɛ⁵⁵ tɕĩ⁵³ ɣɤ⁵⁵tsʰɤ⁵⁵so²¹, sɤ⁵⁵tso⁵⁵ lau⁵⁵ paɪ⁵³|||我这阵子老是闭尿，要去看一下医生||38|416|3||||||0..0.1;1..1.1;4..6.2~
-e|aix suifdongf hxer xirtaif, qif lix tafcix xief|ai⁵⁵ suei³⁵tũ³⁵ ɣɤ²¹ ɕi²¹tʰai³⁵, tɕʰi³⁵ li⁵⁵ tʰa³⁵tsʰɿ⁵⁵ ɕiɛ³⁵|||那隧洞长得不得了，有七里多||38|416|3||||||0..0.1;2..3.1;3..5.3;6..12.1~
+e|aix suifdongf hxer xirtaif, qif lix tafcix xief|ai⁵⁵ suei³⁵tũ³⁵ ɣɤ²¹ ɕi²¹tʰai³⁵, tɕʰi³⁵ li⁵⁵ tʰa³⁵tsʰɿ⁵⁵ ɕiɛ³⁵|||那隧洞长得不得了，有七里多||38|416|3||||||0..0.1;1..1.2;2..3.1;3..5.3;6..12.1~
 e|lav hxer|la⁵³ ɣɤ²¹|||路程远||38|416|3||||||0..0.2;1..2.1~
 e|niexzex hxer|niɛ⁵⁵tsɤ⁵⁵ ɣɤ²¹|||年岁远||38|416|3||||||1..2.1~
 e|gaif lav laf zix hxerbar|kai³⁵ la⁵³ la³⁵ tsɿ⁵⁵ ɣɤ²¹pa²¹|||这一条路长||38|416|3||||||0..0.1;1..3.1;2..1.1;3..2.1;4..4.1~
@@ -5025,7 +5016,7 @@ e|gof keif sirjier enrzif wor|ko³⁵ kʰei³⁵ sɿ²¹tɕiɛ²¹ ẽ²¹tsɿ³
 e|nif gaf gaf tax wor|ni³⁵ ka³⁵ ka³⁵ tʰa⁵⁵ wo²¹|||你吃不吃喔？||38|419|3||||||0..0.1;1..1.1;2..3.1;3..2.1~
 e|laxminr tongf box, cux dianf workix|la⁵⁵mĩ²¹ tʰũ³⁵ po⁵⁵, tsʰu⁵⁵ tiã³⁵ wo²¹kʰɨ⁵⁵|||把门开着，屋里有点儿黑||38|419|3||||||0..1.1;1..2.1;2..3.1;5..10.1~
 e|aix dongrgaf tuf workirkix, qiev dor yir daf|ai⁵⁵ tũ²¹ka³⁵ tʰu³⁵ wo²¹kʰɨ²¹kʰɨ⁵⁵, tɕʰiɛ⁵³ to²¹ ji²¹ ta³⁵|||那洞里黑洞洞的，什么都看不见||38|419|3||||||0..0.1;1..1.1;2..2.1;3..3.3;4..8.2;6..13.1;7..12.1~
-e|wovtar workixdanrdanr, nif dianftongr lax pax hor|wo⁵³tʰa²¹ wo²¹kʰɨ⁵⁵tã²¹tã²¹, ni³⁵ tiã³⁵tʰũ²¹ la⁵⁵ pʰa⁵⁵ xo²¹|||外面黑黢黢的，你拿个手电筒||38|419|3||||||0..0.2;1..2.3;2..7.1;6..8.1~
+e|wovtar workixdanrdanr, nif dianftongr lax pax hor|wo⁵³tʰa²¹ wo²¹kʰɨ⁵⁵tã²¹tã²¹, ni³⁵ tiã³⁵tʰũ²¹ la⁵⁵ pʰa⁵⁵ xo²¹|||外面黑黢黢的，你拿个手电筒||38|419|3||||||0..0.2;1..2.3;2..7.1;3..11.2;6..8.1~
 e|aix karkorlaoxsanx woftux niex karmongr workixdanrdanr|ai⁵⁵ kʰa²¹kʰo²¹lau⁵⁵sã⁵⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ kʰa²¹mũ²¹ wo²¹kʰɨ⁵⁵tã²¹tã²¹|||那深山老林里的树木黑压压的||38|419|3||||||0..0.1;1..1.4;2..5.1;4..7.1;5..9.3~
 e|kar wov|kʰa²¹ wo⁵³|||背柴火||38|419|3||||||0..1.2;1..0.1~
 e|gof beifsanx bovlir wov bor lar|ko³⁵ pei³⁵sã⁵⁵ po⁵³li²¹ wo⁵³ po²¹ la²¹|||她背上背着孩子||38|419|3||||||2..5.2~
@@ -5046,7 +5037,7 @@ e|gev niex hxix davhar xir wof|kɤ⁵³ niɛ⁵⁵ ɣɨ⁵⁵ ta⁵³xa²¹ ɕi�
 e|gev lir kanrkuxniexyer woftux ranf liv wof niex|kɤ⁵³ li²¹ kʰã²¹kʰu⁵⁵niɛ⁵⁵jiɛ²¹ wo³⁵tʰu⁵⁵ zã³⁵ li⁵³ wo³⁵ niɛ⁵⁵|||他们说山里的野兽里面数老虎最恶||38|420|3||||||0..0.2;1..2.1;3..8.2~
 e|sufsux zif xix wof, refsux bex sux xix wof|su³⁵su⁵⁵ tsɿ³⁵ ɕi⁵⁵ wo³⁵, zɤ³⁵su⁵⁵ pɤ⁵⁵ su⁵⁵ ɕi⁵⁵ wo³⁵|||雪下得恶，风也刮得恶||38|420|3||||||0..0.1;4..5.1;5..6.1~
 e|gof lir xir wof, rix lur lavtaif|ko³⁵ li²¹ ɕi²¹ wo³⁵, zɿ⁵⁵ lu²¹ la⁵³tʰai³⁵|||他讲得恶，做起来（却）不行||38|420|3||||||0..0.1;1..1.1;2..2.1;4..5.1;5..6.2~
-e|ngaf yivmor nix wof jier, nif qiongv tif tax|ŋa³⁵ ji⁵³mo²¹ ni⁵⁵ wo³⁵ tɕiɛ²¹, ni³⁵ tɕʰiũ⁵³ tʰi³⁵ tʰa⁵⁵|||我刚才恶喊你，你怎么不答应？||38|420|3||||||0..0.1;1..1.2;2..5.1;4..4.1;5..7.1;7..11.2~
+e|ngaf yivmor nix wof jier, nif qiongv tif tax|ŋa³⁵ ji⁵³mo²¹ ni⁵⁵ wo³⁵ tɕiɛ²¹, ni³⁵ tɕʰiũ⁵³ tʰi³⁵ tʰa⁵⁵|||我刚才恶喊你，你怎么不答应？||38|420|3||||||0..0.1;1..1.2;2..5.1;4..4.1;5..7.1;6..8.2;7..11.2~
 e|afnix qirnier wofjiev, gox jiev dox taxtiux|a³⁵ni⁵⁵ tɕʰi²¹niɛ²¹ wo³⁵tɕiɛ⁵³, ko⁵⁵ tɕiɛ⁵³ to⁵⁵ tʰa⁵⁵tʰiu⁵⁵|||我们在后面恶追，（但）已追不上他了||38|420|3||||||0..0.2;3..15.1~
 e|nif wof gaf wof gaf niex, qiev sar xief hor|ni³⁵ wo³⁵ ka³⁵ wo³⁵ ka³⁵ niɛ⁵⁵, tɕʰiɛ⁵³ sa²¹ ɕiɛ³⁵ xo²¹|||你恶吃恶吃的，有什么事吗？||38|420|3||||||0..0.1;2..2.1;4..4.1;6..8.2;7..10.1~
 e|gof sixbax wof zar wof zar gav dongr zaf liex jiouf zaf jiv liaor|ko³⁵ sɿ⁵⁵pa⁵⁵ wo³⁵ tsa²¹ wo³⁵ tsa²¹ ka⁵³ tũ²¹ tsa³⁵ liɛ⁵⁵ tɕiou³⁵ tsa³⁵ tɕi⁵³ liau²¹|||她恶洗恶洗地几下就把衣服洗完了||38|420|3||||||3..2.1;6..6.1;7..7.1;8..4.1;11..12.1;12..13.1~
@@ -5066,7 +5057,7 @@ e|korhar wofbiv, gev arbax dianf dox zer daf|kʰo²¹xa²¹ wo³⁵pi⁵³, kɤ�
 e|caifzix pif woftux niex wofbivwoflaix piev liex dor|tsʰai³⁵tsɿ⁵⁵ pʰi³⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ wo³⁵pi⁵³wo³⁵lai⁵⁵ pʰiɛ⁵³ liɛ⁵⁵ to²¹|||锄油菜（草）要把里面的杂里杂苗拔掉||38|421|3||||||0..1.2;2..8.2;4..13.2~
 e|sav, caov bor xir haxcex gavdongr lier jiour wux liaox|sa⁵³, tsʰau⁵³ po²¹ ɕi²¹ xa⁵⁵tsʰɤ⁵⁵ ka⁵³tũ²¹ liɛ²¹ tɕiou²¹ wu⁵⁵ liau⁵⁵|||（天气）冷，炒好的菜一会儿就凉了||38|421|3||||||0..4.1;4..9.1;5.2.10.3;8..14.1~
 e|kaxbiexliex safgeixhuxhux, gavdongr wux liex gaf|kʰa⁵⁵piɛ⁵⁵liɛ⁵⁵ sa³⁵kei⁵⁵xu⁵⁵xu⁵⁵, ka⁵³tũ²¹ wu⁵⁵ liɛ⁵⁵ ka³⁵|||稀饭烫得很，凉一会儿再吃||38|421|3||||||0..0.2;2..7.3;3..6.1;5..11.1~
-e|gof longryaof hur lier guf dox wux liaox|ko³⁵ lũ²¹jiau³⁵ xu²¹ liɛ²¹ ku³⁵ to⁵⁵ wu⁵⁵ liau⁵⁵|||她喝农药了，脸都乌了||38|422|3||||||2..1.1;4..6.1;5..7.1~
+e|gof longryaof hur lier guf dox wux liaox|ko³⁵ lũ²¹jiau³⁵ xu²¹ liɛ²¹ ku³⁵ to⁵⁵ wu⁵⁵ liau⁵⁵|||她喝农药了，脸都乌了||38|422|3||||||1..2.2;2..1.1;4..6.1;5..7.1~
 e|bovlir sav mor zafqixtafpax dor wufsixsir liaor|po⁵³li²¹ sa⁵³ mo²¹ tsa³⁵tɕʰi⁵⁵tʰa³⁵pʰa⁵⁵ to²¹ wu³⁵sɿ⁵⁵sɿ²¹ liau²¹|||孩子冷得嘴巴唇都乌卡卡的了||38|422|3||||||0..0.2;1..2.1;5..8.3~
 e|wuf kev mief liex wux wux ongr lar|wu³⁵ kʰɤ⁵³ miɛ³⁵ liɛ⁵⁵ wu⁵⁵ wu⁵⁵ wũ²¹ la²¹|||牛角吹得呜呜地响||38|422|3||||||0..0.1;1..1.1;2..2.1~
 e|aix karkux lov wuxhux wuxhux mofhux lax|ai⁵⁵ kʰa²¹kʰu⁵⁵ lo⁵³ wu⁵⁵xu⁵⁵ wu⁵⁵xu⁵⁵ mo³⁵xu⁵⁵ la⁵⁵|||那山里（有）人在呜呼呜呼地喊||38|422|3||||||0..0.1;1..1.2;2..6.1;5..13.1;6..7.1~
@@ -5089,9 +5080,9 @@ e|nif woxlux liex haxcex dianf wuv jief|ni³⁵ wo⁵⁵lu⁵⁵ liɛ⁵⁵ xa�
 e|nif safqix wuv lier wuv, laox jir|ni³⁵ sa³⁵tɕʰi⁵⁵ wu⁵³ liɛ²¹ wu⁵³, lau⁵⁵ tɕi²¹|||你头发非常蓬乱，梳一下||38|423|3||||||0..0.1;1..1.2;3..3.2;4..5.2~
 e|sixbax niexpuxzux wuxpixwuxrax laf box lax|sɿ⁵⁵pa⁵⁵ niɛ⁵⁵pʰu⁵⁵tsu⁵⁵ wu⁵⁵pʰi⁵⁵wu⁵⁵za⁵⁵ la³⁵ po⁵⁵ la⁵⁵|||衣服乱七八糟地扔在床上||38|423|3||||||0..0.2;2..2.4;5..8.1~
 e|nif safqix hanf wuxtaxtax, yivmor zuf lax niex hor|ni³⁵ sa³⁵tɕʰi⁵⁵ xã³⁵ wu⁵⁵tʰa⁵⁵tʰa⁵⁵, ji⁵³mo²¹ tsu³⁵ la⁵⁵ niɛ⁵⁵ xo²¹|||你头发这么乱蓬蓬的，刚起来吗？||38|423|3||||||0..0.1;1..1.2;2..3.2;3..5.3;4..10.1;5..11.2~
-e|gof corjier sivnir bor, safqix bex wuxtongxkaxsaix|ko³⁵ tsʰo²¹tɕiɛ²¹ sɿ⁵³ni²¹ po²¹, sa³⁵tɕʰi⁵⁵ pɤ⁵⁵ wu⁵⁵tʰũ⁵⁵kʰa⁵⁵sai⁵⁵|||她趿着鞋，头发也乱蓬蓬的||38|423|3||||||4..5.2;5..7.1~
+e|gof corjier sivnir bor, safqix bex wuxtongxkaxsaix|ko³⁵ tsʰo²¹tɕiɛ²¹ sɿ⁵³ni²¹ po²¹, sa³⁵tɕʰi⁵⁵ pɤ⁵⁵ wu⁵⁵tʰũ⁵⁵kʰa⁵⁵sai⁵⁵|||她趿着鞋，头发也乱蓬蓬的||38|423|3||||||4..5.2;5..7.1;6..8.3~
 e|korhar nier niefzox wuxtongxkaxsaix|kʰo²¹xa²¹ niɛ²¹ niɛ³⁵tso⁵⁵ wu⁵⁵tʰũ⁵⁵kʰa⁵⁵sai⁵⁵|||阔下的床铺乱糟糟的||38|423|3||||||0..0.2;2..3.2~
-e|sufsux arsir poxtax daxzer wuxtongxwuxtongx liex zix diux|su³⁵su⁵⁵ a²¹sɿ²¹ pʰo⁵⁵tʰa⁵⁵ ta⁵⁵tsɤ²¹ wu⁵⁵tʰũ⁵⁵wu⁵⁵tʰũ⁵⁵ liɛ⁵⁵ tsɿ⁵⁵ tiu⁵⁵|||白雪像（筛）糠一样纷纷扬扬地落下来了||38|423|3||||||0..1.1;1..0.1;2..6.1;3..7.2;7..16.2~
+e|sufsux arsir poxtax daxzer wuxtongxwuxtongx liex zix diux|su³⁵su⁵⁵ a²¹sɿ²¹ pʰo⁵⁵tʰa⁵⁵ ta⁵⁵tsɤ²¹ wu⁵⁵tʰũ⁵⁵wu⁵⁵tʰũ⁵⁵ liɛ⁵⁵ tsɿ⁵⁵ tiu⁵⁵|||白雪像（筛）糠一样纷纷扬扬地落下来了||38|423|3||||||0..1.1;1..0.1;2..6.1;3..7.2;4..9.4;7..16.2~
 e|gaif cov gef gox gaox liex wuxcavcar, ngax youf lafjiex saftiex dox|kai³⁵ tsʰo⁵³ kɤ³⁵ ko⁵⁵ kau⁵⁵ liɛ⁵⁵ wu⁵⁵tsʰa⁵³tsʰa²¹, ŋa⁵⁵ jiou³⁵ la³⁵tɕiɛ⁵⁵ sa³⁵tʰiɛ⁵⁵ to⁵⁵|||他们把这屋子搞得乱糟糟的，我又要收拾一阵子||38|423|3||||||0..3.1;1..4.2;3..0.1;4..6.1;6..8.3;7..13.1;8..14.1;10..16.2;11..15.1~
 e|luf sir wuv|lu³⁵ sɿ²¹ wu⁵³|||六十五||38|423|3||||||0..0.1;1..1.1~
 e|wuv qianx|wu⁵³ tɕʰiã⁵⁵|||五千||38|423|3||||||
@@ -5131,7 +5122,7 @@ e|hanf zaov gev jiour wuf wuafcir wuafcir jiev lar huf|xã³⁵ tsau⁵³ kɤ⁵
 e|wuaiv nif niex yer bievlir liaor|wuai⁵³ ni³⁵ niɛ⁵⁵ jiɛ²¹ piɛ⁵³li²¹ liau²¹|||喂！你的东西掉了||38|426|3||||||1..2.1;2..3.1;3..4.2;4..6.1~
 e|wuaiv nif keir box hxiif|wuai⁵³ ni³⁵ kʰei²¹ po⁵⁵ ɣɨɪ³⁵|||喂！你往哪里去？||38|426|3||||||1..2.1;2..4.2~
 e|lir xir zaif caf rix dax bex wuanxdanx|li²¹ ɕi²¹ tsai³⁵ tsʰa³⁵ zɿ⁵⁵ ta⁵⁵ pɤ⁵⁵ wuã⁵⁵tã⁵⁵|||说的再好不去做也枉蛋||38|426|3||||||0..0.1;2..2.1;3..3.1;4..6.1;6..7.1~
-e|gaif karmongr lax mongx ongf mor wuanx liaox, qiev zoryongr taof|kai³⁵ kʰa²¹mũ²¹ la⁵⁵ mũ⁵⁵ wũ³⁵ mo²¹ wuã⁵⁵ liau⁵⁵, tɕʰiɛ⁵³ tso²¹jiũ²¹ tʰaiu³⁵|||这棵树长弯了，已没什么用了||38|427|3||||||0..0.1;1..2.1;3..1.1;4..3.1;8..9.2~
+e|gaif karmongr lax mongx ongf mor wuanx liaox, qiev zoryongr taof|kai³⁵ kʰa²¹mũ²¹ la⁵⁵ mũ⁵⁵ wũ³⁵ mo²¹ wuã⁵⁵ liau⁵⁵, tɕʰiɛ⁵³ tso²¹jiũ²¹ tʰaiu³⁵|||这棵树长弯了，已没什么用了||38|427|3||||||0..0.1;1..2.1;3..1.1;4..3.1;8..9.2;9..11.1~
 e|laivlartier sursur wuanxgaxcar, bavcaf|lai⁵³la²¹tʰiɛ²¹ su²¹su²¹ wuã⁵⁵ka⁵⁵tsʰa²¹, pa⁵³tsʰa³⁵|||今晚月亮弯弯的，好看||38|427|3||||||1..2.2;3..8.2~
 e|tiaoxtongxnianrzir rix xix muvnier wuanfgouxcir zif dox|tʰiau⁵⁵tʰũ⁵⁵niã²¹tsɿ²¹ zɿ⁵⁵ ɕi⁵⁵ mu⁵³niɛ²¹ wuã³⁵kou⁵⁵tsʰɿ²¹ tsɿ³⁵ to⁵⁵|||做挑桶提梁的竹子，要弄成弯钩钩的||38|427|3||||||1..0.1;3..6.2;5..11.1;6..9.1~
 e|nif cuv mex wuanrzanf, wovtar mer sifsix dox tiefbax pox gev|ni³⁵ tsʰu⁵³ mɤ⁵⁵ wuã²¹tsã³⁵, wo⁵³tʰa²¹ mɤ²¹ sɿ³⁵sɿ⁵⁵ to⁵⁵ tʰiɛ³⁵pa⁵⁵ pʰo⁵⁵ kɤ⁵³|||你在家里呢仗王，在外面呢气都怕大声出||38|427|3||||||0..0.1;4..9.2;6..12.1;7..13.1;8..15.1;10..14.1~
@@ -5211,14 +5202,14 @@ e|ngaf berjinx sox longx ongr lier|ŋa³⁵ pɤ²¹tɕĩ⁵⁵ so⁵⁵ lũ⁵�
 e|anf parpux niex axmax hufnix bar sir tafcix xiaof, gev ongr bor lar nief|ã³⁵ pʰa²¹pʰu⁵⁵ niɛ⁵⁵ a⁵⁵ma⁵⁵ xu³⁵ni⁵⁵ pa²¹ sɿ²¹ tʰa³⁵tsʰɿ⁵⁵ ɕiɛu³⁵, kɤ⁵³ wũ²¹ po²¹ la²¹ niɛ³⁵|||我爷爷和奶奶都已有八十多岁了，他们还坐着的||38|431|3||||||1..1.2;3..4.2;4..6.1;7..11.1;9..15.2;10..18.1;11..19.1~
 e|gaif lanrcanr ngaivgaxcax, mefzer liex cer ongif|kai³⁵ lã²¹tsʰã²¹ ŋai⁵³ka⁵⁵tsʰa⁵⁵, mɤ³⁵tsɤ²¹ liɛ⁵⁵ tsʰɤ²¹ wũɪ³⁵|||这地方低低的，下雨了就会坐水||38|431|3||||||0..0.1;1..1.2;3..7.2;5..13.1~
 e|lofzix taiftaiv pongrnir ongrbordaof|lo³⁵tsɿ⁵⁵ tʰai³⁵tʰai⁵³ pʰũ²¹ni²¹ wũ²¹po²¹tau³⁵|||盲人曾祖母昨天没在了||38|431|3||||||0..0.2;2..5.2~
-e|laix wuf nix dor daf, arniex cuv ongrsertaxzix|lai⁵⁵ wu³⁵ ni⁵⁵ to²¹ ta³⁵, a²¹niɛ⁵⁵ tsʰu⁵³ wũ²¹sɤ²¹tʰa⁵⁵tsɿ⁵⁵|||今天没找到牛，母亲在家坐不是站不是||38|431|3||||||0..0.2;1..5.1;2..3.1;3..4.1;4..2.1;5..7.2;6..10.1~
-e|cexzix gar nier nianrqixrenr laoxgaxdiex box avyir bor ongrzorranf lax|tsʰɤ⁵⁵tsɿ⁵⁵ ka²¹ niɛ²¹ niã²¹tɕʰi⁵⁵zẽ²¹ lau⁵⁵ka⁵⁵tiɛ⁵⁵ po⁵⁵ a⁵³ji²¹ po²¹ wũ²¹tso²¹zã³⁵ la⁵⁵|||车子上的年轻人争着给老人让座||38|431|3||||||0..0.2;1..2.1;2..3.1;4..10.2;6..7.1~
+e|laix wuf nix dor daf, arniex cuv ongrsertaxzix|lai⁵⁵ wu³⁵ ni⁵⁵ to²¹ ta³⁵, a²¹niɛ⁵⁵ tsʰu⁵³ wũ²¹sɤ²¹tʰa⁵⁵tsɿ⁵⁵|||今天没找到牛，母亲在家坐不是站不是||38|431|3||||||0..0.2;1..5.1;2..3.1;3..4.1;4..2.1;5..7.2;6..10.1;7..11.6~
+e|cexzix gar nier nianrqixrenr laoxgaxdiex box avyir bor ongrzorranf lax|tsʰɤ⁵⁵tsɿ⁵⁵ ka²¹ niɛ²¹ niã²¹tɕʰi⁵⁵zẽ²¹ lau⁵⁵ka⁵⁵tiɛ⁵⁵ po⁵⁵ a⁵³ji²¹ po²¹ wũ²¹tso²¹zã³⁵ la⁵⁵|||车子上的年轻人争着给老人让座||38|431|3||||||0..0.2;1..2.1;2..3.1;4..10.2;6..7.1;8..12.2~
 e|lenrzir ongr liaor, kof sanf hux|lẽ²¹tsɿ²¹ wũ²¹ liau²¹, kʰo³⁵ sã³⁵ xu⁵⁵|||铃子响了，要上课了||38|431|3||||||0..0.2;3..7.1;4..6.1;5..5.1~
 e|gaif cercer ongr lier lovnif|kai³⁵ tsʰɤ²¹tsʰɤ²¹ wũ²¹ liɛ²¹ lo⁵³ni³⁵|||这蜂蜜甜得腻人||38|432|3||||||0..0.1~
-e|gaif martanrbuflix ongrzeixzeix, gar caf|kai³⁵ ma²¹tʰã²¹pu³⁵li⁵⁵ wũ²¹tsei⁵⁵tsei⁵⁵, ka²¹ tsʰa³⁵|||这水果糖甜丝丝的，好吃||38|432|3||||||0..0.1;4..9.1~
+e|gaif martanrbuflix ongrzeixzeix, gar caf|kai³⁵ ma²¹tʰã²¹pu³⁵li⁵⁵ wũ²¹tsei⁵⁵tsei⁵⁵, ka²¹ tsʰa³⁵|||这水果糖甜丝丝的，好吃||38|432|3||||||0..0.1;2..4.3;4..9.1~
 e|tov ongrgar|tʰo⁵³ wũ²¹ka²¹|||空箱子||38|432|3||||||0..1.2~
 e|nif wor ongrgar laox wox bor qiev rix lax|ni³⁵ wo²¹ wũ²¹ka²¹ lau⁵⁵ wo⁵⁵ po²¹ tɕʰiɛ⁵³ zɿ⁵⁵ la⁵⁵|||你背着个空背篓在干什么？||38|432|3||||||0..0.1;1..5.2;2..4.1;4..1.1;5..2.1;6..9.2;8..7.1~
-e|aix woftongx tuf niex yefngar ongrngaif ongrngaif zif lax|ai⁵⁵ wo³⁵tʰũ⁵⁵ tʰu³⁵ niɛ⁵⁵ jiɛ³⁵ŋa²¹ wũ²¹ŋai³⁵ wũ²¹ŋai³⁵ tsɿ³⁵ la⁵⁵|||那摇篮里的婴儿在嗡哎嗡哎地哭||38|432|3||||||0..0.1;2..3.1;7..13.1;8..7.1~
+e|aix woftongx tuf niex yefngar ongrngaif ongrngaif zif lax|ai⁵⁵ wo³⁵tʰũ⁵⁵ tʰu³⁵ niɛ⁵⁵ jiɛ³⁵ŋa²¹ wũ²¹ŋai³⁵ wũ²¹ŋai³⁵ tsɿ³⁵ la⁵⁵|||那摇篮里的婴儿在嗡哎嗡哎地哭||38|432|3||||||0..0.1;2..3.1;5..8.2;6..10.2;7..13.1;8..7.1~
 e|aix bovlirdier tianxjioux ongrdaiv lier|ai⁵⁵ po⁵³li²¹tiɛ²¹ tʰiã⁵⁵tɕiou⁵⁵ wũ²¹tai⁵³ liɛ²¹|||那些孩子们一直在天井里嗡速||38|432|3||||||0..0.1;2..8.2~
 e|gaif karmongr ongf mor tiefbax liaox|kai³⁵ kʰa²¹mũ²¹ wũ³⁵ mo²¹ tʰiɛ³⁵pa⁵⁵ liau⁵⁵|||这树长大了||38|432|3||||||0..0.1;1..1.1;2..2.1;4..3.1~
 e|bovlir ongf liex sifkuxtur|po⁵³li²¹ wũ³⁵ liɛ⁵⁵ sɿ³⁵kʰu⁵⁵tʰu²¹|||孩子长得胖胖的||38|432|3||||||0..0.2;1..2.1~
@@ -5300,7 +5291,7 @@ e|ngaf nix haftiex liex bav dir xif|ŋa³⁵ ni⁵⁵ xa³⁵tʰiɛ⁵⁵ liɛ�
 e|aix qiaor kar laf zix daf box xix, haiv kuanx lanx|ai⁵⁵ tɕʰiau²¹ kʰa²¹ la³⁵ tsɿ⁵⁵ ta³⁵ po⁵⁵ ɕi⁵⁵, xai⁵³ kʰuã⁵⁵ lã⁵⁵|||那桥是一根木头搭的，只有这么宽||38|436|3||||||0..0.1;1..1.1;2..5.2;3..3.1;4..4.1;8..12.2;9..14.1;10..10.2~
 e|aix corxier nier livpix houf dax, jiouf haiv houf|ai⁵⁵ tsʰo²¹ɕiɛ²¹ niɛ²¹ li⁵³pʰɨ⁵⁵ xou³⁵ ta⁵⁵, tɕiou³⁵ xai⁵³ xou³⁵|||那鞋的底子不厚，就这么厚||38|436|3||||||0..0.1;1..1.1;7..9.2~
 e|refsux haiv bar|zɤ³⁵su⁵⁵ xai⁵³ pa²¹|||这么大（的）风（风这么大）||38|436|3||||||0..6.1;1..9.2~
-e|nif bav aix hongxzenx jivjiev xir haiv gaox|ni³⁵ pa⁵³ ai⁵⁵ xũ⁵⁵tsẽ⁵⁵ tɕi⁵³tɕiɛ⁵³ ɕi²¹ xai⁵³ kau⁵⁵|||你看！那风筝飞得这么高||38|436|3||||||0..0.1;1..1.1;2..3.1;4..6.1;6..8.2;7..10.1~
+e|nif bav aix hongxzenx jivjiev xir haiv gaox|ni³⁵ pa⁵³ ai⁵⁵ xũ⁵⁵tsẽ⁵⁵ tɕi⁵³tɕiɛ⁵³ ɕi²¹ xai⁵³ kau⁵⁵|||你看！那风筝飞得这么高||38|436|3||||||0..0.1;1..1.1;2..3.1;3..4.2;4..6.1;6..8.2;7..10.1~
 e|lov haiv hufnix nix bav dir xif hox|lo⁵³ xai⁵³ xu³⁵ni⁵⁵ ni⁵⁵ pa⁵³ ti²¹ ɕi³⁵ xo⁵⁵|||这么多人都是看你来的吗？||38|436|3||||||0..3.1;1..0.3;2..4.1;3..7.1;4..6.1~
 e|yer haiv banf box lax hux xiaof|jiɛ²¹ xai⁵³ pã³⁵ po⁵⁵ la⁵⁵ xu⁵⁵ ɕiɛu³⁵|||煮这么多饭够了||38|436|3||||||1..1.3;2..0.1~
 e|ngaf haivlanr beix xir|ŋa³⁵ xai⁵³lã²¹ pɤɪ⁵⁵ ɕi²¹|||我只能搬这么多||38|436|3||||||0..0.1;3..2.1~
@@ -5314,7 +5305,7 @@ e|daf bix yif car haif liaox|ta³⁵ pi⁵⁵ ji³⁵ tsʰa²¹ xai³⁵ liau⁵
 e|haif mor sex liaox, ngaf yanxsix bievlir liaor|xai³⁵ mo²¹ sɤ⁵⁵ liau⁵⁵, ŋa³⁵ jiã⁵⁵sɿ⁵⁵ piɛ⁵³li²¹ liau²¹|||害死了，我钥匙丢了||38|437|3||||||4..4.1;5..5.2~
 e|gof gev arniex zer mor haif liaox|ko³⁵ kɤ⁵³ a²¹niɛ⁵⁵ tsɤ²¹ mo²¹ xai³⁵ liau⁵⁵|||她和她母亲像害了||38|437|3||||||2..3.2;3..5.1;5..6.1~
 e|gaif corxief lax rux ngaf daf haoxjiaxhox|kai³⁵ tsʰo²¹ɕiɛ³⁵ la⁵⁵ zu⁵⁵ ŋa³⁵ ta³⁵ xau⁵⁵tɕia⁵⁵xo⁵⁵|||这双鞋我穿好家伙||38|437|3||||||0..0.1;1..2.1;3..1.1;4..3.1;5..4.1~
-e|kartongr hefbar nif lav hxir lanf bex tix, haovjiaof tax lir guf|kʰa²¹tʰũ²¹ xɤ³⁵pa²¹ ni³⁵ la⁵³ ɣɨ²¹ lã³⁵ pɤ⁵⁵ tʰi⁵⁵, xau⁵³tɕiau³⁵ tʰa⁵⁵ li²¹ ku³⁵|||那么大的木头你一个人搬不动，别讲好角了||38|437|3||||||0..4.2;1..0.3;2..6.1;5..7.2;9..14.1;10..15.1~
+e|kartongr hefbar nif lav hxir lanf bex tix, haovjiaof tax lir guf|kʰa²¹tʰũ²¹ xɤ³⁵pa²¹ ni³⁵ la⁵³ ɣɨ²¹ lã³⁵ pɤ⁵⁵ tʰi⁵⁵, xau⁵³tɕiau³⁵ tʰa⁵⁵ li²¹ ku³⁵|||那么大的木头你一个人搬不动，别讲好角了||38|437|3||||||0..4.2;1..0.3;2..6.1;5..7.2;6..10.1;9..14.1;10..15.1~
 e|haorhaor zif|xau²¹xau²¹ tsɿ³⁵|||嚎嚎地哭||38|437|3||||||0..0.2;1..3.1~
 e|ngaf nix bor haovhuarlir, nif hanf tax rix gux|ŋa³⁵ ni⁵⁵ po²¹ xau⁵³xua²¹li²¹, ni³⁵ xã³⁵ tʰa⁵⁵ zɿ⁵⁵ ku⁵⁵|||我给你讲好话，你别这么做了||38|437|3||||||0..0.1;1..2.1;3..3.3;4..7.1;5..9.2;6..8.1;7..11.1~
 e|xiaorjiaof afnix lovbif kaixcuif, ngaf gex bor haovhuarliif|ɕiau²¹tɕiau³⁵ a³⁵ni⁵⁵ lo⁵³pi³⁵ kʰai⁵⁵tsʰuɪ³⁵, ŋa³⁵ kɤ⁵⁵ po²¹ xau⁵³xua²¹liɪ³⁵|||学校要开除我儿子，我去给他们讲好话||38|437|3||||||2..6.2;4..9.1~
@@ -5365,7 +5356,7 @@ e|nif yerriix, gev nix bor hurzir kaix hanf|ni³⁵ jiɛ²¹zɿɪ⁵⁵, kɤ⁵�
 e|gaif ganxjinx laox hanf|kai³⁵ kã⁵⁵tɕĩ⁵⁵ lau⁵⁵ xã³⁵|||把这钢筋焊一下||38|439|3||||||0..1.1~
 e|hanfhur, tav lir guf|xã³⁵xu²¹, tʰa⁵³ li²¹ ku³⁵|||算了，别说了||38|439|3||||||0..0.2~
 e|gof hxif tax cer hanfhur, anf dor hxiif|ko³⁵ ɣɨ³⁵ tʰa⁵⁵ tsʰɤ²¹ xã³⁵xu²¹, ã³⁵ to²¹ ɣɨɪ³⁵|||他不愿去算了，我们自己去||38|439|3||||||0..0.1;4..4.2;5..7.2;6..9.2~
-e|loxongx liaox, henxqir tax lir|lo⁵⁵wũ⁵⁵ liau⁵⁵, xẽ⁵⁵tɕʰi²¹ tʰa⁵⁵ li²¹|||人老了，不要讲狠气||38|440|3||||||3..4.2~
+e|loxongx liaox, henxqir tax lir|lo⁵⁵wũ⁵⁵ liau⁵⁵, xẽ⁵⁵tɕʰi²¹ tʰa⁵⁵ li²¹|||人老了，不要讲狠气||38|440|3||||||0..1.1;3..4.2~
 e|laor hanf civ, ngaf mex hxif tax henr|lau²¹ xã³⁵ tsʰɿ⁵³, ŋa³⁵ mɤ⁵⁵ ɣɨ³⁵ tʰa⁵⁵ xẽ²¹|||太阳那么大，我呢是不会去哼||38|440|3||||||0..0.2;1..2.2;2..4.1;3..6.1~
 e|gof tuanr xief henr, lox bor congf tax|ko³⁵ tʰuã²¹ ɕiɛ³⁵ xẽ²¹, lo⁵⁵ po²¹ tsʰũ³⁵ tʰa⁵⁵|||她有钱哼，（但）不给别人借||38|440|3||||||1..2.1;4..11.1;6..12.1;7..10.1~
 e|nif nierbar dax dor daxgoix henr|ni³⁵ niɛ²¹pa²¹ ta⁵⁵ to²¹ ta⁵⁵koɪ⁵⁵ xẽ²¹|||你和父母都要吵架哼||38|440|3||||||0..0.1;1..2.2;3..5.1~
@@ -5373,7 +5364,7 @@ e|gaif sir sox qix xief henr, nif qiv zunv dar|kai³⁵ sɿ²¹ so⁵⁵ tɕʰi�
 e|aix bovlir caxhox, lox har henv|ai⁵⁵ po⁵³li²¹ tsʰa⁵⁵xo⁵⁵, lo⁵⁵ xa²¹ xẽ⁵³|||那孩子不好，肯打人||38|440|3||||||0..0.1;1..1.2;3..8.1;4..7.1~
 e|anf ziv poxtax gaf henv|ã³⁵ tsɿ⁵³ pʰo⁵⁵tʰa⁵⁵ ka³⁵ xẽ⁵³|||我家的猪肯吃糠||38|440|3||||||1..3.1;2..6.1;3..5.1~
 e|longrbair mefzer henv|lũ²¹pai²¹ mɤ³⁵tsɤ²¹ xẽ⁵³|||今年肯下雨||38|440|3||||||0..0.2;1..3.2~
-e|muflanx cexzix tongx liaox, anf canrganx cexzix ongr henv|mu³⁵lã⁵⁵ tsʰɤ⁵⁵tsɿ⁵⁵ tʰũ⁵⁵ liau⁵⁵, ã³⁵ tsʰã²¹kã⁵⁵ tsʰɤ⁵⁵tsɿ⁵⁵ wũ²¹ xẽ⁵³|||现在通车了，我们赶集肯坐车||38|440|3||||||0..0.2;4..6.2;7..11.1~
+e|muflanx cexzix tongx liaox, anf canrganx cexzix ongr henv|mu³⁵lã⁵⁵ tsʰɤ⁵⁵tsɿ⁵⁵ tʰũ⁵⁵ liau⁵⁵, ã³⁵ tsʰã²¹kã⁵⁵ tsʰɤ⁵⁵tsɿ⁵⁵ wũ²¹ xẽ⁵³|||现在通车了，我们赶集肯坐车||38|440|3||||||0..0.2;1..3.1;2..2.1;4..6.2;7..11.1~
 e|sanxjiouv hur lier jier henv|sã⁵⁵tɕiou⁵³ xu²¹ liɛ²¹ tɕiɛ²¹ xẽ⁵³|||喝白酒了肯醉||38|440|3||||||1..0.1;3..5.1~
 e|corxier mex daf cax, lixpix dier henv|tsʰo²¹ɕiɛ²¹ mɤ⁵⁵ ta³⁵ tsʰa⁵⁵, li⁵⁵pʰɨ⁵⁵ tiɛ²¹ xẽ⁵³|||布鞋好穿，（但）底子肯烂||38|440|3||||||0..1.1;2..3.1;3..2.1;4..8.2~
 e|haxcex lof xix henv liaox, zivbovzir davzer|xa⁵⁵tsʰɤ⁵⁵ lo³⁵ ɕi⁵⁵ xẽ⁵³ liau⁵⁵, tsɿ⁵³po⁵³tsɿ²¹ ta⁵³tsɤ²¹|||菜煮很了，像猪食一样||38|440|3||||||0..0.1;1..1.1;3..2.1;5..6.2;6..8.2~
@@ -5383,7 +5374,7 @@ e|gaif biouf henv, nianv ber jinx woiv xir|kai³⁵ piou³⁵ xẽ⁵³, niã⁵
 e|korhar nier pif henv xirtaif, gox bor yer dox lief mox gaf tax|kʰo²¹xa²¹ niɛ²¹ pʰɨ³⁵ xẽ⁵³ ɕi²¹tʰai³⁵, ko⁵⁵ po²¹ jiɛ²¹ to⁵⁵ liɛ³⁵ mo⁵⁵ ka³⁵ tʰa⁵⁵|||阔下的媳妇狠得不得了，都不给他饭吃||38|440|3||||||0..0.2;2..3.2;4..7.3;5..14.1;8..11.1;11..16.1~
 e|gaif biouf hanf henvsir daf|kai³⁵ piou³⁵ xã³⁵ xẽ⁵³sɿ²¹ ta³⁵|||这女孩子不怎么狠事||38|440|3||||||0..0.1~
 e|ziv yer gaf henvsir daf jiour ongx cax dax|tsɿ⁵³ jiɛ²¹ ka³⁵ xẽ⁵³sɿ²¹ ta³⁵ tɕiou²¹ wũ⁵⁵ tsʰa⁵⁵ ta⁵⁵|||猪吃东西不狠事就长不快||38|440|3||||||0..0.1;1..2.2;2..1.1~
-e|ngaf henvcongx sour daf, lax niex liv yif muv qier mer lardair jiefpox|ŋa³⁵ xẽ⁵³tsʰũ⁵⁵ sou²¹ ta³⁵, la⁵⁵ niɛ⁵⁵ li⁵³ ji³⁵ mu⁵³ tɕʰiɛ²¹ mɤ²¹ la²¹tai²¹ tɕiɛ³⁵pʰo⁵⁵|||我不是充狠，一天犁一亩田的话我放早工||38|440|3||||||0..0.1;2..2.1;3..1.1;4..6.1;5..7.1;9..8.1~
+e|ngaf henvcongx sour daf, lax niex liv yif muv qier mer lardair jiefpox|ŋa³⁵ xẽ⁵³tsʰũ⁵⁵ sou²¹ ta³⁵, la⁵⁵ niɛ⁵⁵ li⁵³ ji³⁵ mu⁵³ tɕʰiɛ²¹ mɤ²¹ la²¹tai²¹ tɕiɛ³⁵pʰo⁵⁵|||我不是充狠，一天犁一亩田的话我放早工||38|440|3||||||0..0.1;1..3.2;2..2.1;3..1.1;4..6.1;5..7.1;9..8.1~
 e|gof yerrix henfdixhenxgar, arsex dor gox taxbiex|ko³⁵ jiɛ²¹zɿ⁵⁵ xẽ³⁵ti⁵⁵xẽ⁵⁵ka²¹, a²¹sɤ⁵⁵ to²¹ ko⁵⁵ tʰa⁵⁵piɛ⁵⁵|||她做功夫狠古狠怪，谁都不如她||38|440|3||||||2..4.4;3..9.1;6..11.2~
 e|aix pif henfdixhenxgar lax yer axongx liaox nierbar niexkaxxixlanx|ai⁵⁵ pʰɨ³⁵ xẽ³⁵ti⁵⁵xẽ⁵⁵ka²¹ la⁵⁵ jiɛ²¹ a⁵⁵wũ⁵⁵ liau⁵⁵ niɛ²¹pa²¹ niɛ⁵⁵kʰa⁵⁵ɕi⁵⁵lã⁵⁵|||遇到了那种狠古狠怪的媳妇，父母日子难过||38|440|3||||||0..3.1;1..10.2;2..5.4;7..13.2;8..15.4~
 e|ngaf anf arniex dax laiv karkux henfwuf lax|ŋa³⁵ ã³⁵ a²¹niɛ⁵⁵ ta⁵⁵ lai⁵³ kʰa²¹kʰu⁵⁵ xẽ³⁵wu³⁵ la⁵⁵|||我和我母亲今天在山上烧草木灰||38|441|3||||||0..0.1;2..3.2;4..5.2;5..8.1;6..10.4;7..7.1~
@@ -5455,16 +5446,16 @@ e|korhar lovcaf, tiefbaxbifbix dax dox hofbax|kʰo²¹xa²¹ lo⁵³tsʰa³⁵, 
 e|gaif sar baixdiex dax lir hofsix dax|kai³⁵ sa²¹ pai⁵⁵tiɛ⁵⁵ ta⁵⁵ li²¹ xo³⁵sɿ⁵⁵ ta⁵⁵|||这话跟孩子讲不合适||38|444|3||||||0..0.1;4..5.1;5..7.2~
 e|gof hofsix, nif gox keif sirjier dax xix jier dox axzair|ko³⁵ xo³⁵sɿ⁵⁵, ni³⁵ ko⁵⁵ kʰei³⁵ sɿ²¹tɕiɛ²¹ ta⁵⁵ ɕi⁵⁵ tɕiɛ²¹ to⁵⁵ a⁵⁵tsai²¹|||她合适，你什么时候叫她帮忙（她）都很乐意||38|444|3||||||1..1.2;2..4.1;5..7.2;6.2.11.2;8..9.1;9..16.1~
 e|nif korhar bor zovsevlir mer ngaf nix dax hofsenxhaif|ni³⁵ kʰo²¹xa²¹ po²¹ tso⁵³sɤ⁵³li²¹ mɤ²¹ ŋa³⁵ ni⁵⁵ ta⁵⁵ xo³⁵sẽ⁵⁵xaɪ³⁵|||你给阔下提亲的话，我去跟你打和声||38|444|3||||||0..0.1;1..2.2;3..4.2;5..9.1;6..12.1~
-e|anf afdax cairhongr, gev cuv hofbixhoftaixhafsuxtaif|ã³⁵ a³⁵ta⁵⁵ tsʰai²¹xũ²¹, kɤ⁵³ tsʰu⁵³ xo³⁵pi⁵⁵xo³⁵tʰai⁵⁵xa³⁵su⁵⁵tʰai³⁵|||我姐是裁缝，她家里布里布块块多得很||38|444|3||||||
+e|anf afdax cairhongr, gev cuv hofbixhoftaixhafsuxtaif|ã³⁵ a³⁵ta⁵⁵ tsʰai²¹xũ²¹, kɤ⁵³ tsʰu⁵³ xo³⁵pi⁵⁵xo³⁵tʰai⁵⁵xa³⁵su⁵⁵tʰai³⁵|||我姐是裁缝，她家里布里布块块多得很||38|444|3||||||2..3.2~
 e|aix havlier hof box lax niex, sef dax|ai⁵⁵ xa⁵³liɛ²¹ xo³⁵ po⁵⁵ la⁵⁵ niɛ⁵⁵, sɤ³⁵ ta⁵⁵|||那狗还活着，没死||38|445|3||||||0..0.1;1..1.1;5..2.1;6..7.1;7..6.1~
 e|lov bor lavminr kav gaif sar hoflox|lo⁵³ po²¹ la⁵³mĩ²¹ kʰa⁵³ kai³⁵ sa²¹ xo³⁵lo⁵⁵|||给人看门这事儿活络||38|445|3||||||0..1.1;2..3.1;4..4.1;6..7.2~
 e|korhar muflanx hoflox, rex laox kax dixxir|kʰo²¹xa²¹ mu³⁵lã⁵⁵ xo³⁵lo⁵⁵, zɤ⁵⁵ lau⁵⁵ kʰa⁵⁵ ti⁵⁵ɕi²¹|||阔下现在活络，只要带一下孙子||38|445|3||||||0..0.2;1..2.2;2..4.2;3..12.2;6..7.2~
-e|nif huvcav nier zixgex laox hofdongx piex dor|ni³⁵ xu⁵³tsʰa⁵³ niɛ²¹ tsɿ⁵⁵kɤ⁵⁵ lau⁵⁵ xo³⁵tũ⁵⁵ pʰiɛ⁵⁵ to²¹|||你跑之前要先活动一下||38|445|3||||||0..0.1;6..5.1;7..4.1~
+e|nif huvcav nier zixgex laox hofdongx piex dor|ni³⁵ xu⁵³tsʰa⁵³ niɛ²¹ tsɿ⁵⁵kɤ⁵⁵ lau⁵⁵ xo³⁵tũ⁵⁵ pʰiɛ⁵⁵ to²¹|||你跑之前要先活动一下||38|445|3||||||0..0.1;5..6.2;6..5.1;7..4.1~
 e|senxrix hof|sẽ⁵⁵zɿ⁵⁵ xo³⁵|||贺生日||38|445|3||||||0..1.2~
 e|hovkenx hof|xo⁵³kʰẽ⁵⁵ xo³⁵|||贺火坑（庆贺迁新居）||38|445|3||||||0..1.2;1..0.1~
-e|tievper ngax jief gar laf dongx hofliex dif liex|tʰiɛ⁵³pʰɤ²¹ ŋa⁵⁵ tɕiɛ³⁵ ka²¹ la³⁵ tũ⁵⁵ xo³⁵liɛ⁵⁵ ti³⁵ liɛ⁵⁵|||我手被毛虫蠚了一下很疼||38|445|3||||||1..0.1;2..1.1;4..7.1;5..8.1~
+e|tievper ngax jief gar laf dongx hofliex dif liex|tʰiɛ⁵³pʰɤ²¹ ŋa⁵⁵ tɕiɛ³⁵ ka²¹ la³⁵ tũ⁵⁵ xo³⁵liɛ⁵⁵ ti³⁵ liɛ⁵⁵|||我手被毛虫蠚了一下很疼||38|445|3||||||0..4.1;1..0.1;2..1.1;4..7.1;5..8.1~
 e|gaif sunrzir caxhov, daf box sovtir hof liex sivngar|kai³⁵ suẽ²¹tsɿ²¹ tsʰa⁵⁵xo⁵³, ta³⁵ po⁵⁵ so⁵³tʰi²¹ xo³⁵ liɛ⁵⁵ sɿ⁵³ŋa²¹|||这毛衣不好，穿着身上蠚得痒||38|445|3||||||0..0.1;1..1.2;3..6.1;4..7.1;5..8.2~
-e|ngaf jief hofgaxlax, xix maorcongr panv dor liaor|ŋa³⁵ tɕiɛ³⁵ xo³⁵ka⁵⁵la⁵⁵, ɕi⁵⁵ mau²¹tsʰũ²¹ pʰã⁵³ to²¹ liau²¹|||我手蠚蠚的，兴许碰着毛虫了||38|445|3||||||0..0.1;1..1.1~
+e|ngaf jief hofgaxlax, xix maorcongr panv dor liaor|ŋa³⁵ tɕiɛ³⁵ xo³⁵ka⁵⁵la⁵⁵, ɕi⁵⁵ mau²¹tsʰũ²¹ pʰã⁵³ to²¹ liau²¹|||我手蠚蠚的，兴许碰着毛虫了||38|445|3||||||0..0.1;1..1.1;4..10.2~
 e|sunrzir lov hofgaxlax, daf box niexkaxxixlanx|suẽ²¹tsɿ²¹ lo⁵³ xo³⁵ka⁵⁵la⁵⁵, ta³⁵ po⁵⁵ niɛ⁵⁵kʰa⁵⁵ɕi⁵⁵lã⁵⁵|||毛衣蠚人，穿着不舒服||38|445|3||||||0..0.2;1..3.1;3..5.1;4..6.1~
 e|gaif lovbif hoursif, haxcex heflanr anxkav bor gaf jix taxtiux|kai³⁵ lo⁵³pi³⁵ xou²¹sɿ³⁵, xa⁵⁵tsʰɤ⁵⁵ xɤ³⁵lã²¹ ã⁵⁵kʰa⁵³ po²¹ ka³⁵ tɕi⁵⁵ tʰa⁵⁵tʰiu⁵⁵|||这孩子䞀食，夹了这么多菜又吃不完了||38|445|3||||||0..0.1;1..1.2;3..11.1;4..8.3;5..6.1;7..13.1;8..15.1~
 e|livtir nier sufsux yif cex houf xief|li⁵³tʰi²¹ niɛ²¹ su³⁵su⁵⁵ ji³⁵ tsʰɤ⁵⁵ xou³⁵ ɕiɛ³⁵|||地上的雪有一尺厚||38|445|3||||||0..0.2;2..3.1~
@@ -5591,7 +5582,7 @@ e|nif gox sixlanx huanx xiex|ni³⁵ ko⁵⁵ sɿ⁵⁵lã⁵⁵ xuã⁵⁵ ɕi�
 e|gof tov woftux liex tuanr gax xix huanx tir|ko³⁵ tʰo⁵³ wo³⁵tʰu⁵⁵ liɛ⁵⁵ tʰuã²¹ ka⁵⁵ ɕi⁵⁵ xuã⁵⁵ tʰi²¹|||他从箱子里翻出了几块钱||38|451|3||||||0..0.1;1..2.2;2..4.1;4..10.1~
 e|bar dar zuf jirpar huanx xir zaoxhux box dox|pa²¹ ta²¹ tsu³⁵ tɕi²¹pʰa²¹ xuã⁵⁵ ɕi²¹ tsau⁵⁵xu⁵⁵ po⁵⁵ to⁵⁵|||下坡时要当心扭伤脚||38|451|3||||||0..1.1;1..0.1;6..4.2~
 e|nif dor ngax bor her bor xif, qivmor muflanx youf huanxpanr|ni³⁵ to²¹ ŋa⁵⁵ po²¹ xɤ²¹ po²¹ ɕi³⁵, tɕʰi⁵³mo²¹ mu³⁵lã⁵⁵ jiou³⁵ xuã⁵⁵pʰã²¹|||你自己给我许诺的，怎么现在又翻盘？||38|452|3||||||0..0.1;1..1.2;2..4.1;4..5.2;7..9.2;8..11.2;9..13.1~
-e|nif dor dief mor caf box dox, hortongr qianx liaox jiour huanxpanr taxtioux|ni³⁵ to²¹ tiɛ³⁵ mo²¹ tsʰa³⁵ po⁵⁵ to⁵⁵, xo²¹tʰũ²¹ tɕʰiã⁵⁵ liau⁵⁵ tɕiou²¹ xuã⁵⁵pʰã²¹ tʰa⁵⁵tʰiu⁵⁵|||你自己要想好，合同签了就不能翻盘了||38|452|3||||||0..0.1;1..1.2;2..4.1;4..5.1;6..3.1~
+e|nif dor dief mor caf box dox, hortongr qianx liaox jiour huanxpanr taxtioux|ni³⁵ to²¹ tiɛ³⁵ mo²¹ tsʰa³⁵ po⁵⁵ to⁵⁵, xo²¹tʰũ²¹ tɕʰiã⁵⁵ liau⁵⁵ tɕiou²¹ xuã⁵⁵pʰã²¹ tʰa⁵⁵tʰiu⁵⁵|||你自己要想好，合同签了就不能翻盘了||38|452|3||||||0..0.1;1..1.2;2..4.1;4..5.1;6..3.1;7..7.2~
 e|gof laorguxliex sanx sir dianf tafcix box laxniex, koxbax qivmor jiouf huanxdenv liaox|ko³⁵ lau²¹ku⁵⁵liɛ⁵⁵ sã⁵⁵ sɿ²¹ tiã³⁵ tʰa³⁵tsʰɿ⁵⁵ po⁵⁵ la⁵⁵niɛ⁵⁵, kʰo⁵⁵pa⁵⁵ tɕʰi⁵³mo²¹ tɕiou³⁵ xuã⁵⁵tẽ⁵³ liau⁵⁵|||他才三十多点儿，脑壳怎么就翻顶了？||38|452|3||||||0..0.1;5..4.1;7..1.1;8..8.2;9..10.2;11..13.2~
 e|bioufdiex hufnix huanrtiaof henv|piou³⁵tiɛ⁵⁵ xu³⁵ni⁵⁵ xuã²¹tʰiau³⁵ xẽ⁵³|||女孩子们都喜欢跳房||38|452|3||||||1..4.1;2..7.2~
 e|yif huanr xinx|ji³⁵ xuã²¹ ɕĩ⁵⁵|||一番心意||38|452|3||||||2..2.2~
@@ -5600,12 +5591,12 @@ e|nif hxif hxif dax huanf davzer|ni³⁵ ɣɨ³⁵ ɣɨ³⁵ ta⁵⁵ xuã³⁵ 
 e|ngax tax qianf, ref ngaf huanf hur taf|ŋa⁵⁵ tʰa⁵⁵ tɕʰiã³⁵, zɤ³⁵ ŋa³⁵ xuã³⁵ xu²¹ tʰa³⁵|||别劝我，酒我反正不喝||38|452|3||||||0..2.1;1..0.1;3..4.1;4..5.1;5..6.2;6..9.1~
 e|gaif yifxianxliex huanf mefzer, sixlanx bex zaf taxtix|kai³⁵ ji³⁵ɕiã⁵⁵liɛ⁵⁵ xuã³⁵ mɤ³⁵tsɤ²¹, sɿ⁵⁵lã⁵⁵ pɤ⁵⁵ tsa³⁵ tʰa⁵⁵tʰi⁵⁵|||这一向总是下雨，被子也不能洗||38|453|3||||||0..0.1;2..3.2;3..5.2;4..8.2;5..10.1;6..13.1;7..11.2~
 e|yer rix mor caf box dax mex gof huanf lox guaif|jiɛ²¹ zɿ⁵⁵ mo²¹ tsʰa³⁵ po⁵⁵ ta⁵⁵ mɤ⁵⁵ ko³⁵ xuã³⁵ lo⁵⁵ kuai³⁵|||事情没做好的话，她总是怪别人||38|453|3||||||1..3.1;3..4.1;5..2.1;8..9.2;9..13.1;10..11.1~
-e|ngaf songxkox zux lox yer dox yev buvcer, cexzix huanfkongx liaox|ŋa³⁵ sũ⁵⁵kʰo⁵⁵ tsu⁵⁵ lo⁵⁵ jiɛ²¹ to⁵⁵ jiɛ⁵³ pu⁵³tsʰɤ²¹, tsʰɤ⁵⁵tsɿ⁵⁵ xuã³⁵kʰũ⁵⁵ liau⁵⁵|||我回来时，人、货都没有拉，车子放空了||38|453|3||||||0..0.1;1..1.1;3..5.1;5..8.1;7..9.2;8..13.2~
+e|ngaf songxkox zux lox yer dox yev buvcer, cexzix huanfkongx liaox|ŋa³⁵ sũ⁵⁵kʰo⁵⁵ tsu⁵⁵ lo⁵⁵ jiɛ²¹ to⁵⁵ jiɛ⁵³ pu⁵³tsʰɤ²¹, tsʰɤ⁵⁵tsɿ⁵⁵ xuã³⁵kʰũ⁵⁵ liau⁵⁵|||我回来时，人、货都没有拉，车子放空了||38|453|3||||||0..0.1;1..1.1;3..5.1;5..8.1;7..9.2;8..13.2;9..15.2~
 e|gaif sunrzir huix niex, bioufdiex daf box bav bor xirlanf|kai³⁵ suẽ²¹tsɿ²¹ xuei⁵⁵ niɛ⁵⁵, piou³⁵tiɛ⁵⁵ ta³⁵ po⁵⁵ pa⁵³ po²¹ ɕi²¹lã³⁵|||这毛线是灰的，女孩子家穿着不好看||38|453|3||||||0..0.1;1..1.2;5..11.1;6..12.1;7..15.1;9..13.2~
 e|gaif sixbax arsir gav qier zaf liex huixpuvpuv zif liaox|kai³⁵ sɿ⁵⁵pa⁵⁵ a²¹sɿ²¹ ka⁵³ tɕʰiɛ²¹ tsa³⁵ liɛ⁵⁵ xuei⁵⁵pʰu⁵³pʰu⁵³ tsɿ³⁵ liau⁵⁵|||这白衣服洗几次后变成灰普普的了||38|453|3||||||0..0.1;1..2.2;2..1.1;5..4.1;7..10.3~
 e|mef wofgaxlax, huix mefzer hur|mɤ³⁵ wo³⁵ka⁵⁵la⁵⁵, xuei⁵⁵ mɤ³⁵tsɤ²¹ xu²¹|||天阴阴的，会要下雨了||38|453|3||||||0..0.1;1..1.2;2..5.1;3..7.2;4..6.1~
 e|gof zaor liex lafxiex liaox, huix cuv yex hur|ko³⁵ tsau²¹ liɛ⁵⁵ la³⁵ɕiɛ⁵⁵ liau⁵⁵, xuei⁵⁵ tsʰu⁵³ jiɛ⁵⁵ xu²¹|||他走了一阵了，会要到家了||38|453|3||||||0..0.1;1..1.2;3..3.2;5..7.1;6..10.1;7..9.1;8..8.1~
-e|mef gax niex zer liex lorloxseix caov bor xif dox huir liaor|mɤ³⁵ ka⁵⁵ niɛ⁵⁵ tsɤ²¹ liɛ⁵⁵ lo²¹lo⁵⁵sei⁵⁵ tsʰau⁵³ po²¹ ɕi³⁵ to⁵⁵ xuei²¹ liau²¹|||下了几天雨，炒好的葵花都回了||38|453|3||||||1..2.1;2..3.1;5..9.2;9..11.1~
+e|mef gax niex zer liex lorloxseix caov bor xif dox huir liaor|mɤ³⁵ ka⁵⁵ niɛ⁵⁵ tsɤ²¹ liɛ⁵⁵ lo²¹lo⁵⁵sei⁵⁵ tsʰau⁵³ po²¹ ɕi³⁵ to⁵⁵ xuei²¹ liau²¹|||下了几天雨，炒好的葵花都回了||38|453|3||||||0..4.1;1..2.1;2..3.1;5..9.2;9..11.1~
 e|nif cairmox laox dief dox, bafzixar liaor gaxniex liex huiv tiux|ni³⁵ tsʰai²¹mo⁵⁵ lau⁵⁵ tiɛ³⁵ to⁵⁵, pa³⁵tsɿ⁵⁵a²¹ liau²¹ ka⁵⁵niɛ⁵⁵ liɛ⁵⁵ xuei⁵³ tʰiu⁵⁵|||你要好好想一下，订婚了以后就不能后悔了||38|453|3||||||0..0.1;1..2.2;3..4.1;4..1.1;7..11.2;9..16.2;10..14.2~
 e|huif kaix|xuei³⁵ kʰai⁵⁵|||开会||38|454|3||||||
 e|peftix yif hunx|pʰɤ³⁵tʰi⁵⁵ ji³⁵ xuẽ⁵⁵|||一分地||38|454|3||||||
@@ -5613,18 +5604,18 @@ e|sirtier sanx hunx|sɿ²¹tʰiɛ²¹ sã⁵⁵ xuẽ⁵⁵|||三分田||38|454|
 e|gaif suanxgurlix niex hxix ngaf arsex civ nier hongx dox taxtix|kai³⁵ suã⁵⁵ku²¹li⁵⁵ niɛ⁵⁵ ɣɨ⁵⁵ ŋa³⁵ a²¹sɤ⁵⁵ tsʰɿ⁵³ niɛ²¹ xũ⁵⁵ to⁵⁵ tʰa⁵⁵tʰi⁵⁵|||这一对双胞胎我分不清谁大些||38|454|3||||||0..0.1;4..6.1;5..10.1;6..11.1;7..12.1~
 e|tuanr wuv hongx|tʰuã²¹ wu⁵³ xũ⁵⁵|||五分钱||38|454|3||||||0..2.1~
 e|lax niex goxgoxmav sir hongx, afdaxmav baf hongx|la⁵⁵ niɛ⁵⁵ ko⁵⁵ko⁵⁵ma⁵³ sɿ²¹ xũ⁵⁵, a³⁵ta⁵⁵ma⁵³ pa³⁵ xũ⁵⁵|||一天男的（挣）10分，女的（挣）8分||38|454|3||||||0..0.1;1..1.1~
-e|hongxzenx pox|xũ⁵⁵tsẽ⁵⁵ pʰo⁵⁵|||放风筝||38|454|3||||||1..0.1~
+e|hongxzenx pox|xũ⁵⁵tsẽ⁵⁵ pʰo⁵⁵|||放风筝||38|454|3||||||0..1.2;1..0.1~
 e|hongx laf dongx pif woxhax liaox|xũ⁵⁵ la³⁵ tũ⁵⁵ pʰi³⁵ wo⁵⁵xa⁵⁵ liau⁵⁵|||轰的一声墙倒了||38|454|3||||||3..4.1~
 e|hongx, miv tiefbax dav diur|xũ⁵⁵, mi⁵³ tʰiɛ³⁵pa⁵⁵ ta⁵³ tiu²¹|||轰，大火燃起来了||38|454|3||||||1..3.1;2..2.1;4..6.2~
 e|sanxmix ar liex tixkux cairmof hongx box dox|sã⁵⁵mi⁵⁵ a²¹ liɛ⁵⁵ tʰi⁵⁵kʰu⁵⁵ tsʰai²¹mo³⁵ xũ⁵⁵ po⁵⁵ to⁵⁵|||馓米取后坛子要好好封着||38|454|3||||||0..0.1;3..4.2;4..7.2;5..9.1;7..6.1~
 e|xinf bar jiouv hongx|ɕĩ³⁵ pa²¹ tɕiou⁵³ xũ⁵⁵|||八九封信||38|454|3||||||0..3.1~
-e|gof laix hongxxirlanf, cuv nief box lax|ko³⁵ lai⁵⁵ xũ⁵⁵ɕi²¹lã³⁵, tsʰu⁵³ niɛ³⁵ po⁵⁵ la⁵⁵|||他今天不舒服，睡在家里||38|454|3||||||0..0.1;1..1.2;4..7.1~
+e|gof laix hongxxirlanf, cuv nief box lax|ko³⁵ lai⁵⁵ xũ⁵⁵ɕi²¹lã³⁵, tsʰu⁵³ niɛ³⁵ po⁵⁵ la⁵⁵|||他今天不舒服，睡在家里||38|454|3||||||0..0.1;1..1.2;2..3.3;4..7.1~
 e|gof gaf xix mex rir hongr, sif dax|ko³⁵ ka³⁵ ɕi⁵⁵ mɤ⁵⁵ zɿ²¹ xũ²¹, sɿ³⁵ ta⁵⁵|||她虽然吃得多，但不胖||38|455|3||||||1..3.1;4..5.1~
 e|mef mex zer lar hongr, aixdox gir|mɤ³⁵ mɤ⁵⁵ tsɤ²¹ la²¹ xũ²¹, ai⁵⁵to⁵⁵ kɨ²¹|||虽然在下雨，但还是热||38|455|3||||||2..3.2;3..2.1;5..7.1;6..9.1~
 e|lov huanf hongrzongxboxhuvcar, taif liaov zanxmav taif|lo⁵³ xuã³⁵ xũ²¹tsũ⁵⁵po⁵⁵xu⁵³tsʰa²¹, tʰai³⁵ liau⁵³ tsã⁵⁵ma⁵³ tʰai³⁵|||人总是往红中跑，穷了就没有人理睬||38|455|3||||||0..0.1;1..1.2;6..11.2~
 e|anf dianfhuanx yex nier aix lax niex, aox nganrhox hongrcanr|ã³⁵ tiã³⁵xuã⁵⁵ jiɛ⁵⁵ niɛ²¹ ai⁵⁵ la⁵⁵ niɛ⁵⁵, au⁵⁵ ŋã²¹xo⁵⁵ xũ²¹tsʰã²¹|||我们到达靛房的那一天，那里刚好逢场||38|455|3||||||0..0.2;2..2.2;4..7.1;6..8.2;7..11.2~
 e|nif ngax dax tax hongrpanf, daofliv xief jioux lir|ni³⁵ ŋa⁵⁵ ta⁵⁵ tʰa⁵⁵ xũ²¹pʰã³⁵, tau³⁵li⁵³ ɕiɛ³⁵ tɕiou⁵⁵ li²¹|||你别和我横绊，有道理就讲||38|455|3||||||0..0.1;1..3.1;3..1.1;8..11.1~
-e|zorkongf woftux niex miv hongrhongr gir diuf|tso²¹kʰũ³⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ mi⁵³ xũ²¹xũ²¹ kɨ²¹ tiu³⁵|||灶膛里的火熊熊燃起来了||38|455|3||||||1..2.1;3..4.1;6..9.2~
+e|zorkongf woftux niex miv hongrhongr gir diuf|tso²¹kʰũ³⁵ wo³⁵tʰu⁵⁵ niɛ⁵⁵ mi⁵³ xũ²¹xũ²¹ kɨ²¹ tiu³⁵|||灶膛里的火熊熊燃起来了||38|455|3||||||1..2.1;3..4.1;4..5.2;6..9.2~
 e|sirtief cer xiaof, yefkouv hongv bor gur|sɿ²¹tʰiɛ³⁵ tsʰɤ²¹ ɕiɛu³⁵, jiɛ³⁵kʰou⁵³ xũ⁵³ po²¹ ku²¹|||田里的水够了，把决口封了||38|455|3||||||0..0.1;1..3.1~
 e|gaof lanr lier, laxkaxmax jierxif enfqiv hongvbor lar|kau³⁵ lã²¹ liɛ²¹, la⁵⁵kʰa⁵⁵ma⁵⁵ tɕiɛ²¹ɕi³⁵ ẽ³⁵tɕʰi⁵³ xũ⁵³po²¹ la²¹|||那里臭得很，所有过路的人都捧着鼻子的||38|455|3||||||0..0.2;4..6.2~
 e|gof pair har xir hongf box xix, nif gox jier tax dor gof enrzif|ko³⁵ pʰai²¹ xa²¹ ɕi²¹ xũ³⁵ po⁵⁵ ɕi⁵⁵, ni³⁵ ko⁵⁵ tɕiɛ²¹ tʰa⁵⁵ to²¹ ko³⁵ ẽ²¹tsɿ³⁵|||他奉着打牌的，你不叫他他都会来||38|455|3||||||0..0.1;2..3.1;4..1.1;7..7.1;8..10.1;9..9.1;12..11.1~
@@ -5632,7 +5623,7 @@ e|nif ngax gar hongf box|ni³⁵ ŋa⁵⁵ ka²¹ xũ³⁵ po⁵⁵|||你靠在�
 e|rov hxir zuf cer dianf hongf piev dor|zo⁵³ ɣɨ²¹ tsu³⁵ tsʰɤ²¹ tiã³⁵ xũ³⁵ pʰiɛ⁵³ to²¹|||扫地时要先喷点儿水||38|455|3||||||3..8.1;6..4.1;7..3.1~
 e|laxniex hexlier|la⁵⁵niɛ⁵⁵ xɤ⁵⁵liɛ²¹|||每一天||38|456|3||||||0..1.2;1..0.1~
 e|gaif cox cer herlar|kai³⁵ tsʰo⁵⁵ tsʰɤ²¹ xɤ²¹la²¹|||这屋子在漏雨||38|456|3||||||0..0.1;1..1.2~
-e|loftiex dongr liaor, qifbux her diuf|lo³⁵tʰiɛ⁵⁵ tũ²¹ liau²¹, tɕʰi³⁵pu⁵⁵ xɤ²¹ tiu³⁵|||口袋破了，黄豆漏出来了||38|456|3||||||0..0.2;3..5.2;5..9.2~
+e|loftiex dongr liaor, qifbux her diuf|lo³⁵tʰiɛ⁵⁵ tũ²¹ liau²¹, tɕʰi³⁵pu⁵⁵ xɤ²¹ tiu³⁵|||口袋破了，黄豆漏出来了||38|456|3||||||0..0.2;1.2.2.1;3..5.2;5..9.2~
 e|anf parpux ongr tif, kongflax xiaox jioux sexkixbax her|ã³⁵ pʰa²¹pʰu⁵⁵ wũ²¹ tʰi³⁵, kʰũ³⁵la⁵⁵ ɕiɛu⁵⁵ tɕiou⁵⁵ sɤ⁵⁵kʰɨ⁵⁵pa⁵⁵ xɤ²¹|||我爷爷闲不住，一有空了就扎扫帚||38|456|3||||||1..1.2;7..13.2~
 e|yanfxinx laox her|jiã³⁵ɕĩ⁵⁵ lau⁵⁵ xɤ²¹|||许一个愿||38|456|3||||||1..1.2~
 e|laofzix ngaf korhar bor lifbux har her bor xix|lau³⁵tsɿ⁵⁵ ŋa³⁵ kʰo²¹xa²¹ po²¹ li³⁵pu⁵⁵ xa²¹ xɤ²¹ po²¹ ɕi⁵⁵|||我许过阔下，明天帮他打稻谷||38|456|3||||||0..6.2;1..0.1;2..3.2;4..11.2;5..10.1~
@@ -5704,7 +5695,7 @@ e|yer rix|jiɛ²¹ zɿ⁵⁵|||做工||38|462|3||||||0..1.1;1..0.1~
 e|senxyix rix|sẽ⁵⁵ji⁵⁵ zɿ⁵⁵|||做生意||38|462|3||||||0..1.2;1..0.1~
 e|sexbax rix|sɤ⁵⁵pa⁵⁵ zɿ⁵⁵|||做舍巴||38|462|3||||||1..0.1~
 e|loxyoux maorgursix rix lax|lo⁵⁵jiou⁵⁵ mau²¹ku²¹sɿ⁵⁵ zɿ⁵⁵ la⁵⁵|||寨上在做茅古斯||38|462|3||||||0..0.2;1..4.3;2..3.1;3..2.1~
-e|gafmex rix|ka³⁵mɤ⁵⁵ zɿ⁵⁵|||做官||38|462|3||||||1..0.1~
+e|gafmex rix|ka³⁵mɤ⁵⁵ zɿ⁵⁵|||做官||38|462|3||||||0..1.1;1..0.1~
 e|zovnir rix|tso⁵³ni²¹ zɿ⁵⁵|||做亲戚||38|462|3||||||0..1.2;1..0.1~
 e|sixbax lax pix horlier zenvtur rix box|sɿ⁵⁵pa⁵⁵ la⁵⁵ pʰi⁵⁵ xo²¹liɛ²¹ tsẽ⁵³tʰu²¹ zɿ⁵⁵ po⁵⁵|||拿一件衣服做枕头||38|462|3||||||0..3.2;1..1.1;2..2.1;3..0.1;4..6.2;5..5.1~
 e|gof nix hanf rix, nif aixdox gox bor caf dox niex|ko³⁵ ni⁵⁵ xã³⁵ zɿ⁵⁵, ni³⁵ ai⁵⁵to⁵⁵ ko⁵⁵ po²¹ tsʰa³⁵ to⁵⁵ niɛ⁵⁵|||他那么做你，你还要对他好？||38|462|3||||||0..0.1;1..6.1;2..1.2;3..3.1;4..4.1;5..7.1;6..10.1;8..11.1~
@@ -5718,7 +5709,7 @@ e|aix hovcex gar lov rirdirrirgaf, jir dox zuxzux zor taif|ai⁵⁵ xo⁵³tsʰ�
 e|gaif suivkuf songf poxlax, rir laov har xinx cairmof jiv bef jinx xief|kai³⁵ suei⁵³kʰu³⁵ sũ³⁵ pʰo⁵⁵la⁵⁵, zɿ²¹ lau⁵³ xa²¹ ɕĩ⁵⁵ tsʰai²¹mo³⁵ tɕi⁵³ pɤ³⁵ tɕĩ⁵⁵ ɕiɛ³⁵|||这水库鱼多，打一网兴许有好几百斤||38|463|3||||||0..0.1;1..1.2;2..3.1;4..4.1;6..6.1;7..9.2;8..12.1~
 e|gaif gax niex jir rir, lav hxif hixcex|kai³⁵ ka⁵⁵ niɛ⁵⁵ tɕi²¹ zɿ²¹, la⁵³ ɣɨ³⁵ xɨ⁵⁵tsʰɤ⁵⁵|||这几天脚没得劲，走不起路||38|463|3||||||0..0.1;1..1.1;2..2.1;3..3.1;5..11.1;6..8.1;7..9.2~
 e|mef laf dongx ongr liex liv tafpax dox rivrir lar|mɤ³⁵ la³⁵ tũ⁵⁵ wũ²¹ liɛ⁵⁵ li⁵³ tʰa³⁵pʰa⁵⁵ to⁵⁵ zɿ⁵³zɿ²¹ la²¹|||一声雷响，地皮都在震动||38|463|3||||||6..6.1;7..7.1;9..8.1~
-e|aix tongrburlix qivmor gaif xir manx nif cenxlirsor tax riflongx|ai⁵⁵ tʰũ²¹pu²¹li⁵⁵ tɕʰi⁵³mo²¹ kaɪ³⁵ ɕi²¹ mã⁵⁵ ni³⁵ tsʰẽ⁵⁵li²¹so²¹ tʰa⁵⁵ zɿ³⁵lũ⁵⁵|||那桐子果怎么能吃呢？你别日弄城里人||38|463|3||||||0..0.1;2..4.2;3..7.1;4..6.1;6..10.1;8..11.1~
+e|aix tongrburlix qivmor gaif xir manx nif cenxlirsor tax riflongx|ai⁵⁵ tʰũ²¹pu²¹li⁵⁵ tɕʰi⁵³mo²¹ kaɪ³⁵ ɕi²¹ mã⁵⁵ ni³⁵ tsʰẽ⁵⁵li²¹so²¹ tʰa⁵⁵ zɿ³⁵lũ⁵⁵|||那桐子果怎么能吃呢？你别日弄城里人||38|463|3||||||0..0.1;1..1.2;2..4.2;3..7.1;4..6.1;6..10.1;8..11.1~
 e|arsex ngax niex diefkaxlax lir, ngaf gox rifjieix|a²¹sɤ⁵⁵ ŋa⁵⁵ niɛ⁵⁵ tiɛ³⁵kʰa⁵⁵la⁵⁵ li²¹, ŋa³⁵ ko⁵⁵ zɿ³⁵tɕiɛɪ⁵⁵|||谁说我的坏话，我要日噘他||38|463|3||||||0..0.1;1..2.1;2..3.1;4..1.1;5..7.1;6..11.1~
 e|nif rifzex liaox wor afdax dox havtaof|ni³⁵ zɿ³⁵tsɤ⁵⁵ liau⁵⁵ wo²¹ a³⁵ta⁵⁵ to⁵⁵ xa⁵³tʰaiu³⁵|||你糊涂了啊！连姐姐都不认识了？||38|463|3||||||0..0.1;1..1.2;4..7.2;5..9.1~
 e|ngaf laxniexhexlier zuf liex jiour rovhxir|ŋa³⁵ la⁵⁵niɛ⁵⁵xɤ⁵⁵liɛ²¹ tsu³⁵ liɛ⁵⁵ tɕiou²¹ zo⁵³ɣɨ²¹|||我每天一起床就扫地||38|463|3||||||0..0.1;2..4.2~
@@ -5767,7 +5758,7 @@ e|anf arkox longrbair sar revkuif gav qier rix liex|ã³⁵ a²¹kʰo⁵⁵ lũ�
 e|nif bioufpox zux revcafbifcaf max lav hxir nix liex zovsif|ni³⁵ piou³⁵pʰo⁵⁵ tsu⁵⁵ zɤ⁵³tsʰa³⁵pi³⁵tsʰa³⁵ ma⁵⁵ la⁵³ ɣɨ²¹ ni⁵⁵ liɛ⁵⁵ tso⁵³sɿ³⁵|||你嫁女的时候要找一个儿孙满堂的人去送亲||38|468|3||||||0..0.1;2..4.2;3..10.4;4..14.2;5..8.1;7..7.1;9..17.2~
 e|dianfyinx pox hur, lov revrev enrzouf|tiã³⁵jĩ⁵⁵ pʰo⁵⁵ xu²¹, lo⁵³ zɤ⁵³zɤ⁵³ ẽ²¹tsɿu³⁵|||电影快要放了，人惹惹地来了||38|468|3||||||0..0.2;1.2.4.1;3..7.1;5..11.2~
 e|xianrgaor revrev|ɕiã²¹kau²¹ zɤ⁵³zɤ⁵³|||涎膏惹惹（形容食物变质后满是涎膏的样子）||38|468|3||||||
-e|berbeix revrev|pɤ²¹pei⁵⁵ zɤ⁵³zɤ⁵³|||软和和||38|468|3||||||
+e|berbeix revrev|pɤ²¹pei⁵⁵ zɤ⁵³zɤ⁵³|||软和和||38|468|3||||||0..0.1~
 e|nif yer jiv zafqix woftux tax ngof box, ref liex|ni³⁵ jiɛ²¹ tɕi⁵³ tsa³⁵tɕʰi⁵⁵ wo³⁵tʰu⁵⁵ tʰa⁵⁵ ŋo³⁵ po⁵⁵, zɤ³⁵ liɛ⁵⁵|||你别老是把饭含在口里，咽下去||38|468|3||||||0..0.1;6..6.1~
 e|aix suxkux jiexlax ref mor caf liaox, siv dor huf|ai⁵⁵ su⁵⁵kʰu⁵⁵ tɕiɛ⁵⁵la⁵⁵ zɤ³⁵ mo²¹ tsʰa³⁵ liau⁵⁵, sɿ⁵³ to²¹ xu³⁵|||那柴刀把子安好了，可以用了||38|468|3||||||0..0.1;1..1.2;5..6.1;7..11.1~
 e|nif jief gar nier gav bor xif reftur liaor dox sefzox bav xir havtaif|ni³⁵ tɕiɛ³⁵ ka²¹ niɛ²¹ ka⁵³ po²¹ ɕi³⁵ zɤ³⁵tʰu²¹ liau²¹ to⁵⁵ sɤ³⁵tso⁵⁵ pa⁵³ ɕi²¹ xa⁵³tʰai³⁵|||你手上的刀伤灌脓了都不知道看医生！||38|468|3||||||0..0.1;1..1.1;2..2.1;9..9.1;11..13.1;13..10.3~
@@ -5783,7 +5774,7 @@ e|refhorhuixhurtif, anf dax haxcex dianf caov|zɤ³⁵xo²¹xuei⁵⁵xu²¹tʰi
 e|gof lafmongxhexhex ref aof nianx hur dor|ko³⁵ la³⁵mũ⁵⁵xɤ⁵⁵xɤ⁵⁵ zɤ³⁵ au³⁵ niã⁵⁵ xu²¹ to²¹|||他每餐要吃二两酒||38|469|3||||||0..0.1;6..3.1~
 e|anf marmax kax laofzix pif aif, afnix refhuif dox|ã³⁵ ma²¹ma⁵⁵ kʰa⁵⁵ lau³⁵tsɿ⁵⁵ pʰi³⁵ aɪ³⁵, a³⁵ni⁵⁵ zɤ³⁵xuɪ³⁵ to⁵⁵|||我姑姑家明天要娶媳妇，我们要去吃酒||38|469|3||||||1..1.2;3..4.2;4..8.2;6..11.2;8..13.1~
 e|reftianxrefsix sixliexongr niexkaxxixlanx|zɤ³⁵tʰiã⁵⁵zɤ³⁵sɿ⁵⁵ sɿ⁵⁵liɛ⁵⁵wũ²¹ niɛ⁵⁵kʰa⁵⁵ɕi⁵⁵lã⁵⁵|||热天热式坐月子难受||38|469|3||||||1..4.3~
-e|paivlanr refsuvbongrbongr, anf baoxbux woxhax jir liaox|pʰai⁵³lã²¹ zɤ³⁵su⁵³pũ²¹pũ²¹, ã³⁵ pau⁵⁵pu⁵⁵ wo⁵⁵xa⁵⁵ tɕi²¹ liau⁵⁵|||昨晚上风砰砰的，我家的玉米全都（刮）倒了||38|469|3||||||0..0.2;3..11.2~
+e|paivlanr refsuvbongrbongr, anf baoxbux woxhax jir liaox|pʰai⁵³lã²¹ zɤ³⁵su⁵³pũ²¹pũ²¹, ã³⁵ pau⁵⁵pu⁵⁵ wo⁵⁵xa⁵⁵ tɕi²¹ liau⁵⁵|||昨晚上风砰砰的，我家的玉米全都（刮）倒了||38|469|3||||||0..0.2;1..3.3;3..11.2~
 e|aix wovtar refsuxseixseix, refsux tuf kaxpeix niex sox pex xief|ai⁵⁵ wo⁵³tʰa²¹ zɤ³⁵su⁵⁵sei⁵⁵sei⁵⁵, zɤ³⁵su⁵⁵ tʰu³⁵ kʰa⁵⁵pʰei⁵⁵ niɛ⁵⁵ so⁵⁵ pʰɤ⁵⁵ ɕiɛ³⁵|||那外面风徐徐的，风里有花的香味儿||38|469|3||||||0..0.1;1..1.2;2..3.3;3..8.1;4..9.1;5..11.1~
 e|laiv refsuxrefsaix, kanrkux yerrix niexkaxcax|lai⁵³ zɤ³⁵su⁵⁵zɤ³⁵sai⁵⁵, kʰã²¹kʰu⁵⁵ jiɛ²¹zɿ⁵⁵ niɛ⁵⁵kʰa⁵⁵tsʰa⁵⁵|||今天风习习的，在山里干活儿舒服||38|469|3||||||0..0.2;1..2.3;2..8.2;3..10.2;4..13.2~
 e|axser beifsixxir gox anf paxguxkux nianf liex|a⁵⁵sɤ²¹ pei³⁵sɿ⁵⁵ɕi²¹ ko⁵⁵ ã³⁵ pʰa⁵⁵ku⁵⁵kʰu⁵⁵ niã³⁵ liɛ⁵⁵|||哪个该死的到我家辣椒地踩了？||38|3|3||||||0..0.2;4..8.3~
@@ -5954,7 +5945,7 @@ e|aiv gar mongr af jiev bongr tongv tongr|ai⁵³ ka²¹ moŋ²¹ a³⁵ tɕe⁵
 e|zir av jiev liaor, gaf dov hur|tsi²¹ a⁵³ tɕe⁵³ liau²¹, ka³⁵ to⁵³ xu²¹|||饭熟了,可以吃了||48|4|25||||||0..0.1;1.2.1.1;4..6.1~
 e|anx ngaiv kar mongr gar af jiev tor lar|an⁵⁵ ŋai⁵³ kʰa²¹ moŋ²¹ ka²¹ a³⁵ tɕe⁵³ tʰo²¹ la²¹|||弟弟上树剔树枝||48|4|25||||||0.2.0.2;2.2.3.1;5.3.4.3~
 e|gaif rov kuv ar jiev tav rir xir taif|kai³⁵ ʑo⁵³ kʰu⁵³ a²¹ tɕe⁵³ tʰa⁵³ ʑi²¹ ɕi²¹ tʰai³⁵|||这土里石片多的是||48|4|25||||||0..0.1;1..1.1;2..2.1;3.3.3.2;6..5.1~
-e|geiv zer ar jir ongr bor lar|kei⁵³ tse²¹ a²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||他们家在岩坎脚下||48|4|25||||||0.2.0.2;3..6.1;5.2.3.1~
+e|geiv zer ar jir ongr bor lar|kei⁵³ tse²¹ a²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||他们家在岩坎脚下||48|4|25||||||0.2.0.2;3..6.1;4.2.3.1~
 e|af kov ber jinv civ tuv lur|a³⁵ kʰo⁵³ pe²¹ tɕin⁵³ tsʰi⁵³ tʰu⁵³ lu²¹|||哥哥到北京读书去了||48|5|25||||||2.2.3.2;4..6.1;5..5.1;6..7.2~
 e|ar kov bir wuf kav lur|a²¹ kʰo⁵³ pi²¹ u³⁵ kʰa⁵³ lu²¹|||小伙子守牛去了||48|5|25||||||0.3.0.3;3..4.1;4..3.1;5..5.2~
 e|ngaf nier ar kov jix nix, ngaf ser six max tax|ŋa³⁵ ȵie²¹ a²¹ kʰo⁵³ tɕi⁵⁵ ȵi⁵⁵, ŋa³⁵ se²¹ si⁵⁵ ma⁵⁵ tʰa⁵⁵|||我的哥哥弟弟呀,我永远忘不了你们(引自哭嫁歌)||48|5|25||||||0..0.1;1..1.1;2.4.2.4;6..8.1~
@@ -6083,7 +6074,7 @@ e|kof muf lanv bax hev sanr sanr jief dev riv tav douf|kʰo³⁵ mu³⁵ lan⁵�
 e|ngaf bax hor hor ler yaof peif|ŋa³⁵ pa⁵⁵ xo²¹ xo²¹ le²¹ iau³⁵ pʰei³⁵|||我拿薄荷配药||48|14|25||||||0..0.1;1.2.2.2;3..1.1;5..5.1~
 e|nif gov bar jier laov dir|ȵi³⁵ ko⁵³ pa²¹ tɕe²¹ lau⁵³ ti²¹|||你把他老子喊一下不得||48|14|25||||||0..0.1;1..2.1;3..5.1;4..6.2~
 e|nif caif mor riv tav ngaf nif dor bar jier dor|ȵi³⁵ tsʰai³⁵ mo²¹ ʑi⁵³ tʰa⁵³ ŋa³⁵ ȵi³⁵ to²¹ pa²¹ tɕe²¹ to²¹|||你不好好干,我要叫你给我喊老子||48|14|25||||||0..0.1;1..2.1;2..3.1;3..4.1;5..6.1;6..9.1;7..7.1;8..13.2;9..12.1~
-e|anx gov bir gar kux lev bar jir ongr bor lar|an⁵⁵ ko⁵³ pi²¹ ka²¹ kʰu⁵⁵ le⁵³ pa²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||安哥备家住在苦列山下||48|15|25||||||4..6.1;9.2.5.1~
+e|anx gov bir gar kux lev bar jir ongr bor lar|an⁵⁵ ko⁵³ pi²¹ ka²¹ kʰu⁵⁵ le⁵³ pa²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||安哥备家住在苦列山下||48|15|25||||||4..6.1;8.2.5.1~
 e|gof sir dev ger or tuv lif buv bav lar|ko³⁵ si²¹ te⁵³ ke²¹ o²¹ tʰu⁵³ li³⁵ pu⁵³ pa⁵³ la²¹|||他到田里正在看稻谷||48|15|25||||||0..0.1;6.2.7.2;8..6.1;9..4.2~
 e|anf lov youv bav lex gar ongr bor lar|an³⁵ lo⁵³ iou⁵³ pa⁵³ le⁵⁵ ka²¹ oŋ²¹ po²¹ la²¹|||我们的寨子坐落在偏坡上||48|15|25||||||0..0.2;1..4.1;2..3.1;3.2.8.2;6.3.5.2~
 e|gaif civ puv ngaf bav lex|kai³⁵ tsʰi⁵³ pʰu⁵³ ŋa³⁵ pa⁵³ le⁵⁵|||这本书我已经看过了||48|15|25||||||0..0.1;3..3.1;4..6.1~
@@ -6317,7 +6308,7 @@ e|ngaf cer mongx tav kar mongr laf ziv saiv|ŋa³⁵ tsʰe²¹ moŋ⁵⁵ tʰa�
 e|anf dav har kanr kuv cer niv|an³⁵ ta⁵³ xa²¹ kʰan²¹ kʰu⁵³ tsʰe²¹ ȵi⁵³|||我们一起到山上找水源去||48|34|25||||||0..0.2;1.2.2.2;3.2.5.1;5..8.1;6..7.1~
 e|ar bax cer mongf jiur cer ov lur|a²¹ pa⁵⁵ tsʰe²¹ moŋ³⁵ tɕiu²¹ tsʰe²¹ o⁵³ lu²¹|||父亲到水井边背水去了||48|34|25||||||0.2.0.2;2..3.1;3..4.1;5..7.1;6..6.1;7..8.2~
 e|mef tef bav zer cer ongv liaox|me³⁵ tʰe³⁵ pa⁵³ tse²¹ tsʰe²¹ oŋ⁵³ liau⁵⁵|||涨水了||48|34|25||||||4..1.1;5..0.1~
-e|zov ar luf cer pev mav laov niv dor|tso⁵³ a²¹ lu³⁵ tsʰe²¹ pʰe⁵³ ma⁵³ lau⁵³ ȵi⁵³ to²¹|||接亲办喜事要派一个烧开水的||48|34|25||||||0..1.1;1..0.1;3..11.1;4..9.2;6..7.2;8..5.1~
+e|zov ar luf cer pev mav laov niv dor|tso⁵³ a²¹ lu³⁵ tsʰe²¹ pʰe⁵³ ma⁵³ lau⁵³ ȵi⁵³ to²¹|||接亲办喜事要派一个烧开水的||48|34|25||||||0..1.1;1..0.1;3..11.1;4..10.1;6..7.2;8..5.1~
 e|tev biv cov zaov cer pongr laov xief|tʰe⁵³ pi⁵³ tsʰo⁵³ tsau⁵³ tsʰe²¹ pʰoŋ²¹ lau⁵³ ɕie³⁵|||对门屋场边有一股大水||48|34|25||||||0.2.0.2;4..9.1;5..8.1~
 e|aif kar cer sor ov heiv cer|ai³⁵ kʰa²¹ tsʰe²¹ so²¹ o⁵³ xei⁵³ tsʰe²¹|||这柴含水很重背不起||48|35|25||||||0..0.1;1..1.1;2..3.1;4..6.1;5.2.7.2~
 e|laif hongr lanv cer sor har har civ bor der lov yir daf|lai³⁵ xoŋ²¹ lan⁵³ tsʰe²¹ so²¹ xa²¹ xa²¹ tsʰi⁵³ po²¹ te²¹ lo⁵³ i²¹ ta³⁵|||今早晨大雾很浓,很近处都看不见人||48|35|25||||||1.2.1.2;3.4.3.2;10..15.1;11..14.1;12..13.1~
@@ -6679,7 +6670,7 @@ e|ngaf gef niv ziv xir wuv lar|ŋa³⁵ ke³⁵ ȵi⁵³ tsi⁵³ ɕi²¹ u⁵³
 e|gof gef niv gev dav niev kar bur kar bor gar geif lav|ko³⁵ ke³⁵ ȵi⁵³ ke⁵³ ta⁵³ ȵie⁵³ kʰa²¹ pu²¹ kʰa²¹ po²¹ ka²¹ kei³⁵ la⁵³|||我前天大前天给外婆家锯板子||48|62|25||||||1.2.1.2;6.3.7.2~
 e|sav douf, xief xier der huf, niv ger sev ser liaor|sa⁵³ tou³⁵, ɕe³⁵ ɕe²¹ te²¹ xu³⁵, ȵi⁵³ ke²¹ se⁵³ se²¹ liau²¹|||天气冷了,牲畜的外表都不漂亮了||48|62|25||||||0..2.1;5.2.10.1;7.3.11.3~
 e|cer ger sir ger sir liaor nif cer zav daov hur|tsʰe²¹ ke²¹ si²¹ ke²¹ si²¹ liau²¹ ȵi³⁵ tsʰe²¹ tsa⁵³ tau⁵³ xu²¹|||水烫了,你可以洗澡了||48|63|25||||||0..0.1;1.4.1.1;6..4.1;7..8.1;8..7.1~
-e|anf gex tix aiv hor zuf ler ger ongr bor luf|an³⁵ ke⁵⁵ tʰi⁵⁵ ai⁵³ xo²¹ tsu³⁵ le²¹ ke²¹ oŋ²¹ po²¹ lu³⁵|||我们的祖先很早以前就住在这里||48|63|25||||||0..0.2;7..12.2~
+e|anf gex tix aiv hor zuf ler ger ongr bor luf|an³⁵ ke⁵⁵ tʰi⁵⁵ ai⁵³ xo²¹ tsu³⁵ le²¹ ke²¹ oŋ²¹ po²¹ lu³⁵|||我们的祖先很早以前就住在这里||48|63|25||||||0..0.2;7..12.2;8.2.11.1~
 e|laiv geir xir taif, hav ler der yif lav biev bor lar|lai⁵³ kei²¹ ɕi²¹ tʰai³⁵, xa⁵³ le²¹ te²¹ i³⁵ la⁵³ pie⁵³ po²¹ la²¹|||今天热得很,狗子伸出舌头了||48|63|25||||||0..0.2;1..2.1;2.2.4.1~
 e|gof jir geiv div liv geiv div liv lav eif xiv lanv|ko³⁵ tɕi²¹ kei⁵³ ti⁵³ li⁵³ kei⁵³ ti⁵³ li⁵³ la⁵³ ei³⁵ ɕi⁵³ lan⁵³|||他脚一跌一跌的,走路十分吃力(,方言,即跛。)||48|63|25||||||0..0.1;1..1.1;8..9.1;9..8.1~
 e|paiv lanv geir keir rar rar nief bov xif lanv|pʰai⁵³ lan⁵³ kei²¹ kʰei²¹ ʑa²¹ ʑa²¹ ȵie³⁵ po⁵³ ɕi³⁵ lan⁵³|||昨晚很闷热很不好睡||48|63|25||||||2.4.3.2;6..8.1;8.2.6.2~
@@ -6828,7 +6819,7 @@ e|gof ref hur lar, nif gof tav jier|ko³⁵ ʑe³⁵ xu²¹ la²¹, ȵi³⁵ ko�
 e|geiv zer lav cov lav lax huf niv zaor|kei⁵³ tse²¹ la⁵³ tsʰo⁵³ la⁵³ la⁵⁵ xu³⁵ ȵi⁵³ tsau²¹|||他们一家一屋都去了||48|73|25||||||0.2.0.2;2..2.1;3..3.1;6.2.6.1;8..7.2~
 e|anf lov youv hur par xief|an³⁵ lo⁵³ iou⁵³ xu²¹ pʰa²¹ ɕe³⁵|||我们寨子旁边有条溪沟||48|74|25||||||0..0.2;1..3.1;2..2.1;3.2.8.2~
 e|anf aiv hor zuf hur par cer hur lar, muf lanv zif lair suiv hur lar|an³⁵ ai⁵³ xo²¹ tsu³⁵ xu²¹ pʰa²¹ tsʰe²¹ xu²¹ la²¹, mu³⁵ lan⁵³ tsi³⁵ lai²¹ sui⁵³ xu²¹ la²¹|||我们过去喝的河水,现在我们喝上自来水了||48|74|25||||||0..0.2;1.3.2.2;4.3.6.2;7..4.1;9.2.9.2;14..13.1~
-e|geiv zer hur par jir ongr bor lar|kei⁵³ tse²¹ xu²¹ pʰa²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||他们家住在河边||48|74|25||||||0.2.0.2;2.3.5.2;6.2.4.1~
+e|geiv zer hur par jir ongr bor lar|kei⁵³ tse²¹ xu²¹ pʰa²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||他们家住在河边||48|74|25||||||0.2.0.2;2.3.5.2;5.2.4.1~
 e|anf sir tev ger aiv hur paov or tuv|an³⁵ si²¹ tʰe⁵³ ke²¹ ai⁵³ xu²¹ pʰau⁵³ o²¹ tʰu⁵³|||我们家的田在那弯里||48|74|25||||||0..0.2~
 e|ngaf nier niev kar bor hur riv lar|ŋa³⁵ ȵie²¹ ȵie⁵³ kʰa²¹ po²¹ xu²¹ ʑi⁵³ la²¹|||我在给姨娘家做工||48|74|25||||||0..0.1;5..7.1;6..6.1~
 e|anf beiv kar hur riv mar lav hur xief|an³⁵ pei⁵³ kʰa²¹ xu²¹ ʑi⁵³ ma²¹ la⁵³ xu²¹ ɕe³⁵|||叔叔家请了一位长工||48|74|25||||||1..0.2;3.3.7.2~
@@ -6997,4 +6988,13 @@ e|qiv kav zuf nif kar ker bor ziv jir par laov ov dor|tɕʰi⁵³ kʰa⁵³ tsu�
 e|kanr kuv lax niev eif lev, ngaf jir rir|kʰan²¹ kʰu⁵³ la⁵⁵ ȵie⁵³ ei³⁵ le⁵³, ŋa³⁵ tɕi²¹ ʑi²¹|||在山上走一天后,我的脚无力了||48|87|25||||||0.2.1.1;2..4.1;3..5.1;4..3.1;6..8.1;7..10.1;8..11.2~
 e|ar kov niev jir sir pev cov kar tongv dav zer|a²¹ kʰo⁵³ ȵie⁵³ tɕi²¹ si²¹ pʰe⁵³ tsʰo⁵³ kʰa²¹ tʰoŋ⁵³ ta⁵³ tse²¹|||哥哥的脚肚子像屋柱头一样(大)||48|87|25||||||0.2.0.2;7.2.8.2;9.2.10.2~
 e|par puv jir sor nif lanr qiv cair gof jir tor lianv dir|pʰa²¹ pʰu⁵³ tɕi²¹ so²¹ ȵi³⁵ lan²¹ tɕʰi⁵³ tsʰai²¹ ko³⁵ tɕi²¹ tʰo²¹ lian⁵³ ti²¹|||爷爷脚冷,你晚上把他脚沤热一下||48|87|25||||||2..2.1;3..3.1;4..5.1;5.3.6.2;8..9.1;9..10.1;11..13.1;12..14.1~
-e|ngaf nier cor xiev nief zov jir tar lar bov lar|ŋa³⁵ ȵie²¹ tsʰo²¹ ɕe⁵³ ȵie³⁵ tso⁵³ tɕi²¹ tʰa²¹ la²¹ po⁵³ la²¹|||我的鞋子放在床下面||48|87|25||||||0..0.1;1..1.1;2.2.2.1;6.2.7.2~`);
+e|ngaf nier cor xiev nief zov jir tar lar bov lar|ŋa³⁵ ȵie²¹ tsʰo²¹ ɕe⁵³ ȵie³⁵ tso⁵³ tɕi²¹ tʰa²¹ la²¹ po⁵³ la²¹|||我的鞋子放在床下面||48|87|25||||||0..0.1;1..1.1;2.2.2.1;6.2.7.2~
+e|gof jir tir kev gar hav cix civ af div xir|ko³⁵ tɕi²¹ tʰi²¹ kʰe⁵³ ka²¹ xa⁵³ tsʰi⁵⁵ tsʰi⁵³ a³⁵ ti⁵³ ɕi²¹|||他能在膝盖上(把纸放在膝盖上)写字||48|87|25||||||0..0.1;6.3.15.2~
+e|laf jiv nier jir tir kov xiv xir taif|la³⁵ tɕi⁵³ ȵie²¹ tɕi²¹ tʰi²¹ kʰo⁵³ ɕi⁵³ ɕi²¹ tʰai³⁵|||麂子的蹄子很锋利||48|87|25||||||0.2.0.2;6..6.2~
+e|ngaf lar tev par puv bov jir tor|ŋa³⁵ la²¹ tʰe⁵³ pʰa²¹ pʰu⁵³ po⁵³ tɕi²¹ tʰo²¹|||把爷爷的脚弄热||48|88|25||||||6..4.1~
+e|nif nier jir tongr gar hav lav gar pir laor|ȵi³⁵ ȵie²¹ tɕi²¹ tʰoŋ²¹ ka²¹ xa⁵³ la⁵³ ka²¹ pʰi²¹ lau²¹|||你的脚跟开了皲裂||48|88|25||||||0..0.1;1..1.1;2..2.1;3..3.1;6.2.6.2~
+e|nif caif mor eif tav, aiv lev jir zuf liaov|ȵi³⁵ tsʰai³⁵ mo²¹ ei³⁵ tʰa⁵³, ai⁵³ le⁵³ tɕi²¹ tsu³⁵ liau⁵³|||你不好好走路,脚歪伤了吧||48|88|25||||||0..0.1;1..2.1;2..3.1;7..7.1~
+e|ngaf xiev zov par qiev jiar bar suv guv lav pav haif|ŋa³⁵ ɕe⁵³ tso⁵³ pʰa²¹ tɕʰe⁵³ tɕia²¹ pa²¹ su⁵³ ku⁵³ la⁵³ pʰa⁵³ xai³⁵|||我要铁匠给我打把大柴刀||48|88|25||||||0..0.1;5.4.8.3;11..6.1~
+e|aif qinf niv kuir gof geiv zer bar lanf jiar hev|ai³⁵ tɕʰin³⁵ ȵi⁵³ kʰui²¹ ko³⁵ kei⁵³ tse²¹ pa²¹ lan³⁵ tɕia²¹ xe⁵³|||那孩子有些害怕他父亲||48|88|25||||||0..0.1;1.3.1.2;4..7.1;7..8.2;9.2.3.4~
+e|gof gov jiar hev dor div xir|ko³⁵ ko⁵³ tɕia²¹ xe⁵³ to²¹ ti⁵³ ɕi²¹|||他能够控制自己||48|88|25||||||0..0.1;4..5.2~
+e|aiv lov laov jiar kor xir taif|ai⁵³ lo⁵³ lau⁵³ tɕia²¹ kʰo²¹ ɕi²¹ tʰai³⁵|||那个人太不和蔼了||48|88|25||||||1..2.1;3.2.4.3~`);

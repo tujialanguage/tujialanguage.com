@@ -83,7 +83,7 @@ td.ipa-c{font-family:var(--ipa,inherit);white-space:nowrap}
 @media(max-width:600px){.wt.cp table{min-width:0}.wt.cp td,.wt.cp th{padding-left:5px;padding-right:5px;white-space:normal}.wt.cp td.ipa-c,.wt.cp td.form{font-size:.8rem}}
 
 @media(max-width:600px){.table-wrap td:not(.form){min-width:3.4em}}
-.ixf{position:sticky;top:.5rem;z-index:3;margin:1rem 0}.ixf input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:.7rem 1rem;border:1px solid currentColor;border-radius:.6rem;background:#fff;color:#111}.ixn{margin:.3rem 0 0;font-size:.85rem}.ixn:empty{display:none}.ixl{font-weight:600;margin:1.2rem 0 .2rem}.ix.al li{break-inside:avoid}.ix b.ipa-c{font-weight:600}.ixh{display:none!important}.ix a{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#aaa;text-underline-offset:3px}@media(min-width:900px){#topics ul,#meaning ul,#tujia ul,#entries ul{columns:2;column-gap:2.5rem}}
+.ixf{position:sticky;top:.5rem;z-index:3;margin:1rem 0}.ixf input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:.7rem 1rem;border:1px solid currentColor;border-radius:.6rem;background:#fff;color:#111}.ixn{margin:.3rem 0 0;font-size:.85rem}.ixn:empty{display:none}.ixl{font-weight:600;margin:1.2rem 0 .2rem}.ix.al li{break-inside:avoid}.ix b.ipa-c{font-weight:600}.ixh{display:none!important}.ix a{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#aaa;text-underline-offset:3px}@media(min-width:900px){#topics ul,#meaning ul,#tujia ul,#entries ul,#numbers ul{columns:2;column-gap:2.5rem}}
 
 /* Contents page and links between chapters */
 .chapter-nav { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -105,6 +105,8 @@ td.ipa-c{font-family:var(--ipa,inherit);white-space:nowrap}
 .reader-menu .chapter-nav small { color: inherit; font: inherit; }
 .reader-menu .chapter-nav span { display: none; }
 .grammar-layout .reader-menu .toc-group.plain > a::before { content: ""; counter-increment: none; }
+.toc-part { display: none; }
+.grammar-layout .toc-part { display: block; margin: 14px 20px 4px; padding-top: 14px; border-top: 1px solid var(--line); color: #6b6b6b; font-size: .74rem; font-weight: 600; }
 .grammar-layout .reader-menu .toc-group > a { font-weight: 600; }
 .grammar-layout .reader-menu .toc-sub a { font-weight: 400; }
 .grammar-layout .reader-menu .toc-sub a[aria-current] { font-weight: 600; }

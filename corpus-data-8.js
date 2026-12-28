@@ -1,14 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|huiv jiv mef lav ongr kav taov liev rav lav||||飞机在晕厥上层飞||50|315|1||||||
-e|env mef lav hxongr bav liev mef zer xief dav zer zer nar||||看这云头像有雨的样子||50|316|1||||||0..1.1;1.3.2.2;4..0.1;6.2.6.1;9.2.4.1~
-e|luof buf lav kav niev mef lav hxongr kiev kar||||过眼云烟||50|316|1||||||
-e|guof civ puv af sif qianf huaf naf buf tuv bov lav huv mer luf huof huof nier tir bor lar||||他读了不少新书,很有心得云云||50|316|1||||||0..0.1;1.4.5.2;7..4.1;8..3.1;9..1.1;15.3.12.2~
-e|af daf civ bor xif nganr huof daf||||颜色涂得不匀||50|316|1||||||0.2.0.2;5.2.5.1~
-e|dav pir bor siv||||匀着用||50|316|1||||||0.2.0.1;3..2.1~
-e|civ civ hxaf bov xiv dav zer div dav zer div||||字写得很匀称||50|316|1||||||2..1.1;8.3.4.2~
-e|ser kiev yanv||||耘||50|316|1||||||
-e|puv kiv huor lier liv puf||||拿耘锄除草||50|316|1||||||0.2.1.2;2.2.0.1~
-e|cef daf||||不允||50|316|1||||||
-e|civ suanv nganr huof||||大小允当||50|316|1||||||0..0.1;1..1.1;2.2.2.2~
+(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|civ suanv nganr huof||||大小允当||50|316|1||||||0..0.1;1..1.1;2.2.2.2~
 e|huanv xiv mor tif bov lav||||欣然允诺||50|316|1||||||3.3.2.2~
 e|tif bov daf||||不允许||50|316|1||||||
 e|nuov xief||||有孕||50|317|1||||||
@@ -52,7 +42,7 @@ e|ov huof tuof pir bor luv||||鸣呼哀哉||50|319|1||||||
 e|qianf hanf nar suov||||其故何哉||50|319|1||||||1.2.0.1~
 e|sef nianv huv duv xinr mor dav bur||||你俩栽跟头比赛||50|319|1||||||3.2.5.2;6..3.1~
 e|guof genv giev bor lar huf||||他栽跟头了||50|319|1||||||0..0.1~
-e|buf lif kar mongr nongv||||栽培果树||50|319|1||||||2.2.3.1;4..0.2~
+e|buf lif kar mongr nongv||||栽培果树||50|319|1||||||0.4.2.2;4..0.2~
 e|guof nuov dev bor av hongv gaf||||他给人家栽赃||50|319|1||||||0..0.1;1..2.1;2..3.1;4.3.4.2~
 e|kav puv sev||||栽植花||50|320|1||||||2..0.2~
 e|sev niev sir jier||||栽种季节||50|320|1||||||0..0.2~
@@ -78,7 +68,7 @@ e|guof cuv gaov lar||||他在家||50|321|1||||||0..0.1;1..2.1;2..1.1~
 e|guof sir tef gar haf pier bor civ civ hxaf||||他趴在桌子上写字||50|321|1||||||0..0.1;1.2.3.2;7.3.6.2~
 e|sar mev nuov lier riv||||事在人为||50|321|1||||||
 e|nuov xief niev zenf dif xief niev||||人在阵地在||50|321|1||||||1.2.1.1;5.2.4.1~
-e|guof qiev sav ongr bor lar||||他住在高坡上||50|321|1||||||0..0.1;1.2.4.2;4.2.2.1~
+e|guof qiev sav ongr bor lar||||他住在高坡上||50|321|1||||||0..0.1;1.2.4.2;3.2.2.1~
 e|aiv nav niev guof banf gaov lar||||那天他也在场||50|321|1||||||3..2.1;5..4.1;6..5.1~
 e|jir kur suv guof liv souv||||打草鞋他在行||50|321|1||||||0.2.1.2;3..3.1;4..4.1;5..5.1~
 e|nif naiv lir guof hongr huaiv duov qiev sar||||你说什么,他都不在乎||50|321|1||||||0..0.1;2..1.1;3..5.1;4.2.6.1;7..2.2~
@@ -307,7 +297,7 @@ e|guof ngaf niev sev tongv civ nier||||他比我长两岁||50|337|1||||||0..0.1;
 e|nuov bir tiaof bav||||长子||50|337|1||||||0.4.0.2~
 e|siv zur||||长锈||50|337|1||||||0.2.1.1~
 e|jief gar qief gaf naf buf zir bor lar||||手上长了一个疮||50|337|1||||||0..0.1;1..1.1;4..4.1;5..5.1~
-e|hxongf mor nuov civ zir||||长大成人||50|337|1||||||0..0.1;2.3.2.2~
+e|hxongf mor nuov civ zir||||长大成人||50|337|1||||||0..0.2;2.3.2.2~
 e|env bov lir sir xif rev||||这孩子长得美||50|337|1||||||0..0.1;1.2.1.2;5..5.1~
 e|kuov bav gar siv siv bur||||头上长虱子||50|337|1||||||
 e|naf tuv tur laf hxier bar sar bor lar huf||||南瓜茎长长了||50|337|1||||||2.2.2.1~
@@ -325,7 +315,7 @@ e|hav lier nuov nier beif baov zanf||||狗仗人势||50|338|1||||||0.2.0.1~
 e|zanf huov har||||打仗||50|338|1||||||2..0.1~
 e|ganv piev tuv bor hxif||||扶杖而行||50|338|1||||||4..3.1~
 e|sev tuov||||还账||50|338|1||||||
-e|mier hur||||肚子胀||50|338|1||||||0..0.2~
+e|mier hur||||肚子胀||50|338|1||||||
 e|guof niev mer mier hur kaf tiv||||他的肚子胀鼓鼓||50|338|1||||||0..0.1;2..2.2;3.4.4.3~
 e|manr bif guf zuv||||奶奶胀鼓鼓胀鼓鼓||50|338|1||||||0..0.2~
 e|qif buf lif buv mor paov bov luv||||黄豆泡涨了||50|338|1||||||0.2.0.2;3..2.1~
@@ -384,14 +374,14 @@ e|gier hongr jiar kar taif||||这里没有姓洪的||50|341|1||||||2.2.4.1;4..2.
 e|anf nif ongv duv nav longv lif buf niev qiev riv lav||||我们这里一年种两季稻子||50|341|1||||||0..0.1;1..1.1;2..2.1;3..3.1;6.2.9.2;11..4.1~
 e|hanf sar nav xief||||有这么回事||50|342|1||||||0..1.2~
 e|nuov dev huf niv huof nier lir||||大家都这么说||50|342|1||||||2.2.2.1;4..3.1;5..4.1;6..5.1~
-e|cer hiv nav nar hur mor mier jief tav tiv xiv giev||||这么点儿水,怕不够喝||50|342|1||||||0..4.1;1..0.1;2..2.2;3..1.1~
+e|cer hiv nav nar hur mor mier jief tav tiv xiv giev||||这么点儿水,怕不够喝||50|342|1||||||0..4.1;1..0.1;2..2.2;3..1.1;6.2.8.1~
 e|nuov hief nav ongr duor caiv hiv cev||||这么些人,坐得开吗？||50|342|1||||||1.2.0.3;3..5.1~
 e|jiuf hiv nav xief hur nif div huf niv huor liev||||就这么些了,你要都拿去||50|342|1||||||0..0.1;1..1.1;2..2.2;5..6.1;6..7.1;7.2.8.1~
 e|huof nier riv caf||||这么着这么着好!||50|342|1||||||0.3.0.3;3..6.1~
 e|miaor zunv nier yanf ziv hanf nar riv duov aiv mev har duor caiv||||瞄准的姿势要这么着才打得准||50|342|1||||||5.4.6.3;11..10.1~
 e|guof ongv duv cair||||他在这儿||50|342|1||||||0..0.1;1.3.2.2~
 e|env hiev tair lier ngaf nav niev hiv lier laif bov duanf lianf||||打这儿起,我每天坚持锻炼||50|342|1||||||0.3.1.2;4..5.1~
-e|env div gav niev jinv duov mief zer||||这些日子老下雨||50|342|1||||||0..0.1;1..1.1;3..2.2;4.2.4.1;6..6.1;7..5.1~
+e|env div gav niev jinv duov mief zer||||这些日子老下雨||50|342|1||||||0..0.1;1..1.1;3..2.2;4.2.4.1;6.2.6.1~
 e|gaif div jiuf anf nif mer luf sar souf||||这些就是我们的意见||50|342|1||||||0..0.1;1..1.1;2..2.1;3..4.1;4..5.1~
 e|guof mev jiuf daf gongv wur siv niev hanf nar nuov nav hur souf||||他就是这样一个大公无私的人||50|342|1||||||0..0.1;2..1.1;8..3.2;11..5.1;12..6.1~
 e|env div hief bar nier danf ziv kiev duor zar huav guof kuov kiv||||担负这样重大的责任,够难为他的||50|342|1||||||0..2.1;1..3.1;11..13.1;12.2.11.1~
@@ -489,7 +479,7 @@ e|guof yif siv duov ngaf huor lier luof buf caif mor bav tav||||他从不拿正�
 e|zenf jiav kar||||姓郑||50|349|1||||||1.2.0.1~
 e|sar lir bir xif jiaov jiev liev jiaov jiev||||话说得郑重||50|349|1||||||0..0.1;1..1.1~
 e|wuf hxief lav tif bov xiv guof guov xiv xir mor buv lur av lur||||牛挣脱了捆绑它的绳子||50|349|1||||||0..0.1;3..4.2~
-e|tongr qianr niv||||挣钱||50|349|1||||||0.2.1.1~
+e|tongr qianr niv||||挣钱||50|349|1||||||1..1.1;2..0.1~
 e|nianr jif civ liaov sef minf tar hongf mor tav riv guf||||上了年纪,别在挣命了||50|349|1||||||4.4.7.2;9..5.1~
 e|bier jinv liev sanf haiv bor||||由京之沪||50|349|1||||||
 e|sar mev lav kuv lav||||言之有理||50|349|1||||||
@@ -581,7 +571,7 @@ e|naiv luor gongv liev ngaf naiv nar wuf pov||||今天只我一人放牛||50|354
 e|hur par gar tuv cir taif af nif zif cuof buf def cer luf liev lav kav||||河上没有桥,我们只得涉水而过||50|354|1||||||0.2.0.1;3.2.4.1;5..2.2;8.4.8.2;12..11.1~
 e|huor dir gaf xiv ngaf nif dav xiv riv||||只管拿来,我帮你做||50|354|1||||||2.2.0.2;4..5.1;5..7.1;6.2.6.1;8..8.1~
 e|buv bif guof duor dev mor cer wor tuf xianf xianf har||||小船只管在湖中打转||50|354|1||||||0..1.1;1..0.1;4.2.2.2;11..7.1~
-e|mief zer zer liaor ngaf zif cuof buf def cuv gaov lar||||下雨了,我只好在家||50|354|1||||||0..1.1;1..0.1;4..4.1;5.4.5.2;9..8.1;10..7.1~
+e|mief zer zer liaor ngaf zif cuof buf def cuv gaov lar||||下雨了,我只好在家||50|354|1||||||0.2.1.1;4..4.1;5.4.5.2;9..8.1;10..7.1~
 e|taiv nir civ civ tuv tir xif lief mor gier cif tav||||白天只能读书,不准玩||50|355|1||||||0.2.0.2;2.3.4.2;5..3.1;6..2.1~
 e|guof niev xiv siur tif tav||||他只是笑,不回答||50|355|1||||||0..0.1;2.2.1.2;4..6.2~
 e|renf senr gar hiv naiv xir der riv duor caiv||||只要努力,什么也能做到||50|355|1||||||0.2.2.2;5..8.1;7..9.1~
@@ -994,7 +984,7 @@ e|nuov cir lif duov dianf taif||||毫无踪影||50|383|1||||||0.3.2.2~
 e|ziv sif gaf hxier bar||||猪鬃||50|383|1||||||0..0.1~
 e|yif haf dav har lir||||总起来说||50|383|1||||||
 e|huf niv dav luov||||总攻击||50|383|1||||||3..1.2~
-e|ongv cair yif xianf mief hongr huaiv cir daf||||这段时间,天总不晴||50|383|1||||||4..5.1;5.2.6.1;7..8.1~
+e|ongv cair yif xianf mief hongr huaiv cir daf||||这段时间,天总不晴||50|383|1||||||5.2.6.1;7..8.1~
 e|nif hongr huaiv naf qief enr qief||||你总得来趟||50|383|1||||||0..0.1;1.2.1.2~
 e|hur zir yif haf||||工资总额||50|383|1||||||0..0.1;1..1.1;2.2.2.2~
 e|anf cuv yif haf liev wuf hif nongf nongv bor lar||||我家总共养了十头牛||50|383|1||||||2.3.2.2;6..6.1~
@@ -1120,7 +1110,7 @@ e|lief nav cuov||||一座楼||50|393|1||||||
 e|enr zir xif dev liaov ongr zuof taof||||来晚了,没座儿了||50|393|1||||||5..5.1;6..6.1~
 e|ongr bor mor lir nier huif||||座谈会||50|393|1||||||0.4.0.2~
 e|anf nif nianv huv ongr zuof naov af lif caf caf daf||||咱们俩个换座位,好不好？||50|393|1||||||0..0.1;1..1.1;4..5.1;5..6.1;7.2.4.1;9..8.1;10..10.1;11..9.1~
-e|ongr cir naov biev av xief||||搬个座位儿来||50|393|1||||||0..2.1;1..3.1;3..0.1~
+e|ongr cir naov biev av xief||||搬个座位儿来||50|393|1||||||0..2.1;1..3.1~
 e|sir tef naf daf riv||||做一张桌子||50|393|1||||||0.2.3.2;4..0.1~
 e|siv bav lar||||做衣服||50|393|1||||||
 e|puv kiv jief laf cuf||||做锄头把儿||50|393|1||||||

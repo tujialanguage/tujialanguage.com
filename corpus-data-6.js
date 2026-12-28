@@ -1,13 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|gof jir tir kev gar hav cix civ af div xir|ko³⁵ tɕi²¹ tʰi²¹ kʰe⁵³ ka²¹ xa⁵³ tsʰi⁵⁵ tsʰi⁵³ a³⁵ ti⁵³ ɕi²¹|||他能在膝盖上(把纸放在膝盖上)写字||48|87|25||||||0..0.1;6.3.15.2~
-e|laf jiv nier jir tir kov xiv xir taif|la³⁵ tɕi⁵³ ȵie²¹ tɕi²¹ tʰi²¹ kʰo⁵³ ɕi⁵³ ɕi²¹ tʰai³⁵|||麂子的蹄子很锋利||48|87|25||||||0.2.0.2;6..6.2~
-e|ngaf lar tev par puv bov jir tor|ŋa³⁵ la²¹ tʰe⁵³ pʰa²¹ pʰu⁵³ po⁵³ tɕi²¹ tʰo²¹|||把爷爷的脚弄热||48|88|25||||||6..4.1~
-e|nif nier jir tongr gar hav lav gar pir laor|ȵi³⁵ ȵie²¹ tɕi²¹ tʰoŋ²¹ ka²¹ xa⁵³ la⁵³ ka²¹ pʰi²¹ lau²¹|||你的脚跟开了皲裂||48|88|25||||||0..0.1;1..1.1;2..2.1;3..3.1;6.2.6.2~
-e|nif caif mor eif tav, aiv lev jir zuf liaov|ȵi³⁵ tsʰai³⁵ mo²¹ ei³⁵ tʰa⁵³, ai⁵³ le⁵³ tɕi²¹ tsu³⁵ liau⁵³|||你不好好走路,脚歪伤了吧||48|88|25||||||0..0.1;1..2.1;2..3.1;7..7.1~
-e|ngaf xiev zov par qiev jiar bar suv guv lav pav haif|ŋa³⁵ ɕe⁵³ tso⁵³ pʰa²¹ tɕʰe⁵³ tɕia²¹ pa²¹ su⁵³ ku⁵³ la⁵³ pʰa⁵³ xai³⁵|||我要铁匠给我打把大柴刀||48|88|25||||||0..0.1;5.4.8.3;11..6.1~
-e|aif qinf niv kuir gof geiv zer bar lanf jiar hev|ai³⁵ tɕʰin³⁵ ȵi⁵³ kʰui²¹ ko³⁵ kei⁵³ tse²¹ pa²¹ lan³⁵ tɕia²¹ xe⁵³|||那孩子有些害怕他父亲||48|88|25||||||0..0.1;1.3.1.2;4..7.1;7..8.2;9.2.3.4~
-e|gof gov jiar hev dor div xir|ko³⁵ ko⁵³ tɕia²¹ xe⁵³ to²¹ ti⁵³ ɕi²¹|||他能够控制自己||48|88|25||||||0..0.1;4..5.2~
-e|aiv lov laov jiar kor xir taif|ai⁵³ lo⁵³ lau⁵³ tɕia²¹ kʰo²¹ ɕi²¹ tʰai³⁵|||那个人太不和蔼了||48|88|25||||||1..2.1;3.2.4.3~
-e|baiv laf dongv longv ler jianf zor dev bor dor, longv zif cav|pai⁵³ la³⁵ toŋ⁵³ loŋ⁵³ le²¹ tɕian³⁵ tso²¹ te⁵³ po²¹ to²¹, loŋ⁵³ tsi³⁵ tsʰa⁵³|||小孩子一生下来就要戴上手圈,容易养成人||48|88|25||||||0..1.2;1..3.1;3..4.2;5..14.2;10..16.1~
+(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|baiv laf dongv longv ler jianf zor dev bor dor, longv zif cav|pai⁵³ la³⁵ toŋ⁵³ loŋ⁵³ le²¹ tɕian³⁵ tso²¹ te⁵³ po²¹ to²¹, loŋ⁵³ tsi³⁵ tsʰa⁵³|||小孩子一生下来就要戴上手圈,容易养成人||48|88|25||||||0..1.2;1..3.1;3..4.2;5..14.2;10..16.1~
 e|mef zer liaor cer mongv cer jiaor rir jiaor rir|me³⁵ tse²¹ liau²¹ tsʰe²¹ moŋ⁵³ tsʰe²¹ tɕiau²¹ ʑi²¹ tɕiau²¹ ʑi²¹|||下雨后水井里的水浑浑的||48|88|25||||||0..1.1;1..0.1;3..3.1;5..7.1~
 e|anf dav har kanr kuv kar waiv|an³⁵ ta⁵³ xa²¹ kʰan²¹ kʰu⁵³ kʰa²¹ uai⁵³|||我们一起到山上背柴去||48|88|25||||||0..0.2;1.2.2.2;3.2.5.1;5..8.1~
 e|ar bax laiv kanr kuv kar yev lur|a²¹ pa⁵⁵ lai⁵³ kʰan²¹ kʰu⁵³ kʰa²¹ ie⁵³ lu²¹|||父亲今天到山上拖木料去了||48|88|25||||||0.2.0.2;2..2.2;3.2.5.1;5..8.2;6..4.1;7..10.2~
@@ -221,11 +212,11 @@ e|anf rov kuv qif buv laf ov sir xir caf|an³⁵ ʑo⁵³ kʰu⁵³ tɕʰi³⁵ 
 e|kuv bir ler or tuv saor sev caf|kʰu⁵³ pi²¹ le²¹ o²¹ tʰu⁵³ sau²¹ se⁵³ tsʰa³⁵|||偏坡土好栽苕||48|105|25||||||0.3.0.3;5..5.1;6..4.1;7..3.1~
 e|ngaf kur ef lav laf ziv peiv|ŋa³⁵ kʰu²¹ e³⁵ la⁵³ la³⁵ tsi⁵³ pʰei⁵³|||我去买一条裤带||48|105|25||||||0..0.1;1.3.5.2~
 e|gaif kur lav piv kur jir zongv liaor daf tav tir|kai³⁵ kʰu²¹ la⁵³ pʰi⁵³ kʰu²¹ tɕi²¹ tsoŋ⁵³ liau²¹ ta³⁵ tʰa⁵³ tʰi²¹|||这条裤子裤脚短了不能穿||48|105|25||||||0..0.1;1..2.2;4..4.1;5..5.1;6..6.1;8..10.1;10..8.2~
-e|anf cuv kur jir zov ongr bor lar|an³⁵ tsʰu⁵³ kʰu²¹ tɕi²¹ tso⁵³ oŋ²¹ po²¹ la²¹|||我家住在坡脚下||48|105|25||||||2.3.4.2;6.2.3.1~
+e|anf cuv kur jir zov ongr bor lar|an³⁵ tsʰu⁵³ kʰu²¹ tɕi²¹ tso⁵³ oŋ²¹ po²¹ la²¹|||我家住在坡脚下||48|105|25||||||2.3.4.2;5.2.3.1~
 e|nif kov bav kuf kuv bov qiav reiv|ȵi³⁵ kʰo⁵³ pa⁵³ kʰu³⁵ kʰu⁵³ po⁵³ tɕʰa⁵³ ʑei⁵³|||你勾着头在想什么||48|105|25||||||0..0.1;3.2.1.1~
 e|sav tuv kuf kuv bov lav eif|sa⁵³ tʰu⁵³ kʰu³⁵ kʰu⁵³ po⁵³ la⁵³ ei³⁵|||虾弯着腰走路||48|105|25||||||5..5.1;6..4.1~
 e|geiv zer gav lav hur kur lav hor ler pinr hor har lar|kei⁵³ tse²¹ ka⁵³ la⁵³ xu²¹ kʰu²¹ la⁵³ xo²¹ le²¹ pʰin²¹ xo²¹ xa²¹ la²¹|||他们几个用黄刺骨鱼打牙祭(聚餐)||48|105|25||||||0.2.0.2;2..2.2;7.2.4.1;11..9.1~
-e|anf dev kuv lev ongr bor lar|an³⁵ te⁵³ kʰu⁵³ le⁵³ oŋ²¹ po²¹ la²¹|||我们都住在半坡上||48|106|25||||||0..0.2;2..7.1;3..5.2;5.2.4.1~
+e|anf dev kuv lev ongr bor lar|an³⁵ te⁵³ kʰu⁵³ le⁵³ oŋ²¹ po²¹ la²¹|||我们都住在半坡上||48|106|25||||||0..0.2;2..7.1;3..5.2;4.2.4.1~
 e|nif liv tour tav kuv luv, xiv bav ev sev|ȵi³⁵ li⁵³ tʰou²¹ tʰa⁵³ kʰu⁵³ lu⁵³, ɕi⁵³ pa⁵³ e⁵³ se⁵³|||你莫在地上打滚,会弄脏衣服||48|106|25||||||0..0.1;4.2.5.2;6.2.11.2~
 e|baov buv zir zav haiv jior kuv luv bor gaf cav|pau⁵³ pu⁵³ tsi²¹ tsa⁵³ xai⁵³ tɕo²¹ kʰu⁵³ lu⁵³ po²¹ ka³⁵ tsʰa⁵³|||苞谷饭裹酢辣子好吃||48|106|25||||||2..2.1;6.2.3.1;9..8.1;10..7.1~
 e|nif gaif civ keiv tar lav eiv laov kuv luv|ȵi³⁵ kai³⁵ tsʰi⁵³ kʰei⁵³ tʰa²¹ la⁵³ ei⁵³ lau⁵³ kʰu⁵³ lu⁵³|||请你把这张纸卷一下||48|106|25||||||0..1.1;1..3.1;7..7.2~
@@ -613,7 +604,7 @@ e|lov caov|lo⁵³ tsʰau⁵³|||同义||48|135|25||||||
 e|nif muf lanv lov der bor riv tav, laof ziv mif niev nif lov div zuf lov dev nif bof riv tav ler|ȵi³⁵ mu³⁵ lan⁵³ lo⁵³ te²¹ po²¹ ʑi⁵³ tʰa⁵³, lau³⁵ tsi⁵³ mi³⁵ ȵie⁵³ ȵi³⁵ lo⁵³ ti⁵³ tsu³⁵ lo⁵³ te⁵³ ȵi³⁵ po³⁵ ʑi⁵³ tʰa⁵³ le²¹|||以后你要人的时候别人也不会给你做(事)||48|135|25||||||0..2.1;7..8.1;8.4.0.2;13..4.1;14..3.1;15..6.2;16..9.1;18..14.1;20..15.1~
 e|kor laiv kar lor gar niv lov ef henv|kʰo²¹ lai⁵³ kʰa²¹ lo²¹ ka²¹ ȵi⁵³ lo⁵³ e³⁵ xen⁵³|||壳耐的婆娘肯偷人||48|135|25||||||3.3.3.2;6..7.1;7..6.1~
 e|hav ler nier lor gar niv rev kor kuiv|xa⁵³ le²¹ ȵie²¹ lo²¹ ka²¹ ȵi⁵³ ʑe⁵³ kʰo²¹ kʰui⁵³|||哈烈的婆娘很漂亮||48|135|25||||||3.3.3.2;6.3.5.3~
-e|bef tef lor gar niv bav lur|pe³⁵ tʰe³⁵ lo²¹ ka²¹ ȵi⁵³ pa⁵³ lu²¹|||白特相亲去了||48|136|25||||||2.4.2.2;6..4.2~
+e|bef tef lor gar niv bav lur|pe³⁵ tʰe³⁵ lo²¹ ka²¹ ȵi⁵³ pa⁵³ lu²¹|||白特相亲去了||48|136|25||||||0..0.1;2.4.2.2;6..4.2~
 e|qianr biv runf wuv nier lor gar niv cov lur|tɕʰan²¹ pi⁵³ ʑun³⁵ u⁵³ ȵie²¹ lo²¹ ka²¹ ȵi⁵³ tsʰo⁵³ lu²¹|||全俾把润午的老婆勾引去了||48|136|25||||||0..0.1;5.3.6.2;9..10.2~
 e|nif lor gar niv gof gof dav niev|ȵi³⁵ lo²¹ ka²¹ ȵi⁵³ ko³⁵ ko³⁵ ta⁵³ ȵie⁵³|||你讨了老婆没有||48|136|25||||||0..0.1;1.3.3.2~
 e|anv beiv anv ngaiv bor lor gar niv siv er lur|an⁵³ pei⁵³ an⁵³ ŋai⁵³ po²¹ lo²¹ ka²¹ ȵi⁵³ si⁵³ e²¹ lu²¹|||叔叔给弟弟讲老婆去了||48|136|25||||||1..0.2;3..3.2;5.3.6.2;10..8.2~
@@ -929,7 +920,7 @@ e|ngaf rev niev kar ov daof|ŋa³⁵ ʑe⁵³ ȵie⁵³ kʰa²¹ o⁵³ tau³⁵
 e|aov cair gar mongr niev mongv xief|au⁵³ tsʰai²¹ ka²¹ moŋ²¹ ȵie⁵³ moŋ⁵³ ɕe³⁵|||那儿有两株树||48|165|25||||||0..0.1;1..1.1;2.2.5.1~
 e|ngaf nier lif buv gof nier rir niev|ŋa³⁵ ȵie²¹ li³⁵ pu⁵³ ko³⁵ ȵie²¹ ʑi²¹ ȵie⁵³|||我的谷子比他的多些||48|165|25||||||0..0.1;1..1.1;2.2.2.2;4.2.5.1;6..7.1~
 e|ngaf lir niev|ŋa³⁵ li²¹ ȵie⁵³|||我还要去讲||48|165|25||||||0..0.1;1..4.1~
-e|sef nier bar cuv ongr bor daf|se³⁵ ȵie²¹ pa²¹ tsʰu⁵³ oŋ²¹ po²¹ ta³⁵|||你的父母没有在家||48|165|25||||||1..3.1;2..2.1;3..7.1;6..4.2~
+e|sef nier bar cuv ongr bor daf|se³⁵ ȵie²¹ pa²¹ tsʰu⁵³ oŋ²¹ po²¹ ta³⁵|||你的父母没有在家||48|165|25||||||1..3.1;2..2.1;3..7.1;4.2.6.1;6..4.2~
 e|geiv zer nier bif gof bor caf|kei⁵³ tse²¹ ȵie²¹ pi³⁵ ko³⁵ po²¹ tsʰa³⁵|||他们的后母对他好||48|165|25||||||0.2.0.2;2..3.1;3..4.1;4..6.1;6..7.1~
 e|aiv nief biv mef gar hav jiv jiev lur|ai⁵³ ȵie³⁵ pi⁵³ me³⁵ ka²¹ xa⁵³ tɕi⁵³ tɕe⁵³ lu²¹|||那只鸟飞到天上去了||48|165|25||||||1.2.2.1;3..5.1;4..6.1;6.2.3.1;8..7.2~
 e|ngaf rov kuv wuv sov nief biv der gof danr jif liaov|ŋa³⁵ ʑo⁵³ kʰu⁵³ u⁵³ so⁵³ ȵie³⁵ pi⁵³ te²¹ ko³⁵ tan²¹ tɕi³⁵ liau⁵³|||我地里的小米被雀儿们吃光了||48|165|25||||||0..0.1;1..1.1;2..2.1~
@@ -1022,9 +1013,9 @@ e|aiv ov ov taf par af liv lav|ai⁵³ o⁵³ o⁵³ tʰa³⁵ pʰa²¹ a³⁵ l
 e|nif gov baiv or tongr or tuv cuv bor|ȵi³⁵ ko⁵³ pai⁵³ o²¹ tʰoŋ²¹ o²¹ tʰu⁵³ tsʰu⁵³ po²¹|||你把孩子放在摇窝里||48|173|25||||||0..0.1;2..2.2;3.2.6.2;5.2.8.1~
 e|gar kor or tuv baof qir laov xief|ka²¹ kʰo²¹ o²¹ tʰu⁵³ pau³⁵ tɕʰi²¹ lau⁵³ ɕe³⁵|||树林里面有一只野鸡||48|173|25||||||2..3.1;3..2.1;4.2.7.2;6..5.2~
 e|aiv ov laf ziv ov xiev lar hur|ai⁵³ o⁵³ la³⁵ tsi⁵³ o⁵³ ɕe⁵³ la²¹ xu²¹|||那条蛇在爬行||48|173|25||||||4..2.1;5..4.2;6..3.1~
-e|sef keif ongr bor lar|se³⁵ kʰei³⁵ oŋ²¹ po²¹ la²¹|||你们住在什么地方?||48|174|25||||||0..0.2;1..4.4;3.2.3.1~
+e|sef keif ongr bor lar|se³⁵ kʰei³⁵ oŋ²¹ po²¹ la²¹|||你们住在什么地方?||48|174|25||||||0..0.2;1..4.4;2.2.3.1~
 e|nif aof cair ongr bor, ngaf nif bor ar cev duif|ȵi³⁵ au³⁵ tsʰai²¹ oŋ²¹ po²¹, ŋa³⁵ ȵi³⁵ po²¹ a²¹ tsʰe⁵³ tui³⁵|||你坐在这儿,我给你去倒茶||48|174|25||||||0..0.1;3..1.1;5..6.1;6..8.1~
-e|gaif paof zuv ongr caf xiv taif|kai³⁵ pʰau³⁵ tsu⁵³ oŋ²¹ tsʰa³⁵ ɕi⁵³ tʰai³⁵|||这爆竹肯响得不得了||48|174|25||||||0..0.1;1.2.1.2~
+e|gaif paof zuv ongr caf xiv taif|kai³⁵ pʰau³⁵ tsu⁵³ oŋ²¹ tsʰa³⁵ ɕi⁵³ tʰai³⁵|||这爆竹肯响得不得了||48|174|25||||||0..0.1;1.2.1.2;3.2.4.1~
 e|ngaf gof dav ongr liaov|ŋa³⁵ ko³⁵ ta⁵³ oŋ²¹ liau⁵³|||我和她结婚(一般指再婚者,仪式从简)了||48|174|25||||||0..0.1;3..3.2~
 e|sef bov lir ongf mor hef bar liaov|se³⁵ po⁵³ li²¹ oŋ³⁵ mo²¹ xe³⁵ pa²¹ liau⁵³|||你家的小孩长那么大了||48|174|25||||||1.2.3.2;3..5.1;5..6.2;6..8.1~
 e|laiv cer ongf liaov|lai⁵³ tsʰe²¹ oŋ³⁵ liau⁵³|||今天涨水了||48|174|25||||||0..0.2;1..3.1;2..2.1~
@@ -1065,7 +1056,7 @@ e|ngaf paf lav cav peiv|ŋa³⁵ pʰa³⁵ la⁵³ tsʰa⁵³ pʰei⁵³|||我�
 e|anf cuv pav bir laov enr zouf|an³⁵ tsʰu⁵³ pʰa⁵³ pi²¹ lau⁵³ en²¹ tsou³⁵|||我家来了个汉族小伙子||48|177|25||||||2..5.1;3..7.1~
 e|geiv zer cuv par buv kav laov xief|kei⁵³ tse²¹ tsʰu⁵³ pʰa²¹ pu⁵³ kʰa⁵³ lau⁵³ ɕe³⁵|||他家有一位老头子||48|177|25||||||3.3.5.3~
 e|ngaf bif ziv kar, gof pax kar|ŋa³⁵ pi³⁵ tsi⁵³ kʰa²¹, ko³⁵ pʰa⁵⁵ kʰa²¹|||我是土家族,他是汉族||48|177|25||||||0..0.1;1.3.2.3;4..6.1;5..8.1;6..9.1~
-e|gof pav lav hur ongr bor lar|ko³⁵ pʰa⁵³ la⁵³ xu²¹ oŋ²¹ po²¹ la²¹|||他住在小巷子内||48|177|25||||||0..0.1;1.3.3.3;5.2.2.1~
+e|gof pav lav hur ongr bor lar|ko³⁵ pʰa⁵³ la⁵³ xu²¹ oŋ²¹ po²¹ la²¹|||他住在小巷子内||48|177|25||||||0..0.1;1.3.3.3;4.2.2.1~
 e|ngaf puv keiv lav mir pav lav hur laf bov lar|ŋa³⁵ pʰu⁵³ kʰei⁵³ la⁵³ mi²¹ pʰa⁵³ la⁵³ xu²¹ la³⁵ po⁵³ la²¹|||我把锄头放在门角里||48|177|25||||||0..0.1;1.2.2.2;3.2.6.1~
 e|paf liv paf nir dev dav har yev liaov ger cir caf|pʰa³⁵ li⁵³ pʰa³⁵ ȵi²¹ te⁵³ ta⁵³ xa²¹ ie⁵³ liau⁵³ ke²¹ tsʰi²¹ tsʰa³⁵|||老婆婆们在一起很好玩||48|177|25||||||2.2.0.3;5.2.5.2;9.3.8.2~
 e|mar max muf lanv paf nir zif liaov|ma²¹ ma⁵⁵ mu³⁵ lan⁵³ pʰa³⁵ ȵi²¹ tsi³⁵ liau⁵³|||姑姑现在成老婆婆了||48|177|25||||||0.2.0.2;2.2.2.2;4.2.5.3;6..4.1~
@@ -1202,7 +1193,7 @@ e|longr baif ngaf sir tev ker or tuv qiev lev saiv|loŋ²¹ pai³⁵ ŋa³⁵ si
 e|nif nier kev tiv bar or tuv qiev minr tanr cuv bor xif|ȵi³⁵ ȵie²¹ kʰe⁵³ tʰi⁵³ pa²¹ o²¹ tʰu⁵³ tɕʰe⁵³ min²¹ tʰan²¹ tsʰu⁵³ po²¹ ɕi³⁵|||你的晒背里装的什么东西?||48|187|25||||||0..0.1;1..1.1;5.2.4.1;7.3.7.4;10..5.1~
 e|laiv qiev niev, laiv qiv gav|lai⁵³ tɕʰe⁵³ ȵie⁵³, lai⁵³ tɕʰi⁵³ ka⁵³|||今天是什么日子?今天是过年节||48|187|25||||||0..0.2;1..3.2;2..5.2;3..8.2~
 e|av zor qier paf riv div xir|a⁵³ tso²¹ tɕʰe²¹ pʰa³⁵ ʑi⁵³ ti⁵³ ɕi²¹|||姐夫会耕土耙田||48|187|25||||||0.2.0.2;2..3.1;3..5.1~
-e|anf qiev sav ongr bor lar|an³⁵ tɕʰe⁵³ sa⁵³ oŋ²¹ po²¹ la²¹|||我们住在坡上||48|188|25||||||0..0.2;1.2.4.2;4.2.3.1~
+e|anf qiev sav ongr bor lar|an³⁵ tɕʰe⁵³ sa⁵³ oŋ²¹ po²¹ la²¹|||我们住在坡上||48|188|25||||||0..0.2;1.2.4.2;3.2.3.1~
 e|ngaf qiev sav sov, buv eif zir ev|ŋa³⁵ tɕʰe⁵³ sa⁵³ so⁵³, pu⁵³ ei³⁵ tsi²¹ e⁵³|||我是坡上人,不会划船||48|188|25||||||0..0.1;1.3.2.3~
 e|ngaf qief sir gav buv peiv|ŋa³⁵ tɕʰe³⁵ si²¹ ka⁵³ pu⁵³ pʰei⁵³|||我去买几个柑桔||48|188|25||||||0..0.1;3..3.2~
 e|gof kar qief tav ov lar|ko³⁵ kʰa²¹ tɕʰe³⁵ tʰa⁵³ o⁵³ la²¹|||他在背柴片子||48|188|25||||||0..0.1;1..3.1;2.2.4.2~
@@ -1418,7 +1409,7 @@ e|dev dev nier zov siv ker tav saf gar gar mongr gav ziv sev dor|te⁵³ te⁵³
 e|laov gav dev saf gar tongv hor ler gar cev|lau⁵³ ka⁵³ te⁵³ sa³⁵ ka²¹ tʰoŋ⁵³ xo²¹ le²¹ ka²¹ tsʰe⁵³|||老人家用杉原木做棺材||48|205|25||||||0..0.1;1..1.1;2..2.1;6.2.3.1~
 e|gaif hav cev mov mor saf geiv bov lar niev, nif gaf div xir|kai³⁵ xa⁵³ tsʰe⁵³ mo⁵³ mo²¹ sa³⁵ kei⁵³ po⁵³ la²¹ ȵie⁵³, ȵi³⁵ ka³⁵ ti⁵³ ɕi²¹|||这菜刚刚才热的,你完全可以吃||48|205|25||||||0..0.1;1.2.1.1;3.2.2.2;5.2.5.2;10..8.1;11..13.1;12.2.11.2~
 e|zir mov mor tongv bor xiv, saf geiv dongx dongr|tsi²¹ mo⁵³ mo²¹ tʰoŋ⁵³ po²¹ ɕi⁵³, sa³⁵ kei⁵³ toŋ⁵⁵ toŋ²¹|||饭刚刚蒸熟了,热乎乎的||48|205|25||||||0..0.1;1.2.1.2;3..3.1;6.4.7.4~
-e|gaif gav niev ref suv mief sav hur|kai³⁵ ka⁵³ ȵie⁵³ ʑe³⁵ su⁵³ mie³⁵ sa⁵³ xu²¹|||这几天吹风天气快要冷了||48|205|25||||||0..0.1;3.2.4.1;6..9.1;7..8.1~
+e|gaif gav niev ref suv mief sav hur|kai³⁵ ka⁵³ ȵie⁵³ ʑe³⁵ su⁵³ mie³⁵ sa⁵³ xu²¹|||这几天吹风天气快要冷了||48|205|25||||||0..0.1;3.2.4.1;5..3.1;6..9.1;7..8.1~
 e|sar jiv zor luv, jif pov guf|sa²¹ tɕi⁵³ tso²¹ lu⁵³, tɕi³⁵ pʰo⁵³ ku³⁵|||快要麻黑了,收工||48|205|25||||||0.3.2.2~
 e|ar bav saf kov xif lev miv pav riv|a²¹ pa⁵³ sa³⁵ kʰo⁵³ ɕi³⁵ le⁵³ mi⁵³ pʰa⁵³ ʑi⁵³|||父亲拆篱笆做火把||48|206|25||||||0.2.0.2;2.2.3.2;4..2.1;6..6.1;7..7.1;8..5.1~
 e|cov ziv geiv sav lanv gar mongr gaf caf car tongv lav tongv xief|tsʰo⁵³ tsi⁵³ kei⁵³ sa⁵³ lan⁵³ ka²¹ moŋ²¹ ka³⁵ tsʰa³⁵ tsʰa²¹ tʰoŋ⁵³ la⁵³ tʰoŋ⁵³ ɕe³⁵|||屋前面榉木树上有一窝喜鹊窝||48|206|25||||||5.2.5.1;8.3.10.3;11..8.1;12..9.1~
@@ -1648,8 +1639,8 @@ e|nif ngaf par qiev env gev bor eif, ngaf sov xiv tour der buv bur dor tar tiv|�
 e|gaif rof anf niev souf|kai³⁵ ʑo³⁵ an³⁵ ȵie⁵³ sou³⁵|||这头羊子是我家的||48|225|25||||||0..0.1;1..2.1~
 e|aif por pav cir gongv gev liaor, nif gov laov songx lianv dir|ai³⁵ pʰo²¹ pʰa⁵³ tsʰi²¹ koŋ⁵³ ke⁵³ liau²¹, ȵi³⁵ ko⁵³ lau⁵³ soŋ⁵⁵ lian⁵³ ti²¹|||那个老人摔倒了,你把他扶一下||48|225|25||||||0..0.1;7..8.1;8..10.1;11..12.1;12..13.1~
 e|sef gov aiv kar tongv songx bov zux zuv bor|se³⁵ ko⁵³ ai⁵³ kʰa²¹ tʰoŋ⁵³ soŋ⁵⁵ po⁵³ tsu⁵⁵ tsu⁵³ po²¹|||你们把柱头倒过来立着||48|225|25||||||0..0.2;3.2.3.2;5..5.3~
-e|rer dongr gav ar bar hor ler songr bor dor|ʑe²¹ toŋ²¹ ka⁵³ a²¹ pa²¹ xo²¹ le²¹ soŋ²¹ po²¹ to²¹|||老鼠洞要用石头塞着||48|226|25||||||0..0.2;3..5.1;4..6.1;5.2.4.1;7..7.1~
-e|bef tev gar lor gar niv yaof ziv songr|pe³⁵ tʰe⁵³ ka²¹ lo²¹ ka²¹ ȵi⁵³ iau³⁵ tsi⁵³ soŋ²¹|||白特的老婆样子丑||48|226|25||||||3.3.3.2~
+e|rer dongr gav ar bar hor ler songr bor dor|ʑe²¹ toŋ²¹ ka⁵³ a²¹ pa²¹ xo²¹ le²¹ soŋ²¹ po²¹ to²¹|||老鼠洞要用石头塞着||48|226|25||||||0..0.2;3..5.1;4..6.1;5.2.4.1;7.2.7.1~
+e|bef tev gar lor gar niv yaof ziv songr|pe³⁵ tʰe⁵³ ka²¹ lo²¹ ka²¹ ȵi⁵³ iau³⁵ tsi⁵³ soŋ²¹|||白特的老婆样子丑||48|226|25||||||0..0.1;3.3.3.2~
 e|gaif cer pongr or tuv songf xief|kai³⁵ tsʰe²¹ pʰoŋ²¹ o²¹ tʰu⁵³ soŋ³⁵ ɕe³⁵|||这水潭里有鱼||48|226|25||||||0..0.1;1..1.1;2..2.1;3.2.3.1;5..5.1~
 e|anf cof sef tav songf gav laov xief|an³⁵ tsʰo³⁵ se³⁵ tʰa⁵³ soŋ³⁵ ka⁵³ lau⁵³ ɕe³⁵|||我家屋旁边有一架碓||48|226|25||||||2.2.3.2~
 e|yef huanv gaf liaov ngaf songf gav buf|ie³⁵ xuan⁵³ ka³⁵ liau⁵³ ŋa³⁵ soŋ³⁵ ka⁵³ pu³⁵|||吃晚饭后我春碓||48|226|25||||||2..0.1;4..4.1;5.3.5.2~
@@ -1658,7 +1649,7 @@ e|ar bax huif kaiv songv kov douf|a²¹ pa⁵⁵ xui³⁵ kʰai⁵³ soŋ⁵³ k
 e|anf songf jiv or tuv songf longv bor lar|an³⁵ soŋ³⁵ tɕi⁵³ o²¹ tʰu⁵³ soŋ³⁵ loŋ⁵³ po²¹ la²¹|||我们在渔塘里养着鱼||48|226|25||||||0..0.2;1.2.4.1;3.2.5.1;5..8.1;6..6.1~
 e|anf nier songf mur zongv guer nier|an³⁵ ȵie²¹ soŋ³⁵ mu²¹ tsoŋ⁵³ kue²¹ ȵie²¹|||在中国||48|226|25||||||4.2.1.2~
 e|ngaf songr per laov niv ser siv tiv kuv laov songr|ŋa³⁵ soŋ²¹ pʰe²¹ lau⁵³ ȵi⁵³ se²¹ si⁵³ tʰi⁵³ kʰu⁵³ lau⁵³ soŋ²¹|||我去找个塞子把油罐塞好||48|226|25||||||0..0.1;1..4.1;2..5.1;4..2.1;10..9.1~
-e|nif songr zir hor xief gaif dongr gav songr bor|ȵi³⁵ soŋ²¹ tsi²¹ xo²¹ ɕe³⁵ kai³⁵ toŋ²¹ ka⁵³ soŋ²¹ po²¹|||你拿塞的东西来,把这眼子塞着||48|226|25||||||0..0.1;1..2.1;3..1.1;5..9.1;8..12.1~
+e|nif songr zir hor xief gaif dongr gav songr bor|ȵi³⁵ soŋ²¹ tsi²¹ xo²¹ ɕe³⁵ kai³⁵ toŋ²¹ ka⁵³ soŋ²¹ po²¹|||你拿塞的东西来,把这眼子塞着||48|226|25||||||0..0.1;1..2.1;3..1.1;5..9.1;8.2.12.1~
 e|baiv der hur par or tuv songf zof lur|pai⁵³ te²¹ xu²¹ pʰa²¹ o²¹ tʰu⁵³ soŋ³⁵ tso³⁵ lu²¹|||孩子们到河里捕鱼去了||48|226|25||||||0..0.2;1..2.1;2.2.4.1;6..7.1;7..6.1;8..8.2~
 e|songf zof mav mur lanv jief riv lar huv|soŋ³⁵ tso³⁵ ma⁵³ mu²¹ lan⁵³ tɕe³⁵ ʑi⁵³ la²¹ xu⁵³|||渔民们现在都做阳春了||48|227|25||||||0.3.0.2;5..7.2;6..6.1;7..4.1~
 e|mef sur liaov, zuf div dor huv|me³⁵ su²¹ liau⁵³, tsu³⁵ ti⁵³ to²¹ xu⁵³|||天亮了快起床||48|227|25||||||0..0.1;1..1.1;3..4.2~
@@ -2044,7 +2035,7 @@ e|rof sir zef av caf|ʑo³⁵ si²¹ tse³⁵ a⁵³ tsʰa³⁵|||羊肉好下�
 e|ngaf gaif gav niev qiav hav cev der zef av caf|ŋa³⁵ kai³⁵ ka⁵³ ȵie⁵³ tɕʰa⁵³ xa⁵³ tsʰe⁵³ te²¹ tse³⁵ a⁵³ tsʰa³⁵|||我这几天吃什么菜都食欲好||48|259|25||||||0..0.1;1..1.1;5.2.7.1;8.3.9.3~
 e|sef cuv sov lav hur zir gaf zef bif biv|se³⁵ tsʰu⁵³ so⁵³ la⁵³ xu²¹ tsi²¹ ka³⁵ tse³⁵ pi³⁵ pi⁵³|||你家只有三个人吃饭家口很轻||48|259|25||||||2..4.1;4..5.1;5..8.1;6..7.1~
 e|gof qif qiv sar taif guaif dor zef bov hov|ko³⁵ tɕʰi³⁵ tɕʰi⁵³ sa²¹ tʰai³⁵ kuai³⁵ to²¹ tse³⁵ po⁵³ xo⁵³|||他没有其他的事只顾自己嘴巴||48|259|25||||||0..0.1;3..6.1;4..1.2;5.2.9.2;7..11.2~
-e|laiv mef zer buv cer|lai⁵³ me³⁵ tse²¹ pu⁵³ tsʰe²¹|||今天没有下雨||48|259|25||||||0..0.2;2.3.2.3~
+e|laiv mef zer buv cer|lai⁵³ me³⁵ tse²¹ pu⁵³ tsʰe²¹|||今天没有下雨||48|259|25||||||0..0.2;1..5.1;2.3.2.3~
 e|ngaf gaif lif kev tongv riv mor zer buv cer|ŋa³⁵ kai³⁵ li³⁵ kʰe⁵³ tʰoŋ⁵³ ʑi⁵³ mo²¹ tse²¹ pu⁵³ tsʰe²¹|||我把这犁头未做像||48|259|25||||||0..0.1;1..2.1;5..6.1;7.3.7.1~
 e|sef dav gov ngaf av sor bor der zef cir zef lav taif|se³⁵ ta⁵³ ko⁵³ ŋa³⁵ a⁵³ so²¹ po²¹ te²¹ tse³⁵ tsʰi²¹ tse³⁵ la⁵³ tʰai³⁵|||你们吵架我给谁都没有什么可告诉的||48|260|25||||||0..0.2;1..3.1;2..2.1;3..4.1;4.2.6.1;10..13.2;11..10.2;12..8.2~
 e|nif zef dav liaov, civ civ hanf dav zer af bov|ȵi³⁵ tse³⁵ ta⁵³ liau⁵³, tsʰi⁵³ tsʰi⁵³ xan³⁵ ta⁵³ tse²¹ a³⁵ po⁵³|||你蠢极了,把字像这样写着||48|260|25||||||0..0.1;1.3.1.3;6..8.2;9..10.1~
@@ -2262,7 +2253,7 @@ e|nif eif tav jiuf hanf sur|ȵi³⁵ ei³⁵ tʰa⁵³ tɕou³⁵ xan³⁵ su²�
 e|ngaf nir bor gair qiv mer niev qiv laf zav pir|ŋa³⁵ ȵi²¹ po²¹ kai²¹ tɕʰi⁵³ me²¹ ȵie⁵³ tɕʰi⁵³ la³⁵ tsa⁵³ pʰi²¹|||我把这荞粑给你掰一半||49|5|25||||||0..0.1;1..6.1;4.2.3.1~
 e|xiev qir yiv siv|ɕe⁵³ tɕʰi²¹ i⁵³ si⁵³|||白费力气||49|5|25||||||2..0.1;3..1.1~
 e|sar sar ger civ lir|sa²¹ sa²¹ ke²¹ tsʰi⁵³ li²¹|||讲白话||49|5|25||||||1.3.1.2;4..0.1~
-e|pev cer lav suv hur|pʰe⁵³ tsʰe²¹ la⁵³ su⁵³ xu²¹|||喝一碗白开水||49|5|25||||||0..3.2;1..5.1;2..1.1;3..2.1;4..0.1~
+e|pev cer lav suv hur|pʰe⁵³ tsʰe²¹ la⁵³ su⁵³ xu²¹|||喝一碗白开水||49|5|25||||||0..4.1;1..5.1;2..1.1;3..2.1;4..0.1~
 e|gof qiav der hav rir|ko³⁵ tɕʰa⁵³ te²¹ xa⁵³ ʑi²¹|||他是百事通||49|6|25||||||0..0.1;1.4.2.3~
 e|nif gov civ puv aov cair pov bor|ȵi³⁵ ko⁵³ tsʰi⁵³ pʰu⁵³ au⁵³ tsʰai²¹ pʰo⁵³ po²¹|||你把书摆在那儿||49|6|25||||||0..0.1;4..5.1;5..6.1~
 e|nif qier biv cov kev gar pov bov|ȵi³⁵ tɕʰe²¹ pi⁵³ tsʰo⁵³ kʰe⁵³ ka²¹ pʰo⁵³ po⁵³|||你把碗摆在凳子上||49|6|25||||||0..0.1~
@@ -2299,7 +2290,7 @@ e|gaif civ keiv tar sar saif gaif sar saif gaiv|kai³⁵ tsʰi⁵³ kʰei⁵³ t
 e|yer binv zir per gaf|ie²¹ pin⁵³ tsi²¹ pʰe²¹ ka³⁵|||月饼薄脆||49|9|25||||||0.2.0.2;2.3.2.2~
 e|ziv liaof caif mor suv suv dor|tsi⁵³ liau³⁵ tsʰai³⁵ mo²¹ su⁵³ su⁵³ to²¹|||资料好好保存||49|9|25||||||2..2.1;3..3.1;4.2.4.2~
 e|lov youv ziv gev kuv zav gaiv lanr xief|lo⁵³ iou⁵³ tsi⁵³ ke⁵³ kʰu⁵³ tsa⁵³ kai⁵³ lan²¹ ɕe³⁵|||寨子前面有很多山堡||49|9|25||||||0..1.1;1..0.1;4.2.7.1;6..5.2~
-e|anf cuv kuv zav bif gar ongr bor lar|an³⁵ tsʰu⁵³ kʰu⁵³ tsa⁵³ pi³⁵ ka²¹ oŋ²¹ po²¹ la²¹|||我家住在小堡上||49|9|25||||||2.3.5.1;7.2.3.1~
+e|anf cuv kuv zav bif gar ongr bor lar|an³⁵ tsʰu⁵³ kʰu⁵³ tsa⁵³ pi³⁵ ka²¹ oŋ²¹ po²¹ la²¹|||我家住在小堡上||49|9|25||||||2.3.5.1;6.2.3.1~
 e|zir gaf mor mer jiev liaov sar riv tav|tsi²¹ ka³⁵ mo²¹ me²¹ tɕe⁵³ liau⁵³ sa²¹ ʑi⁵³ tʰa⁵³|||饭吃饱了没做事||49|9|25||||||0..0.1;1..1.1;6..6.1;7..5.1~
 e|aiv biuf manr per gur zuv zur|ai⁵³ piu³⁵ man²¹ pʰe²¹ ku²¹ tsu⁵³ tsu²¹|||那位姑娘胸脯长得很饱满||49|9|25||||||1..2.2;4.3.9.2~
 e|anv ngaiv ar bav bor sar zef lur|an⁵³ ŋai⁵³ a²¹ pa⁵³ po²¹ sa²¹ tse³⁵ lu²¹|||弟弟给父亲报信去了||49|9|25||||||1..0.2;2.2.3.2;7..7.2~
@@ -2372,7 +2363,7 @@ e|ngaf cov nier lov dav har dav yir taov laf xiev liaox|ŋa³⁵ tsʰo⁵³ ȵie
 e|lov dev nier yer div tav dor|lo⁵³ te⁵³ ȵie²¹ ie²¹ ti⁵³ tʰa⁵³ to²¹|||别人的东西不能要||49|16|25||||||0..1.1;3..3.2;4..7.1~
 e|gaif cer nif tav div div|kai³⁵ tsʰe²¹ ȵi³⁵ tʰa⁵³ ti⁵³ ti⁵³|||这桶水你别提||49|16|25||||||0..0.1;1..2.1;2..3.1;3.3.4.2~
 e|tav lir guf ngaf mev rar|tʰa⁵³ li²¹ ku³⁵ ŋa³⁵ me⁵³ ʑa²¹|||别提了我气愤||49|16|25||||||0.3.0.2;3..3.1~
-e|ngaf nier mer cir kev lif av mor biav liaor|ŋa³⁵ ȵie²¹ me²¹ tsʰi²¹ kʰe⁵³ li³⁵ a⁵³ mo²¹ pia⁵³ liau²¹|||我的肚子饿瘪了||49|16|25||||||0..0.1;1..1.1;2..2.2;5.2.4.1~
+e|ngaf nier mer cir kev lif av mor biav liaor|ŋa³⁵ ȵie²¹ me²¹ tsʰi²¹ kʰe⁵³ li³⁵ a⁵³ mo²¹ pia⁵³ liau²¹|||我的肚子饿瘪了||49|16|25||||||0..0.1;1..1.1;2..2.1;3..3.1;5.2.4.1~
 e|nif ngaf bor kuf luv lur ler ngaf ruv gar|ȵi³⁵ ŋa³⁵ po²¹ kʰu³⁵ lu⁵³ lu²¹ le²¹ ŋa³⁵ ʑu⁵³ ka²¹|||你给我送钱我有些别扭||49|16|25||||||0..0.1;1..2.1;2..1.1;3.3.4.1;7..5.1;8.2.8.2~
 e|geiv zer rongf niav hur dav jianf lav|kei⁵³ tse²¹ ʑoŋ³⁵ ȵia⁵³ xu²¹ ta⁵³ tɕan³⁵ la⁵³|||他两口子闹矛盾||49|16|25||||||2.3.1.3;5..5.2;6..4.1~
 e|manr lif taof hur|man²¹ li³⁵ tʰau³⁵ xu²¹|||华南虎濒临灭绝||49|17|25||||||2..5.2;3..3.2~
@@ -2596,7 +2587,7 @@ e|sov tir dav civ|so⁵³ tʰi²¹ ta⁵³ tsʰi⁵³|||身体接触||49|35|25||
 e|jir qief|tɕi²¹ tɕʰe³⁵|||踢脚||49|35|25||||||
 e|jir zaf|tɕi²¹ tsa³⁵|||踹脚||49|35|25||||||0..1.1~
 e|gof daf xiv rev kor kuiv|ko³⁵ ta³⁵ ɕi⁵³ ʑe⁵³ kʰo²¹ kʰui⁵³|||她穿得漂亮||49|36|25||||||1..1.1;3..3.2~
-e|mer cir kev dongr gav tongr|me²¹ tsʰi²¹ kʰe⁵³ toŋ²¹ ka⁵³ tʰoŋ²¹|||肚子穿孔||49|36|25||||||0..0.2;3.3.2.2~
+e|mer cir kev dongr gav tongr|me²¹ tsʰi²¹ kʰe⁵³ toŋ²¹ ka⁵³ tʰoŋ²¹|||肚子穿孔||49|36|25||||||0..0.1;1..1.1;3.3.2.2~
 e|gof bor sar av dav|ko³⁵ po²¹ sa²¹ a⁵³ ta⁵³|||传话给他||49|36|25||||||0..3.1;2.3.0.2~
 e|bar gur bav hev xier|pa²¹ ku²¹ pa⁵³ xe⁵³ ɕe²¹|||上坡喘气||49|36|25||||||0..1.1;1..0.1;2.2.2.2~
 e|gof lov dev kar cuv eif henv|ko³⁵ lo⁵³ te⁵³ kʰa²¹ tsʰu⁵³ ei³⁵ xen⁵³|||他爱串门||49|36|25||||||0..0.1~
@@ -3052,7 +3043,7 @@ e|daf bier nier lav tar hongf liaov|ta³⁵ pie²¹ ȵie²¹ la⁵³ tʰa²¹ xo
 e|ongv gov zur hor ler baiv caif mor dur bor|oŋ⁵³ ko⁵³ tsu²¹ xo²¹ le²¹ pai⁵³ tsʰai³⁵ mo²¹ tu²¹ po²¹|||用盖裙把小孩盖好||49|71|25||||||3.2.0.1;5..4.2;6.2.7.1;8.2.6.1~
 e|kar zof par qiev taf kuv dur zav laov riv|kʰa²¹ tso³⁵ pʰa²¹ tɕʰe⁵³ tʰa³⁵ kʰu⁵³ tu²¹ tsa⁵³ lau⁵³ ʑi⁵³|||要木匠做个锅盖子||49|71|25||||||0.2.1.2;4.2.5.1;9..3.1~
 e|zuv guer nier ev er hur jir lev|tsu⁵³ kue²¹ ȵie²¹ e⁵³ e²¹ xu²¹ tɕi²¹ le⁵³|||为祖国万岁而干杯||49|71|25||||||0.2.1.2;5.3.6.2~
-e|mer cir kev biav|me²¹ tsʰi²¹ kʰe⁵³ pia⁵³|||肚子干瘪||49|71|25||||||0..0.2;3..2.2~
+e|mer cir kev biav|me²¹ tsʰi²¹ kʰe⁵³ pia⁵³|||肚子干瘪||49|71|25||||||0..0.1;1..1.1;3..2.2~
 e|gof tiv taf mor biav biav liaor|ko³⁵ tʰi⁵³ tʰa³⁵ mo²¹ pia⁵³ pia⁵³ liau²¹|||豆角晒得干瘪瘪的||49|71|25||||||4..4.2;5..6.1~
 e|cov or tuv sof liv xiv taif|tsʰo⁵³ o²¹ tʰu⁵³ so³⁵ li⁵³ ɕi⁵³ tʰai³⁵|||屋里真干净||49|71|25||||||3.2.3.2~
 e|songv jiv or tuv cer taof|soŋ⁵³ tɕi⁵³ o²¹ tʰu⁵³ tsʰe²¹ tʰau³⁵|||渔塘里干枯了||49|71|25||||||2.2.2.1;4..3.1;5..4.1~
@@ -3153,7 +3144,7 @@ e|lef xiv baov zanv|le³⁵ ɕi⁵³ pau⁵³ tsan⁵³|||保障供给||49|77|25
 e|nier bar ongv dor|ȵie²¹ pa²¹ oŋ⁵³ to²¹|||供养父母||49|77|25||||||0..3.1;1..2.1;2..0.2~
 e|laov gav der gongv jinf dov|lau⁵³ ka⁵³ te²¹ koŋ⁵³ tɕen³⁵ to⁵³|||恭敬老人||49|77|25||||||3..0.1;4..1.1~
 e|daf siv niev|ta³⁵ si⁵³ ȵie⁵³|||公家的||49|77|25||||||
-e|huf, niv niev cov or tuv ongr bor lar|xu³⁵, ȵi⁵³ ȵie⁵³ tsʰo⁵³ o²¹ tʰu⁵³ oŋ²¹ po²¹ la²¹|||住在公房里||49|77|25||||||0.4.2.2;4.2.4.1~
+e|huf, niv niev cov or tuv ongr bor lar|xu³⁵, ȵi⁵³ ȵie⁵³ tsʰo⁵³ o²¹ tʰu⁵³ oŋ²¹ po²¹ la²¹|||住在公房里||49|77|25||||||0.4.2.2;4.2.4.1;6.2.1.1~
 e|qiav daf siv niev sar xief|tɕʰa⁵³ ta³⁵ si⁵³ ȵie⁵³ sa²¹ ɕe³⁵|||有何公干？||49|77|25||||||1.4.2.2~
 e|gof xiev qiv saov guv zir dav zer civ|ko³⁵ ɕe⁵³ tɕʰi⁵³ sau⁵³ ku⁵³ tsi²¹ ta⁵³ tse²¹ tsʰi⁵³|||他力气像公牛一样大||49|77|25||||||0..0.1;3.3.4.2;6.2.6.2;8..8.1~
 e|dex dex ax max ongv|te⁵⁵ te⁵⁵ a⁵⁵ ma⁵⁵ oŋ⁵³|||赡养公婆||49|77|25||||||0.4.2.2~
@@ -3176,7 +3167,7 @@ e|caif mor laov def lev ziv ziv af|tsʰai³⁵ mo²¹ lau⁵³ te³⁵ le⁵³ t
 e|pif tav eiv tav tef lev ziv bor lef|pʰi³⁵ tʰa⁵³ ei⁵³ tʰa⁵³ tʰe³⁵ le⁵³ tsi⁵³ po²¹ le³⁵|||摘构皮叶喂猪||49|79|25||||||0.4.1.3;6..5.1~
 e|zir xiaof|tsi²¹ ɕau³⁵|||饭够了||49|79|25||||||0..0.1~
 e|yer puv|ie²¹ pʰu⁵³|||购买粮食||49|79|25||||||0..2.2;1..1.1~
-e|puv lur hor tongr|pʰu⁵³ lu²¹ xo²¹ tʰoŋ²¹|||购销合同||49|79|25||||||0..0.1;1..1.1~
+e|puv lur hor tongr|pʰu⁵³ lu²¹ xo²¹ tʰoŋ²¹|||购销合同||49|79|25||||||0..0.1;1..1.1;2..2.1;3..3.1~
 e|geiv zer niav hur kar keiv liv liv sar lir|kei⁵³ tse²¹ ȵia⁵³ xu²¹ kʰa²¹ kʰei⁵³ li⁵³ li⁵³ sa²¹ li²¹|||他俩咕哝||49|79|25||||||
 e|puf tur guv gur mor huv liaov|pʰu³⁵ tʰu²¹ ku⁵³ ku²¹ mo²¹ xu⁵³ liau⁵³|||斑鸡咕咕叫了||49|79|25||||||2.2.2.2~
 e|qiv taif xinf guv|tɕʰi⁵³ tʰai³⁵ ɕen³⁵ ku⁵³|||没秤估堆||49|79|25||||||2..3.1;3..2.1~
@@ -3268,7 +3259,7 @@ e|gof ziv zuf|ko³⁵ tsi⁵³ tsu³⁵|||他属亥||49|87|25||||||0..0.1~
 e|gor nier baiv lov nief jiv liaov longv bor xiv|ko²¹ ȵie²¹ pai⁵³ lo⁵³ ȵie³⁵ tɕi⁵³ liau⁵³ loŋ⁵³ po²¹ ɕi⁵³|||她的孩子是亥时生的||49|87|25||||||2..2.2;3.4.5.2;7..7.1~
 e|nief kev rev har|ȵie³⁵ kʰe⁵³ ʑe⁵³ xa²¹|||打鼾||49|87|25||||||3..0.1~
 e|nier biev ler nier biev bov lar|ȵie²¹ pie⁵³ le²¹ ȵie²¹ pie⁵³ po⁵³ la²¹|||正在酣睡||49|87|25||||||
-e|nif ruv ar sar jir ongr bor lar|ȵi³⁵ ʑu⁵³ a²¹ sa²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||寒鸡住在岩坎下||49|87|25||||||2.2.4.2;6.2.3.1~
+e|nif ruv ar sar jir ongr bor lar|ȵi³⁵ ʑu⁵³ a²¹ sa²¹ tɕi²¹ oŋ²¹ po²¹ la²¹|||寒鸡住在岩坎下||49|87|25||||||2.2.4.2;5.2.3.1~
 e|longr bair sav xir taif|loŋ²¹ pai²¹ sa⁵³ ɕi²¹ tʰai³⁵|||今年寒冷||49|87|25||||||0..1.1;1..0.1;2.3.2.2~
 e|pir sir mar der zuf|pʰi²¹ si²¹ ma²¹ te²¹ tsu³⁵|||出身寒门||49|87|25||||||0.3.2.2;4..0.1~
 e|zaf qiv suf xiv ngof bov lar|tsa³⁵ tɕʰi⁵³ su³⁵ ɕi⁵³ ŋo³⁵ po⁵³ la²¹|||口含着板栗||49|87|25||||||0.2.0.1;4..1.1~
@@ -3437,7 +3428,7 @@ e|gof buv cor bav lur|ko³⁵ pu⁵³ tsʰo²¹ pa⁵³ lu²¹|||他会客去了
 e|gof lov zuv dav yir taov|ko³⁵ lo⁵³ tsu⁵³ ta⁵³ i²¹ tʰau⁵³|||他从来不会面||49|101|25||||||0..0.1;3.2.4.2~
 e|cor or tuv wur siv sir lav xir der bav dor tar tiv|tsʰo²¹ o²¹ tʰu⁵³ u²¹ si⁵³ si²¹ la⁵³ ɕi²¹ te²¹ pa⁵³ to²¹ tʰa²¹ tʰi⁵³|||屋里昏暗什么也看不清||49|101|25||||||3.3.2.2;6..4.2;9..7.1~
 e|or keif keiv mef zaif|o²¹ kʰei³⁵ kʰei⁵³ me³⁵ tsai³⁵|||昏天黑地要下雨||49|101|25||||||0.3.0.4~
-e|cer longf liaov|tsʰe²¹ loŋ³⁵ liau⁵³|||水浑了||49|101|25||||||0..0.1;1..1.1~
+e|cer longf liaov|tsʰe²¹ loŋ³⁵ liau⁵³|||水浑了||49|101|25||||||0..0.1;1.2.1.1~
 e|sov tir xiv ngav|so⁵³ tʰi²¹ ɕi⁵³ ŋa⁵³|||浑身痒||49|101|25||||||0.2.0.2~
 e|cer longf lev longf hur tar tiv|tsʰe²¹ loŋ³⁵ le⁵³ loŋ³⁵ xu²¹ tʰa²¹ tʰi⁵³|||水浑浊不能喝||49|101|25||||||0..0.1;1.3.1.2;4..5.1;5..3.1;6..4.1~
 e|buv civ jier|pu⁵³ tsʰi⁵³ tɕe²¹|||喊魂||49|101|25||||||0.3.0.2~
@@ -3525,7 +3516,7 @@ e|cuv nier lov dev cov bor cov mir zuf|tsʰu⁵³ ȵie²¹ lo⁵³ te⁵³ tsʰo
 e|cuv lov rir|tsʰu⁵³ lo⁵³ ʑi²¹|||家口重||49|108|25||||||0..0.1;1..1.1~
 e|cuv, songv kov|tsʰu⁵³, soŋ⁵³ kʰo⁵³|||回家门||49|108|25||||||0..1.2~
 e|gof anf dav har nier, bev zanv xinf|ko³⁵ an³⁵ ta⁵³ xa²¹ ȵie²¹, pe⁵³ tsan⁵³ ɕen³⁵|||他是我家门也同姓张||49|108|25||||||0..0.1;2.3.3.2;5..5.1~
-e|ar niex har ongr bor lar niev|a²¹ ȵie⁵⁵ xa²¹ oŋ²¹ po²¹ la²¹ ȵie⁵³|||家母在堂||49|108|25||||||0.2.0.2;4.2.2.1~
+e|ar niex har ongr bor lar niev|a²¹ ȵie⁵⁵ xa²¹ oŋ²¹ po²¹ la²¹ ȵie⁵³|||家母在堂||49|108|25||||||0.2.0.2;3.2.2.1~
 e|cuv nier lov dev dev huf niv niev kav caf|tsʰu⁵³ ȵie²¹ lo⁵³ te⁵³ te⁵³ xu³⁵ ȵi⁵³ ȵie⁵³ kʰa⁵³ tsʰa³⁵|||家人都生活得愉快||49|108|25||||||0..0.1;2..1.1;5.2.2.1;8.2.6.2~
 e|lov dev nier cuv nier sar lov dev dor riv|lo⁵³ te⁵³ ȵie²¹ tsʰu⁵³ ȵie²¹ sa²¹ lo⁵³ te⁵³ to²¹ ʑi⁵³|||别人的家事别人料理||49|108|25||||||0..1.1;3..3.1;5..4.1;6..6.1~
 e|lor gar niv niev qinf dev der|lo²¹ ka²¹ ȵi⁵³ ȵie⁵³ tɕʰen³⁵ te⁵³ te²¹|||家室儿女||49|108|25||||||0.3.0.2~
@@ -3988,7 +3979,7 @@ e|ngaf gov bor pev lar|ŋa³⁵ ko⁵³ po²¹ pʰe⁵³ la²¹|||我替他捆�
 e|qinr niev jir yev tav dor|tɕʰen²¹ ȵie⁵³ tɕi²¹ ie⁵³ tʰa⁵³ to²¹|||不要拉后腿||49|143|25||||||0.4.2.3;4..0.2~
 e|ar kov buv yev zef hur|a²¹ kʰo⁵³ pu⁵³ ie⁵³ tse³⁵ xu²¹|||哥哥拉纤糊口||49|143|25||||||0.2.0.2;2..3.1;3..2.1;4..5.1;5..4.1~
 e|taf hongf niev xir tuv tuv|tʰa³⁵ xoŋ³⁵ ȵie⁵³ ɕi²¹ tʰu⁵³ tʰu⁵³|||捡垃圾||49|143|25||||||0.4.1.2~
-e|liv luv liv mief|li⁵³ lu⁵³ li⁵³ mie³⁵|||吹喇叭||49|143|25||||||0.3.1.2~
+e|liv luv liv mief|li⁵³ lu⁵³ li⁵³ mie³⁵|||吹喇叭||49|143|25||||||0.3.1.2;3..0.1~
 e|haiv jiaor tef|xai⁵³ tɕau²¹ tʰe³⁵|||摘辣椒||49|143|25||||||0.2.1.2~
 e|lav tev sir|la⁵³ tʰe⁵³ si²¹|||长痢痢||49|143|25||||||0.2.1.2~
 e|nif keir yav, ngar ger lar|ȵi³⁵ kʰei²¹ ia⁵³, ŋa²¹ ke²¹ la²¹|||你在哪里，我在这儿啦||49|143|25||||||0..0.1;1..2.2;3..5.1;5..6.1~
@@ -4136,7 +4127,7 @@ e|longr cuanr panv av jiev lianr|loŋ²¹ tsʰuan²¹ pʰan⁵³ a⁵³ tɕe⁵�
 e|puf ongr nier lanr zanr lif ongr nier lanr canr der eif div xir|pʰu³⁵ oŋ²¹ ȵie²¹ lan²¹ tsan²¹ li³⁵ oŋ²¹ ȵie²¹ lan²¹ tsʰan²¹ te²¹ ei³⁵ ti⁵³ ɕi²¹|||龙潭虎穴也敢闯||49|157|25||||||
 e|puv jiv jiev liv huv cav ziv geiv bor pof|pʰu⁵³ tɕi⁵³ tɕe⁵³ li⁵³ xu⁵³ tsʰa⁵³ tsi⁵³ kei⁵³ po²¹ pʰo³⁵|||龙腾虎跃奔向前||49|157|25||||||
 e|af dav kanr kuv sir tir har lur|a³⁵ ta⁵³ kʰan²¹ kʰu⁵³ si²¹ tʰi²¹ xa²¹ lu²¹|||姐姐到山里采龙爪菜去了||49|157|25||||||0.2.0.2;4.2.6.3;7..9.2~
-e|wuf longr tev|u³⁵ loŋ²¹ tʰe⁵³|||牛笼嘴||49|157|25||||||1.2.1.2~
+e|wuf longr tev|u³⁵ loŋ²¹ tʰe⁵³|||牛笼嘴||49|157|25||||||1..1.1;2..2.1~
 e|jiv qiv longr longr mof huv|tɕi⁵³ tɕʰi⁵³ loŋ²¹ loŋ²¹ mo³⁵ xu⁵³|||机器隆隆叫||49|157|25||||||2.2.2.2;4.2.4.1~
 e|gof enf qiv tef bav|ko³⁵ en³⁵ tɕʰi⁵³ tʰe³⁵ pa⁵³|||他是隆准||49|157|25||||||0..0.1;1.4.2.2~
 e|cuv yev liaov|tsʰu⁵³ ie⁵³ liau⁵³|||拢家了||49|157|25||||||0..1.1~
@@ -4232,7 +4223,7 @@ e|or tav dav zer mer luv maiv taif|o²¹ tʰa⁵³ ta⁵³ tse²¹ me²¹ lu⁵�
 e|zir gaf cir taif|tsi²¹ ka³⁵ tsʰi²¹ tʰai³⁵|||没有饭吃||49|166|25||||||0..2.1;1.2.3.1;3..0.2~
 e|yir daf|i²¹ ta³⁵|||没看见||49|166|25||||||0..1.2;1..0.1~
 e|or cor hongv|o²¹ tsʰo²¹ xoŋ⁵³|||敬梅嫦||49|166|25||||||0.2.1.2~
-e|tongr qianr laf buv|tʰoŋ²¹ tɕʰan²¹ la³⁵ pu⁵³|||一枚硬币||49|167|25||||||
+e|tongr qianr laf buv|tʰoŋ²¹ tɕʰan²¹ la³⁵ pu⁵³|||一枚硬币||49|167|25||||||0.2.2.2~
 e|lov buv sif gav of|lo⁵³ pu⁵³ si³⁵ ka⁵³ o³⁵|||眉宇轩昂||49|167|25||||||0.4.0.2~
 e|niev caf xiv taif|ȵie⁵³ tsʰa³⁵ ɕi⁵³ tʰai³⁵|||美好生活||49|167|25||||||1.3.0.2~
 e|gof sir bor xiv rev xir taif|ko³⁵ si²¹ po²¹ ɕi⁵³ ʑe⁵³ ɕi²¹ tʰai³⁵|||她长得美貌||49|167|25||||||4.3.3.2~
@@ -4406,7 +4397,7 @@ e|cer lenf liaov|tsʰe²¹ len³⁵ liau⁵³|||水凝固了||49|184|25||||||0..
 e|gof saor ler wuf dav zer|ko³⁵ sau²¹ le²¹ u³⁵ ta⁵³ tse²¹|||他蠢得像牛一样||49|184|25||||||0..0.1;4.2.5.2~
 e|mov mor longv bor xiv niev wuf biv lif gev tav|mo⁵³ mo²¹ loŋ⁵³ po²¹ ɕi⁵³ ȵie⁵³ u³⁵ pi⁵³ li³⁵ ke⁵³ tʰa⁵³|||初生牛犊不怕虎||49|184|25||||||6..2.1;7..3.1;9..5.1;10..4.1~
 e|ruanf kev|ʑuan³⁵ kʰe⁵³|||水牛角||49|184|25||||||0..0.2~
-e|aof der mief|au³⁵ te²¹ mie³⁵|||吹牛皮||49|184|25||||||
+e|aof der mief|au³⁵ te²¹ mie³⁵|||吹牛皮||49|184|25||||||2..0.1~
 e|gof gar xir taif|ko³⁵ ka²¹ ɕi²¹ tʰai³⁵|||他拗得很||49|185|25||||||0..0.1;2.2.3.1~
 e|jief riv nier riv|tɕe³⁵ ʑi⁵³ ȵie²¹ ʑi⁵³|||农事活动||49|185|25||||||0..0.1;1..1.1~
 e|jief riv mar jief riv cir taof or tav ger civ dov|tɕe³⁵ ʑi⁵³ ma²¹ tɕe³⁵ ʑi⁵³ tsʰi²¹ tʰau³⁵ o²¹ tʰa⁵³ ke²¹ tsʰi⁵³ to⁵³|||农民在农闲时可旅游||49|185|25||||||3.4.3.2;7.4.7.2~
@@ -4416,7 +4407,7 @@ e|yer danr danr|ie²¹ tan²¹ tan²¹|||庄稼浓郁||49|185|25||||||0..0.2;1.2
 e|ref tur|ʑe³⁵ tʰu²¹|||灌脓||49|185|25||||50,247||
 e|sov tir qief gav sir|so⁵³ tʰi²¹ tɕʰe³⁵ ka⁵³ si²¹|||身体上有脓肿||49|185|25||||||0.2.0.2;2.2.4.2~
 e|cov gof riv mor def kaf lav liaov|tsʰo⁵³ ko³⁵ ʑi⁵³ mo²¹ te³⁵ kʰa³⁵ la⁵³ liau⁵³|||把房子弄坏了||49|185|25||||||0..1.2~
-e|ar niev zor kongr zir banf lav|a²¹ ȵie⁵³ tso²¹ kʰoŋ²¹ tsi²¹ pan³⁵ la⁵³|||妈妈在厨房弄饭||49|185|25||||||0.2.0.2;4..6.1;5..5.1~
+e|ar niev zor kongr zir banf lav|a²¹ ȵie⁵³ tso²¹ kʰoŋ²¹ tsi²¹ pan³⁵ la⁵³|||妈妈在厨房弄饭||49|185|25||||||0.2.0.2;2.2.3.2;4..6.1;5..5.1~
 e|zanv jinf af eiv|tsan⁵³ tɕen³⁵ a³⁵ ei⁵³|||努力学习||49|185|25||||||0.2.0.2;2.2.2.2~
 e|gof zaf qiv qiaof bov lir|ko³⁵ tsa³⁵ tɕʰi⁵³ tɕʰau³⁵ po⁵³ li²¹|||他努着嘴说||49|185|25||||||0..0.1;5..4.1~
 e|pof gav dev mar mav dev|pʰo³⁵ ka⁵³ te⁵³ ma²¹ ma⁵³ te⁵³|||先生们女士们||49|186|25||||||0.2.0.2;3.3.3.2~
@@ -4492,11 +4483,11 @@ e|lif buv niev lanv ar|li³⁵ pu⁵³ ȵie⁵³ lan⁵³ a²¹|||稻谷配种||
 e|xianf zanv dev|ɕan³⁵ tsan⁵³ te⁵³|||佩戴像章||49|192|25||||||0..2.1;1..3.1;2..0.2~
 e|gaif lov lov dev gof gongv hur|kai³⁵ lo⁵³ lo⁵³ te⁵³ ko³⁵ koŋ⁵³ xu²¹|||这人令人佩服||49|192|25||||||0..0.1;1..1.1;2..3.1;5.2.4.2~
 e|miev zaf qiv lov pif|mie⁵³ tsa³⁵ tɕʰi⁵³ lo⁵³ pʰi³⁵|||血口喷人||49|192|25||||||0..0.1;3..3.1~
-e|hunf qior har|xun³⁵ tɕʰo²¹ xa²¹|||打喷嚏||49|192|25||||||0..1.1;1..2.1;2..0.1~
+e|hunf qior har|xun³⁵ tɕʰo²¹ xa²¹|||打喷嚏||49|192|25||||||0.2.1.2;2..0.1~
 e|guf ov keiv tiv|ku³⁵ o⁵³ kʰei⁵³ tʰi⁵³|||洗脸盆||49|192|25||||||
 e|jir ov keiv tiv|tɕi²¹ o⁵³ kʰei⁵³ tʰi⁵³|||洗脚盆||49|192|25||||||
-e|anf cuv ov kuiv or tuv ongr bor lar|an³⁵ tsʰu⁵³ o⁵³ kʰui⁵³ o²¹ tʰu⁵³ oŋ²¹ po²¹ la²¹|||我家住在盆地里面||49|192|25||||||2.2.4.2;4..7.1;5..6.1;7.2.3.1~
-e|mer cir kev ongf douf|me²¹ tsʰi²¹ kʰe⁵³ oŋ³⁵ tou³⁵|||肚子膨胀起来了||49|192|25||||||0..0.2;3..2.2;4..5.2~
+e|anf cuv ov kuiv or tuv ongr bor lar|an³⁵ tsʰu⁵³ o⁵³ kʰui⁵³ o²¹ tʰu⁵³ oŋ²¹ po²¹ la²¹|||我家住在盆地里面||49|192|25||||||2.2.4.2;4..7.1;5..6.1;6.2.3.1~
+e|mer cir kev ongf douf|me²¹ tsʰi²¹ kʰe⁵³ oŋ³⁵ tou³⁵|||肚子膨胀起来了||49|192|25||||||0..0.1;1..1.1;3..2.2;4..5.2~
 e|kav puv lav pongr|kʰa⁵³ pʰu⁵³ la⁵³ pʰoŋ²¹|||一蓬花||49|192|25||||||2..0.1;3..1.1~
 e|saf qiv wuv tongv|sa³⁵ tɕʰi⁵³ u⁵³ tʰoŋ⁵³|||头发蓬松||49|193|25||||||0.2.0.2;2.2.2.2~
 e|mer cir kev pongv bor bor mor niev|me²¹ tsʰi²¹ kʰe⁵³ pʰoŋ⁵³ po²¹ po²¹ mo²¹ ȵie⁵³|||捧腹大笑||49|193|25||||||7..2.2~
@@ -4730,7 +4721,7 @@ e|niev cir lir ger ceiv ceir ar|ȵie⁵³ tsʰi²¹ li²¹ ke²¹ tsʰei⁵³ ts
 e|miv lof|mi⁵³ lo³⁵|||生火取暖||49|214|25||||||0..1.1~
 e|ziv ger ar mor laf|tsi⁵³ ke²¹ a²¹ mo²¹ la³⁵|||取消资格||49|214|25||||||0.2.2.2;2.3.0.2~
 e|lov dev dor niev|lo⁵³ te⁵³ to²¹ ȵie⁵³|||让人取笑||49|214|25||||||0..1.1;3..2.2~
-e|renr minr qinr zongf nier ziv huiv ar jir tav tir siv jir tav tir|ʑen²¹ min²¹ tɕʰen²¹ tsoŋ³⁵ ȵie²¹ tsi⁵³ xui⁵³ a²¹ tɕi²¹ tʰa⁵³ tʰi²¹ si⁵³ tɕi²¹ tʰa⁵³ tʰi²¹|||人民群众的智慧取之不尽，用之不竭||49|214|25||||||
+e|renr minr qinr zongf nier ziv huiv ar jir tav tir siv jir tav tir|ʑen²¹ min²¹ tɕʰen²¹ tsoŋ³⁵ ȵie²¹ tsi⁵³ xui⁵³ a²¹ tɕi²¹ tʰa⁵³ tʰi²¹ si⁵³ tɕi²¹ tʰa⁵³ tʰi²¹|||人民群众的智慧取之不尽，用之不竭||49|214|25||||||2.2.2.2~
 e|zov ar mar af lur|tso⁵³ a²¹ ma²¹ a³⁵ lu²¹|||娶亲的队伍过去了||49|214|25||||||0..1.1;1..0.1;4..6.2~
 e|gaov hunv laov ar ler|kau⁵³ xun⁵³ lau⁵³ a²¹ le²¹|||去掉一个最高分||49|214|25||||||2..2.2;3..1.1;4..0.1~
 e|eif niev lav taof|ei³⁵ ȵie⁵³ la⁵³ tʰau³⁵|||没有去路||49|214|25||||||0..2.1;2..3.1;3..0.2~
@@ -4814,7 +4805,7 @@ e|xiev kar zur yongr mor der|ɕe⁵³ kʰa²¹ tsu²¹ ioŋ²¹ mo²¹ te²¹|||
 e|sif gav hur hur|si³⁵ ka⁵³ xu²¹ xu²¹|||毛茸茸||49|220|25||||||2.2.1.2~
 e|suf suv yongr|su³⁵ su⁵³ ioŋ²¹|||雪融||49|220|25||||||0.2.0.1~
 e|af rev ber beiv der|a³⁵ ʑe⁵³ pe²¹ pei⁵³ te²¹|||声音柔和||49|221|25||||||2.3.2.2~
-e|nief zov ber beiv|ȵie³⁵ tso⁵³ pe²¹ pei⁵³|||床上很柔软||49|221|25||||||2.2.3.2~
+e|nief zov ber beiv|ȵie³⁵ tso⁵³ pe²¹ pei⁵³|||床上很柔软||49|221|25||||||2..4.1;3..3.1~
 e|eir nier ongv bav dav keiv civ bor|ei²¹ ȵie²¹ oŋ⁵³ pa⁵³ ta⁵³ kʰei⁵³ tsʰi⁵³ po²¹|||把小米和高粱糅合在一起||49|221|25||||||0..1.2;4.4.6.2~
 e|sov tir kar keiv liv liv ror|so⁵³ tʰi²¹ kʰa²¹ kʰei⁵³ li⁵³ li⁵³ ʑo²¹|||揉搓身体||49|221|25||||||
 e|anf niv lov dev der lev tav dor|an³⁵ ȵi⁵³ lo⁵³ te⁵³ te²¹ le⁵³ tʰa⁵³ to²¹|||我们不再受别人蹂瞒||49|221|25||||||0..0.1;1..1.1;2..6.1;6..5.1~
@@ -4823,7 +4814,7 @@ e|zar zaiv huar nif eif, nif huiv xier mor eif dov|tsa²¹ tsai⁵³ xua²¹ ȵi
 e|gaif sar nif riv qianf lanr|kai³⁵ sa²¹ ȵi³⁵ ʑi⁵³ tɕʰan³⁵ lan²¹|||这事你办，如何？||49|221|25||||||0..0.1;1..1.1;2..2.1;3..3.1;4.2.5.2~
 e|muf lanv niev kav caf|mu³⁵ lan⁵³ ȵie⁵³ kʰa⁵³ tsʰa³⁵|||如今日子好过||49|221|25||||||0.2.0.2;2..2.2;3..5.1;4..4.1~
 e|gaif xiv bav nif zaf daf|kai³⁵ ɕi⁵³ pa⁵³ ȵi³⁵ tsa³⁵ ta³⁵|||这衣服你如意不？||49|221|25||||||0..0.1;1.2.1.2;3..3.1;4..4.2~
-e|jir ber beiv|tɕi²¹ pe²¹ pei⁵³|||脚软||49|222|25||||||0..0.1~
+e|jir ber beiv|tɕi²¹ pe²¹ pei⁵³|||脚软||49|222|25||||||0..0.1;1..1.1~
 e|nif gaif luv gar ber beiv niev xir|ȵi³⁵ kai³⁵ lu⁵³ ka²¹ pe²¹ pei⁵³ ȵie⁵³ ɕi²¹|||你这软骨头||49|222|25||||||0..0.1;1..1.1;2.4.2.3~
 e|gaif suv kuv lav pav xiv lav xianr xianr|kai³⁵ su⁵³ kʰu⁵³ la⁵³ pʰa⁵³ ɕi⁵³ la⁵³ ɕan²¹ ɕan²¹|||这把沙刀很锐利||49|222|25||||||0..0.1;5.4.5.2~
 e|caf xiv suf suf|tsʰa³⁵ ɕi⁵³ su³⁵ su³⁵|||瑞雪||49|222|25||||||2.2.1.1~
@@ -4886,7 +4877,6 @@ e|gof nier lov huaf xinv zir zif liaov|ko³⁵ ȵie²¹ lo⁵³ xua³⁵ ɕen⁵
 e|gaif tongr qianr gar hav lov ngaf bor lef bov nir|kai³⁵ tʰoŋ²¹ tɕʰan²¹ ka²¹ xa⁵³ lo⁵³ ŋa³⁵ po²¹ le³⁵ po⁵³ ȵi²¹|||这钱是上级赏给我的||49|229|25||||||0..0.1;1.2.1.1;6..7.1;7..6.1~
 e|kanr kuv ongv gar gaf|kʰan²¹ kʰu⁵³ oŋ⁵³ ka²¹ ka³⁵|||在山里吃晌饭||49|229|25||||||2.2.4.2;4..3.1~
 e|af dav cor xiev sanf lav|a³⁵ ta⁵³ tsʰo²¹ ɕe⁵³ san³⁵ la⁵³|||姐姐正在绡鞋||49|229|25||||||0.2.0.2;2.2.5.1~
-e|mef gur|me³⁵ ku²¹|||上天||49|229|25||||||0..1.1;1..0.1~
 e|xiv bar gar|ɕi⁵³ pa²¹ ka²¹|||衣服上||49|229|25||||||0.2.0.2~
 e|tongr qianr qir niev niev lov lov bir bor ar bor xiv|tʰoŋ²¹ tɕʰan²¹ tɕʰi²¹ ȵie⁵³ ȵie⁵³ lo⁵³ lo⁵³ pi²¹ po²¹ a²¹ po²¹ ɕi⁵³|||上辈留给儿子的财产||49|230|25||||||2.4.0.2;6..5.1;7..4.1~
 e|mef lof bov xief|me³⁵ lo³⁵ po⁵³ ɕe³⁵|||上苍有眼||49|230|25||||||0..0.2~
@@ -5140,7 +5130,7 @@ e|mef zer nier niev zer sir daf dov|me³⁵ tse²¹ ȵie²¹ ȵie⁵³ tse²¹ s
 e|lov dev par qiev sar pov|lo⁵³ te⁵³ pʰa²¹ tɕʰe⁵³ sa²¹ pʰo⁵³|||唆使他人犯罪||49|262|25||||||0..3.1;1..2.1;2.2.0.2~
 e|zanv jiav gaif ef lav lav xief|tsan⁵³ tɕa⁵³ kai³⁵ e³⁵ la⁵³ la⁵³ ɕe³⁵|||张家界有索道||49|262|25||||||3.3.4.2~
 e|gof sov suiv sar lir henv|ko³⁵ so⁵³ sui⁵³ sa²¹ li²¹ xen⁵³|||她爱讲琐碎话||49|262|25||||||1.2.3.2;3..5.1;4..2.1~
-e|zov ar liv lur lav bar mief dov|tso⁵³ a²¹ li⁵³ lu²¹ la⁵³ pa²¹ mie³⁵ to⁵³|||娶亲要吹唢呐||49|262|25||||||0..1.1;1..0.1;2.4.4.2;7..2.1~
+e|zov ar liv lur lav bar mief dov|tso⁵³ a²¹ li⁵³ lu²¹ la⁵³ pa²¹ mie³⁵ to⁵³|||娶亲要吹唢呐||49|262|25||||||0..1.1;1..0.1;2.4.4.2;6..3.1;7..2.1~
 e|ngaf suv pir lav pav puv|ŋa³⁵ su⁵³ pʰi²¹ la⁵³ pʰa⁵³ pʰu⁵³|||我买一把锁||49|262|25||||||0..0.1;3..2.1;4..3.1~
 e|lav mir suv|la⁵³ mi²¹ su⁵³|||锁门||49|262|25||||||0.3.0.2~
 e|yanv siv lav mir av kouv laf bov lar|ian⁵³ si⁵³ la⁵³ mi²¹ a⁵³ kʰou⁵³ la³⁵ po⁵³ la²¹|||锁匙放在门角角里||49|262|25||||||0.2.0.2;2.2.4.1~
@@ -5276,7 +5266,7 @@ e|lav er xir henv|la⁵³ e²¹ ɕi²¹ xen⁵³|||千里迢迢||49|275|25||||||
 e|gof lov def duf|ko³⁵ lo⁵³ te³⁵ tu³⁵|||他挑拨别人||49|275|25||||||0..0.1;1..4.1;3..1.2~
 e|xiv bav kav puv taov bov xir|ɕi⁵³ pa⁵³ kʰa⁵³ pʰu⁵³ tʰau⁵³ po⁵³ ɕi²¹|||挑花衣服||49|275|25||||||2.3.0.2~
 e|keir liv lir keiv sir|kʰei²¹ li⁵³ li²¹ kʰei⁵³ si²¹|||抖跳蚤||49|276|25||||||0.3.1.2~
-e|qinr zongf dav civ bor|tɕʰen²¹ tsoŋ³⁵ ta⁵³ tsʰi⁵³ po²¹|||贴近群众||49|276|25||||||2.3.0.2~
+e|qinr zongf dav civ bor|tɕʰen²¹ tsoŋ³⁵ ta⁵³ tsʰi⁵³ po²¹|||贴近群众||49|276|25||||||0.2.2.2;2.3.0.2~
 e|xiev zov xiev har|ɕe⁵³ tso⁵³ ɕe⁵³ xa²¹|||铁匠打铁||49|276|25||||||2..3.1;3..2.1~
 e|xiev kar mongr kav puv pur|ɕe⁵³ kʰa²¹ moŋ²¹ kʰa⁵³ pʰu⁵³ pʰu²¹|||铁树开花||49|276|25||||||0..0.1;1..1.1;5..2.2~
 e|buv cor tenv|pu⁵³ tsʰo²¹ tʰen⁵³|||客厅||49|276|25||||||
@@ -5310,7 +5300,7 @@ e|tongr bor liv tuv tuv|tʰoŋ²¹ po²¹ li⁵³ tʰu⁵³ tʰu⁵³|||捡桐�
 e|laf dongv dav har guiv huaf|la³⁵ toŋ⁵³ ta⁵³ xa²¹ kui⁵³ xua³⁵|||统筹规划||49|279|25||||||0.4.0.2~
 e|huf niv ngaf bor or tav bov eif|xu³⁵ ȵi⁵³ ŋa³⁵ po²¹ o²¹ tʰa⁵³ po⁵³ ei³⁵|||统统给我滚出去||49|279|25||||||0.2.0.2;2..3.1;3..2.1~
 e|tair wanv dav har laf dongv|tʰai²¹ uan⁵³ ta⁵³ xa²¹ la³⁵ toŋ⁵³|||统一台湾||49|279|25||||||2.4.0.2~
-e|saf kar tongr zir|sa³⁵ kʰa²¹ tʰoŋ²¹ tsi²¹|||杉木筒子||49|279|25||||||0.2.0.2;2..2.1;3..3.1~
+e|saf kar tongr zir|sa³⁵ kʰa²¹ tʰoŋ²¹ tsi²¹|||杉木筒子||49|279|25||||||0.3.0.3~
 e|miv mav tongv hev|mi⁵³ ma⁵³ tʰoŋ⁵³ xe⁵³|||捅马蜂窝||49|279|25||||||1..1.2;2..3.1~
 e|dif xiv taif|ti³⁵ ɕi⁵³ tʰai³⁵|||痛得不得了||49|280|25||||||0..0.1~
 e|bef tev pov mav pur her|pe³⁵ tʰe⁵³ pʰo⁵³ ma⁵³ pʰu²¹ xe²¹|||痛恨虚伪的人||49|280|25||||||3..4.2~
@@ -5872,7 +5862,7 @@ e|lov siv dor daf|lo⁵³ si⁵³ to²¹ ta³⁵|||用人不当||49|352|25||||||
 e|gaif yer ngaf siv cir xief|kai³⁵ ie²¹ ŋa³⁵ si⁵³ tsʰi²¹ ɕe³⁵|||这东西我有用途||49|352|25||||||0..0.1;1..1.2;2..3.1;3.3.5.2~
 e|gof caf niev xir rir|ko³⁵ tsʰa³⁵ ȵie⁵³ ɕi²¹ ʑi²¹|||他优点很多||49|352|25||||||0..0.1;1.3.1.2;4..4.1~
 e|gof nier af rev caf xiv taf|ko³⁵ ȵie²¹ a³⁵ ʑe⁵³ tsʰa³⁵ ɕi⁵³ tʰa³⁵|||她的歌声很优美||49|352|25||||||4.3.5.2~
-e|mar mav dev daf bier|ma²¹ ma⁵³ te⁵³ ta³⁵ pie²¹|||女士优先||49|352|25||||||0.3.0.2;3..2.1;4..3.1~
+e|mar mav dev daf bier|ma²¹ ma⁵³ te⁵³ ta³⁵ pie²¹|||女士优先||49|352|25||||||0.3.0.2;3.2.3.1~
 e|geiv zer niav hur ef bov dav yir lar|kei⁵³ tse²¹ ȵia⁵³ xu²¹ e³⁵ po⁵³ ta⁵³ i²¹ la²¹|||他俩在幽会||49|352|25||||||4.4.3.2;8..2.1~
 e|gof qior xir taif|ko³⁵ tɕʰo²¹ ɕi²¹ tʰai³⁵|||他很幽默||49|352|25||||||0..0.1;1..2.2;2.2.1.1~
 e|gaif cov nier lir siv er xir taif|kai³⁵ tsʰo⁵³ ȵie²¹ li²¹ si⁵³ e²¹ ɕi²¹ tʰai³⁵|||这幢房了历史悠久||49|352|25||||||0..0.1;3..4.1;4..5.1;5.3.6.2~
@@ -5923,7 +5913,7 @@ e|pur nir ngaf pof gav dav yir ler|pʰu²¹ ȵi²¹ ŋa³⁵ pʰo³⁵ ka⁵³ t
 e|cer lenr bor zav|tsʰe²¹ len²¹ po²¹ tsa⁵³|||淋浴||49|359|25||||||
 e|sanv gouv caf liaov|san⁵³ kou⁵³ tsʰa³⁵ liau⁵³|||伤口愈合||49|359|25||||||2.2.2.2~
 e|mef daf bier zef|me³⁵ ta³⁵ pie²¹ tse³⁵|||天气预报||49|359|25||||||0..0.2;1.3.2.2~
-e|daf bier ler nganv pair bor lar|ta³⁵ pie²¹ le²¹ ŋan⁵³ pʰai²¹ po²¹ la²¹|||预先安排||49|360|25||||||0..0.1;1..1.1~
+e|daf bier ler nganv pair bor lar|ta³⁵ pie²¹ le²¹ ŋan⁵³ pʰai²¹ po²¹ la²¹|||预先安排||49|360|25||||||0.2.1.1~
 e|gof mer cir kev or tuv civ civ rir xir taif|ko³⁵ me²¹ tsʰi²¹ kʰe⁵³ o²¹ tʰu⁵³ tsʰi⁵³ tsʰi⁵³ ʑi²¹ ɕi²¹ tʰai³⁵|||他知识渊博||49|360|25||||||0..0.1;6.2.1.2;8.3.3.2~
 e|lir siv genv bav|li²¹ si⁵³ ken⁵³ pa⁵³|||历史渊源||49|360|25||||||0..0.1;1..1.1;2.2.2.2~
 e|gof av hongv qinf qinr lov gaf|ko³⁵ a⁵³ xoŋ⁵³ tɕʰen³⁵ tɕʰen²¹ lo⁵³ ka³⁵|||他冤枉好人||49|360|25||||||0..0.1;1.4.1.2;5..4.1~
@@ -6168,7 +6158,7 @@ e|gof gof ngaf hav rir nier af gov|ko³⁵ ko³⁵ ŋa³⁵ xa⁵³ ʑi²¹ ȵie
 e|gof weir xianv xir taif sar hav rir daov|ko³⁵ uei²¹ ɕan⁵³ ɕi²¹ tʰai³⁵ sa²¹ xa⁵³ ʑi²¹ tau⁵³|||他很危险失去了知觉||49|390|25||||||0..0.1;1..2.1;2..3.1;5.3.7.2~
 e|civ civ hav rir|tsʰi⁵³ tsʰi⁵³ xa⁵³ ʑi²¹|||有知识||49|390|25||||||0.2.1.2~
 e|dav mer luv hav rir nier af gov|ta⁵³ me²¹ lu⁵³ xa⁵³ ʑi²¹ ȵie²¹ a³⁵ ko⁵³|||知心朋友||49|390|25||||||6.2.2.2~
-e|mer cir kev or tuv ser siv rir|me²¹ tsʰi²¹ kʰe⁵³ o²¹ tʰu⁵³ se²¹ si⁵³ ʑi²¹|||肚子上脂肪厚||49|390|25||||||0..0.2~
+e|mer cir kev or tuv ser siv rir|me²¹ tsʰi²¹ kʰe⁵³ o²¹ tʰu⁵³ se²¹ si⁵³ ʑi²¹|||肚子上脂肪厚||49|390|25||||||0..0.1;1..1.1~
 e|nif qiav riv nier xiv|ȵi³⁵ tɕʰa⁵³ ʑi⁵³ ȵie²¹ ɕi⁵³|||你是什么职业？||49|391|25||||||0..0.1;2.3.4.2~
 e|gof daf qianr zav bov lar|ko³⁵ ta³⁵ tɕʰan²¹ tsa⁵³ po⁵³ la²¹|||他职掌大权||49|391|25||||||0..0.1;3.2.1.2~
 e|xianf canr zir bov|ɕan³⁵ tsʰan²¹ tsi²¹ po⁵³|||现场直播||49|391|25||||||0..0.1;1..1.1;2.2.2.2~
@@ -6229,7 +6219,7 @@ e|sar huf niv riv jif liaov|sa²¹ xu³⁵ ȵi⁵³ ʑi⁵³ tɕi³⁵ liau⁵³
 e|gof gaif dav zer riv hongr huaiv saf zuif|ko³⁵ kai³⁵ ta⁵³ tse²¹ ʑi⁵³ xoŋ²¹ xuai⁵³ sa³⁵ tsui³⁵|||他这样做终究要出事||49|398|25||||||0..0.1;1.3.1.2;4..3.1;5.2.4.2;8..7.1~
 e|lav niev henv ler gaf ler mer jinv|la⁵³ ȵie⁵³ xen⁵³ le²¹ ka³⁵ le²¹ me²¹ tɕen⁵³|||饱食终日||49|398|25||||||0.4.2.2~
 e|aiv laiv gof yir liaor|ai⁵³ lai⁵³ ko³⁵ i²¹ liau²¹|||终于见到了他||49|398|25||||||0.2.0.2;2..5.1;3..2.1~
-e|hor tongr riv tanv|xo²¹ tʰoŋ²¹ ʑi⁵³ tʰan⁵³|||终止合同||49|398|25||||||2.2.0.2~
+e|hor tongr riv tanv|xo²¹ tʰoŋ²¹ ʑi⁵³ tʰan⁵³|||终止合同||49|398|25||||||0..2.1;1..3.1;2.2.0.2~
 e|xiv bav zov siv ker|ɕi⁵³ pa⁵³ tso⁵³ si⁵³ kʰe²¹|||衣冠冢||49|398|25||||||
 e|niev lanv ar|ȵie⁵³ lan⁵³ a²¹|||留种||49|398|25||||||0.3.0.2~
 e|gof sov tir ker hur lianr|ko³⁵ so⁵³ tʰi²¹ kʰe²¹ xu²¹ lian²¹|||身上有些肿胀||49|398|25||||||1..0.1;2..1.1;4..4.2~
@@ -6298,7 +6288,7 @@ e|wuf jiv or tuv yer gaiv lanr suv suv bor bor lar|u³⁵ tɕi⁵³ o²¹ tʰu�
 e|gof daf bov xir lov dev lov buv caif mor bav|ko³⁵ ta³⁵ po⁵³ ɕi²¹ lo⁵³ te⁵³ lo⁵³ pu⁵³ tsʰai³⁵ mo²¹ pa⁵³|||她的穿着令人注目||49|404|25||||||6..5.1~
 e|xior jir taof|ɕo²¹ tɕi²¹ tʰau³⁵|||注销学籍||49|405|25||||||0.2.2.2;2..0.2~
 e|cov kar tongv|tsʰo⁵³ kʰa²¹ tʰoŋ⁵³|||屋柱头||49|405|25||||||1.2.1.2~
-e|ngaf cuv kuv zav jir tar ongr bor lar|ŋa³⁵ tsʰu⁵³ kʰu⁵³ tsa⁵³ tɕi²¹ tʰa²¹ oŋ²¹ po²¹ la²¹|||我家住在山脚下||49|405|25||||||0..0.1;2.2.4.1;4..5.1;5..6.1;7.2.3.1~
+e|ngaf cuv kuv zav jir tar ongr bor lar|ŋa³⁵ tsʰu⁵³ kʰu⁵³ tsa⁵³ tɕi²¹ tʰa²¹ oŋ²¹ po²¹ la²¹|||我家住在山脚下||49|405|25||||||0..0.1;2.2.4.1;4..5.1;5..6.1;6.2.3.1~
 e|anv beiv gar longr bair cov suif|an⁵³ pei⁵³ ka²¹ loŋ²¹ pai²¹ tsʰo⁵³ sui³⁵|||叔叔家今年要修住房||49|405|25||||||1..0.2;3..4.1;4..3.1;5..7.2~
 e|lov youv lov ongr mar gaiv lanr taif|lo⁵³ iou⁵³ lo⁵³ oŋ²¹ ma²¹ kai⁵³ lan²¹ tʰai³⁵|||寨上住户不多||49|405|25||||||0..1.1;1..0.1;2.3.2.2~
 e|gof cuv ongr sar taif|ko³⁵ tsʰu⁵³ oŋ²¹ sa²¹ tʰai³⁵|||他住家无事||49|405|25||||||0..0.1;1..2.1;2..1.1;3..4.1~
@@ -6426,7 +6416,7 @@ e|gof guaif dor jier qir tanv daf senf jier lar|ko³⁵ kuai³⁵ to²¹ tɕe²�
 e|xior suv gar hav guaif dor tiv xif ziv bov xir dor|ɕo²¹ su⁵³ ka²¹ xa⁵³ kuai³⁵ to²¹ tʰi⁵³ ɕi³⁵ tsi⁵³ po⁵³ ɕi²¹ to²¹|||在学术上应自成一家||49|416|25||||||
 e|gof nier bif ziv sar nianf jiuv muf lanv guaif dor lav mav zif bov xir|ko³⁵ ȵie²¹ pi³⁵ tsi⁵³ sa²¹ ȵian³⁵ tɕou⁵³ mu³⁵ lan⁵³ kuai³⁵ to²¹ la⁵³ ma⁵³ tsi³⁵ po⁵³ ɕi²¹|||他的土家语研究，现在已自成一家||49|416|25||||||0.2.0.1;2.3.2.3;7.2.8.2;11..13.1;12..14.1~
 e|gof guaif dor bav zir tongr qianr xief gof lov dev bav dof heir cev|ko³⁵ kuai³⁵ to²¹ pa⁵³ tsi²¹ tʰoŋ²¹ tɕʰan²¹ ɕe³⁵ ko³⁵ lo⁵³ te⁵³ pa⁵³ to³⁵ xei²¹ tsʰe⁵³|||他自持有钱，看不起别人||49|416|25||||||0..0.1;1.4.1.2;5.2.4.1;9..10.1;11..6.1~
-e|guaif dor mief guaif dor har tav dor|kuai³⁵ to²¹ mie³⁵ kuai³⁵ to²¹ xa²¹ tʰa⁵³ to²¹|||不要自吹自擂||49|416|25||||||1..1.1~
+e|guaif dor mief guaif dor har tav dor|kuai³⁵ to²¹ mie³⁵ kuai³⁵ to²¹ xa²¹ tʰa⁵³ to²¹|||不要自吹自擂||49|416|25||||||1..1.1;2..3.1~
 e|guaif dor baf ler civ xir taif tav dor|kuai³⁵ to²¹ pa³⁵ le²¹ tsʰi⁵³ ɕi²¹ tʰai³⁵ tʰa⁵³ to²¹|||不要自大||49|416|25||||||1..1.1;4..3.1~
 e|guaif dor jief riv yer guaif dor tir|kuai³⁵ to²¹ tɕe³⁵ ʑi⁵³ ie²¹ kuai³⁵ to²¹ tʰi²¹|||自己生产，粮食自得||49|417|25||||||0.2.0.2;2.2.2.2;4..5.2;5.3.7.2~
 e|gof hur riv nier lanr canr guaif dor bongf longv bov daor|ko³⁵ xu²¹ ʑi⁵³ ȵie²¹ lan²¹ tsʰan²¹ kuai³⁵ to²¹ poŋ³⁵ loŋ⁵³ po⁵³ tau²¹|||他自动离开岗位||49|417|25||||||0..0.1;6.4.1.2~
@@ -6946,7 +6936,7 @@ e|guof mev nief sif liaov||||他便醒了||50|74|1||||||0..0.1;2.2.2.1~
 e|ngaf lier riv hanf sour||||由我做便了||50|74|1||||||0..1.1;2..2.1;3.2.3.2~
 e|biev zuv anf cuv enr qief||||便中,来我家||50|74|1||||||
 e|suov tir jier xif||||遍身||50|74|1||||||
-e|af niev af guof mief jir tar ker daor ker xief||||我们的朋友遍天下||50|74|1||||||4.3.6.2;7.3.5.1~
+e|af niev af guof mief jir tar ker daor ker xief||||我们的朋友遍天下||50|74|1||||||7.3.5.1~
 e|rar naf qief rongf liaov||||鸡叫一遍||50|74|1||||||0..0.1;3..1.1~
 e|saf qiv bianf ziv||||发辫子||50|74|1||||||0.2.0.1;2..1.1;3..2.1~
 e|jief naf kiv cir||||抓辫子||50|74|1||||||0.2.1.2~
@@ -6997,4 +6987,14 @@ e|sif huiv xiaov huaf zaf qiv rir||||拨弄是非||50|80|1||||||4.3.0.2~
 e|guof kar zur bif huor lier miv tanr wof tuf bur cif paor||||他用小棍拨弄火盆里的炭||50|80|1||||||0..0.1;1.2.3.1;3..2.1;4.2.1.1;6..6.1;8.2.8.1;12..4.2~
 e|pof longf bav bav||||大饽饽||50|80|1||||||0.2.1.2~
 e|buv pov zuv||||船泊港||50|80|1||||||0..0.1~
-e|taf mongv lav gar qiv sir||||勃然而起||50|80|1||||||0.4.0.2~`);
+e|taf mongv lav gar qiv sir||||勃然而起||50|80|1||||||0.4.0.2~
+e|siv ziv mor tuov liv luov||||狮子搏兔||50|81|1||||||0..0.1;1..1.1~
+e|mef qif rif riv||||脉搏||50|81|1||||||
+e|av ruv taf||||反驳||50|81|1||||||
+e|huav ziv huav tav||||斑驳||50|81|1||||||
+e|jiv sur caf daf||||薄技||50|81|1||||||
+e|baiv ziv||||跛子||50|81|1||||||
+e|zir hxier haf||||簸米||50|81|1||||||0.2.1.1;2..0.1~
+e|taf kiv huor lier yer haf||||用簸箕簸动粮食||50|81|1||||||2.2.0.1;4..5.2;5..3.2~
+e|yev lur||||逋逃||50|82|1||||||
+e|dav bor||||逋欠||50|82|1||||||`);

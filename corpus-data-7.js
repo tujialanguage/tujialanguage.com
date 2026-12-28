@@ -1,14 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|siv ziv mor tuov liv luov||||狮子搏兔||50|81|1||||||0..0.1;1..1.1~
-e|mef qif rif riv||||脉搏||50|81|1||||||
-e|av ruv taf||||反驳||50|81|1||||||
-e|huav ziv huav tav||||斑驳||50|81|1||||||
-e|jiv sur caf daf||||薄技||50|81|1||||||
-e|baiv ziv||||跛子||50|81|1||||||
-e|zir hxier haf||||簸米||50|81|1||||||0.2.1.1;2..0.1~
-e|taf kiv huor lier yer haf||||用簸箕簸动粮食||50|81|1||||||2.2.0.1;4..5.2;5..3.2~
-e|yev lur||||逋逃||50|82|1||||||
-e|dav bor||||逋欠||50|82|1||||||
-e|kuov cir guof||||卜卦||50|82|1||||||0.3.0.2~
+(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|kuov cir guof||||卜卦||50|82|1||||||0.3.0.2~
 e|siv bav puf||||补衣||50|82|1||||||0.3.0.2~
 e|renf wuf||||补充任务||50|82|1||||||0..2.1;1..3.1~
 e|rer zuof||||捕鼠||50|82|1||||||
@@ -105,7 +95,7 @@ e|luor gongv hiv nav||||才那么多||50|93|1||||||0.2.0.1~
 e|nongv mongv hxongf bov xiv aiv cair caf liev||||麦子长得才好呢？||50|93|1||||||2..2.1;5.2.4.1;7..5.1~
 e|ngaf mev tav||||我才不||50|93|1||||||0..0.1~
 e|ngaf niev niev liev mor naf qief enr zir||||我两天才来一次||50|93|1||||||0..0.1;3.2.3.1;5..5.1;6..6.1~
-e|gaf mief riv banf riv daiv xir duor||||做官应有才干||50|93|1||||||0.2.1.1;2..0.1;4.4.4.2~
+e|gaf mief riv banf riv daiv xir duor||||做官应有才干||50|93|1||||||2..0.1;4.4.4.2~
 e|kar mongr kar||||木材||50|93|1||||||0..0.2~
 e|kuov ngov tiv kiev||||金银财宝||50|93|1||||||
 e|guof duor nier yer dev||||自己的财产||50|93|1||||||0.2.0.2;3.2.3.2~
@@ -159,7 +149,7 @@ e|guv cer canv canv||||汗涔涔||50|99|1||||||2.2.1.2~
 e|bev cer sar sar duor||||泪涔涔流||50|99|1||||||2.2.1.2~
 e|suov tenf||||三层||50|100|1||||||
 e|guof naf lir bor lar||||他曾讲过||50|100|1||||||0..0.1;2..2.1~
-e|ngaf bier jinv naf ongr bor lar||||我曾经在北京住过||50|100|1||||||0..0.1;3..1.2;5.2.3.1~
+e|ngaf bier jinv naf ongr bor lar||||我曾经在北京住过||50|100|1||||||0..0.1;3..1.2;4.2.3.1~
 e|jief tav par civ cav pir liaor||||手蹭破皮||50|100|1||||||0..0.1;3.2.1.1~
 e|dev kuv dev kav||||磨蹭||50|100|1||||||
 e|tuor tuor cav||||刀叉||50|100|1||||||
@@ -437,7 +427,7 @@ e|lav kav lier||||穿过去||50|130|1||||||
 e|siv bav daf||||穿衣||50|130|1||||||
 e|ongr qief dongr gaf tongv||||穿耳眼||50|130|1||||||2.2.2.1~
 e|dongf qiv lier||||穿洞||50|130|1||||||
-e|ser pier dongr gaf dongr||||胃穿孔||50|131|1||||||0.2.0.1;2.3.1.2~
+e|ser pier dongr gaf dongr||||胃穿孔||50|131|1||||||2.3.1.2~
 e|sar av dav||||传话||50|131|1||||||0.3.0.2~
 e|av||||传染||50|131|1||||||
 e|xinv hanf av||||传染病||50|131|1||||||
@@ -450,7 +440,7 @@ e|gongf ngav lier||||闯过去||50|132|1||||||
 e|luov kuov luov||||闯祸||50|132|1||||||
 e|daf bier riv||||创办||50|133|1||||||0.3.0.2~
 e|miv luof||||吹火||50|133|1||||||0..1.1~
-e|tev ter mief||||吹灯||50|133|1||||||
+e|tev ter mief||||吹灯||50|133|1||||||2..0.1~
 e|ref suv suv||||吹风||50|133|1||||||0.3.0.2~
 e|bef tef pov||||吹牛||50|133|1||||||
 e|cer sir yev||||垂诞||50|134|1||||||
@@ -463,7 +453,7 @@ e|qiv tuor luov||||秤锤||50|134|1||||||
 e|xiev tiv kev||||铁锤||50|134|1||||||
 e|hxier har banf banf||||鼓槌||50|134|1||||||
 e|civ kav||||过春节||50|134|1||||||0..1.2~
-e|longr kav||||过春节||50|134|1||||||0..1.2~
+e|longr kav||||过春节||50|134|1||||||0.2.1.2~
 e|zef bef||||嘴唇||50|134|1||||||
 e|kuov huor huiv||||纯金||50|135|1||||||
 e|cer suof lif||||纯水||50|135|1||||||0..1.1~
@@ -1426,7 +1416,7 @@ e|zir giv diur||||饭够了||50|236|1||||||0..0.1~
 e|bav mor mer jief||||看够了||50|236|1||||||0..0.1~
 e|gaf huanf taif||||不够吃||50|236|1||||||0..2.1~
 e|huv car xif hxier luif xif zaf sif||||跑远了,累得够戗||50|237|1||||||0.2.0.1;6.2.6.2~
-e|mief gir lier zar zar huaiv gaiv diur yer dev huf niv taf mor yanv liaov||||天热得真够瞧的,庄稼都晒蔫了||50|237|1||||||0..0.1;1..1.1;3.3.3.1;6.2.4.3;8..8.2;10.2.10.1~
+e|mief gir lier zar zar huaiv gaiv diur yer dev huf niv taf mor yanv liaov||||天热得真够瞧的,庄稼都晒蔫了||50|237|1||||||1..1.1;3.3.3.1;6.2.4.3;8..8.2;10.2.10.1~
 e|dav av sav||||交媾||50|237|1||||||
 e|dav av||||婚媾||50|237|1||||||
 e|nganr ngar bav env ruov naf wof yer giv tir daiv xir||||估一估这块在能收多少粮食||50|237|1||||||7..10.2;8..8.2;10.2.6.1~
@@ -1451,14 +1441,14 @@ e|jief lav pir har||||鼓掌||50|240|1||||||0.4.0.2~
 e|luof buf lier||||鼓眼睛||50|240|1||||||
 e|guf zuv zur||||胀鼓||50|240|1||||||0.3.1.1~
 e|zaf qiv baov zaiv||||鼓着嘴巴||50|240|1||||||0.2.2.2;2.2.0.1~
-e|ziv gaf liev mier hur kaf tiv||||猪吃得肚子胀鼓||50|240|1||||||0..0.1;1..1.1;3..3.2;5.2.6.1~
+e|ziv gaf liev mier hur kaf tiv||||猪吃得肚子胀鼓||50|240|1||||||0..0.1;1..1.1;5.2.6.1~
 e|bov lir sar hav tair nif guof tav cuv huov||||孩子不懂事,你不要蛊惑他||50|241|1||||||0.2.0.2;2.3.2.3;5..6.1;6..11.1;7..7.2;8.2.9.2~
 e|wenv danr||||稳固||50|241|1||||||
 e|kiv car cav yer||||固体||50|241|1||||||
 e|zuof huof kav||||固守||50|241|1||||||
 e|hongv huov jir ganv lanv ganv lanv||||墙脚坚固||50|241|1||||||3.4.2.2~
 e|senv cenr lier xief||||固有||50|241|1||||||0.4.0.2~
-e|ngenf mief zer zer aiv ganr mor hxif daof||||因下雨,故没有去||50|241|1||||||1..2.1;2..1.1;4.3.4.1;8..5.2~
+e|ngenf mief zer zer aiv ganr mor hxif daof||||因下雨,故没有去||50|241|1||||||1.2.2.1;4.3.4.1;8..5.2~
 e|kav lur zuf ongr zuof||||故址||50|241|1||||||
 e|zuov nir muv nir||||占亲带故||50|241|1||||||2.2.3.1~
 e|nier bar ongr bor daof||||父母已故||50|241|1||||||0..1.1;1..0.1~
@@ -1512,7 +1502,7 @@ e|xif mof||||观戏剧||50|245|1||||||0..1.2~
 e|cer mongv ongr bor mef bav||||坐井观天||50|245|1||||||2..0.1;4..3.1~
 e|mer luf dav bav||||意存观望||50|245|1||||||2..3.1;3..2.1~
 e|jier xif bav bor lar||||四下观望||50|245|1||||||2.3.2.2~
-e|gaf mief riv||||当官||50|245|1||||||0.2.1.1~
+e|gaf mief riv||||当官||50|245|1||||||
 e|rar kuov luov qiv||||鸡冠||50|246|1||||||0.4.0.2~
 e|muv nier tongr tongv||||竹管||50|246|1||||||
 e|muv mer naf congf||||一管竹简||50|246|1||||||
@@ -1612,7 +1602,7 @@ e|anr ngaf qif mov hanf mier xier||||咳！我怎么这么糊涂!||50|255|1|||||
 e|aiv yav hxif niev||||还要去||50|255|1||||||
 e|guof ngenf banf huar xief||||他还真有办法||50|255|1||||||0..0.1;2..4.1;3..5.1~
 e|cuov civ daf saf tef bov xiv daof banf suof lif||||屋子不大,收拾得倒还干净||50|255|1||||||0..0.2;1..3.1~
-e|nif der biev hif cef ngaf taf zif liev||||你还搬不动,何况我呢||50|255|1||||||0..0.1;2..2.1;5..8.1~
+e|nif der biev hif cef ngaf taf zif liev||||你还搬不动,何况我呢||50|255|1||||||0..0.1;5..8.1~
 e|nif har eif daf niev||||你还未去||50|255|1||||||0..0.1;1..1.1;3.2.2.1~
 e|mef sav liaov aiv mev av riv bianf daf bov||||天凉了,还是多穿点儿吧||50|255|1||||||0..0.1;3..4.1;4..5.1;8..7.1~
 e|nif hxif suov hxif tav||||你去还是不去？||50|255|1||||||0..0.1;2..2.2~
@@ -1749,7 +1739,7 @@ e|yif siv duov hanf nar||||恒久不变||50|268|1||||||0.3.0.2~
 e|dar tuov kar tongr||||横梁||50|268|1||||||
 e|wenr sar tav lir||||不说横话||50|268|1||||||3..1.1~
 e|guof laf hunr xir taif||||他很横||50|268|1||||||0..0.1;1.2.2.1;3.2.1.1~
-e|hunr zaiv mief zer zer ar dif||||横是要下雨了||50|268|1||||||2..4.1;3..3.1~
+e|hunr zaiv mief zer zer ar dif||||横是要下雨了||50|268|1||||||2.2.4.1~
 e|guof hongr huaiv enr zeif||||他横竖要来||50|268|1||||||0..0.1;1.2.1.2~
 e|sef minf panf bov guof dav luov||||横心与他拼||50|268|1||||||0.3.0.2;4..3.1~
 e|lief xinv xinv sar||||横事||50|268|1||||||0.4.0.2~
@@ -1981,7 +1971,7 @@ e|tif ngev huor lier ziv yer luof||||用镬煮猪食||50|291|1||||||0.2.1.1;2.2.
 e|af cev sir tef bif||||茶几||50|292|1||||||0.4.0.2~
 e|nav tav dar baif luor lar huf||||几乎百斤||50|292|1||||||
 e|nav tav dar daif luor lar huf||||几乎百斤||50|292|1||||||
-e|jir niev civ naf dongf ber biev xiv dianv kuv liv tiv kiev av lur||||两条腿一软,几乎摔倒||50|292|1||||||7.4.6.2~
+e|jir niev civ naf dongf ber biev xiv dianv kuv liv tiv kiev av lur||||两条腿一软,几乎摔倒||50|292|1||||||5..4.1;7.4.6.2~
 e|her har||||击鼓||50|292|1||||||0..1.1~
 e|dav luov||||袭击||50|292|1||||||
 e|luof buf souv cir||||目击||50|292|1||||||
@@ -2354,7 +2344,7 @@ e|ngenf qif xief mav sar hongr huaiv zir caiv||||有志者,事竟成||50|325|1||
 e|yer tiv||||敬神||50|325|1||||||
 e|wor hongf||||敬梅神||50|325|1||||||1..0.1~
 e|def bov niev dif wuf||||理想境界||50|325|1||||||3.2.2.2~
-e|guof tar taiv mor aov ongr bor lar||||他静坐在那儿||50|325|1||||||0..0.1;5..2.1;6.2.3.1~
+e|guof tar taiv mor aov ongr bor lar||||他静坐在那儿||50|325|1||||||0..0.1;5.2.3.1~
 e|nif naf zef guof naf zef guof ruv gar mor guf jier xif mianv jiev hxiev hxiev||||你一言,他一语,窘得他满脸通红||50|326|1||||||0..0.1;3..10.1;6..4.1;13.2.14.1~
 e|env sar naov guv luov tav duor||||不要去纠缠这件事||50|326|1||||||3.2.3.2~
 e|giev zev dav har gief tenf xief||||他们之间有过纠葛||50|326|1||||||4.2.6.2~
@@ -2434,7 +2424,7 @@ e|zuov binv xianv wur sif liaov||||天花绝迹了||50|332|1||||||1.4.2.2~
 e|puv kiv qiv||||锄橛||50|333|1||||||0.2.0.1~
 e|env nuov gef tur||||这人倔巴||50|333|1||||||0..0.1;2..2.1;3..3.1~
 e|dav pir xif yenr jinv||||分得均匀||50|333|1||||||0.2.0.1;3.2.2.2~
-e|naf xief zur mef zef daf ser kev lav gar pir liaor||||久不雨,龟裂||50|333|1||||||0.2.0.1;8.3.4.2~
+e|naf xief zur mef zef daf ser kev lav gar pir liaor||||久不雨,龟裂||50|333|1||||||0.2.0.1;3..2.1;8.3.4.2~
 e|kuv zav gaor cir||||高山峻岭||50|333|1||||||0.2.1.1~
 e|cer bongr bongr||||水峻急||50|333|1||||||0..0.1;1.2.1.2~
 e|lav mir tongf||||开门||50|334|1||||||0.3.0.2~
@@ -2462,7 +2452,7 @@ e|xianv gav ngaf nif huf niv dav har||||开头我们都在一起||50|335|1||||||
 e|zer renf buv lur||||开脱责任||50|335|1||||||0..2.1;1..3.1;2.2.0.2~
 e|paf niv nier hif taf cif liaov||||老太婆七十开外了||50|335|1||||||4.2.5.2~
 e|xiv xiv hav hav mor hanf liv siv||||说说笑笑很开心||50|335|1||||||6.2.5.2~
-e|suif dongf dongf gaf dir||||开凿隧洞||50|336|1||||||4..0.2~
+e|suif dongf dongf gaf dir||||开凿隧洞||50|336|1||||||0..2.1;1..3.1;4..0.2~
 e|cuor xief zef gaf gaf liaov||||鞋开绽了||50|336|1||||||2.3.1.2~
 e|siv tav duor nier xif tav siv||||不当用的不开支||50|336|1||||||0..2.1;6..5.2~
 e|sir tef yef mor suof lif||||把桌子揩干净||50|336|1||||||0.2.1.2~
@@ -2817,7 +2807,7 @@ e|af cif ar pov||||恋歌||50|370|1||||||
 e|pof gaf caif||||良师||50|370|1||||||
 e|xinv siv xif lanf||||良心不好||50|370|1||||||0.2.0.2~
 e|zir wuv liaov||||饭凉了||50|370|1||||||0..0.1~
-e|guof mer luf cenf der liaor||||他心里凉了||50|370|1||||||0..0.1;1..1.2~
+e|guof mer luf cenf der liaor||||他心里凉了||50|370|1||||||0..0.1;1..1.1;2..2.1~
 e|pov huor lier zir hxier wur||||、用斗量米||50|371|1||||||1.2.1.1;3.2.4.1~
 e|civ puv niev puv||||两本书||50|371|1||||||
 e|nianv huv duov cef||||两相情愿||50|371|1||||||0..0.1~
@@ -2877,7 +2867,7 @@ e|pav yiuv yev baiv||||临街||50|376|1||||||
 e|hxif||||临走||50|376|1||||||0..1.1~
 e|gav dongr ongv lianv dir||||临时借一下||50|376|1||||||0.2.0.2;3..3.1;4..4.1~
 e|nanr taf mef zer zur||||日晒雨淋||50|376|1||||||
-e|cer hxar pongf qiv tiv kiev tev||||礁石嶙嶙||50|376|1||||||3.4.2.2~
+e|cer hxar pongf qiv tiv kiev tev||||礁石嶙嶙||50|376|1||||||1.2.0.2;3.4.2.2~
 e|cur cur car car niev kuv zav liev liev||||嶙峋的山峦||50|376|1||||||0.4.0.2;5.2.3.1~
 e|songf qief taf||||鱼鳞||50|376|1||||||0..0.1~
 e|lav niev lav bir nier cuov tuv tur tuv tur||||路两旁的房子鳞次栉比||50|376|1||||||0..0.1;5..4.2;6.4.6.4~
@@ -3058,7 +3048,7 @@ e|zir aiv yav gav dongr tuor niev||||饭再闷一会儿||50|401|1||||||0..0.1;1.
 e|guof aov cair cenf der lier sar lir tav||||他闷在那儿不说话||50|401|1||||||0..0.1;1..3.1;2..4.1;6..7.1;7..6.1~
 e|guof cuov kur bor mor civ puv bav lar||||他闷在家里读书||50|401|1||||||0..0.1~
 e|cuov lav mir||||房子门||50|401|1||||||0..0.2;1.2.2.1~
-e|zaf mef xief||||关朝门||50|401|1||||||2..0.1~
+e|zaf mef xief||||关朝门||50|401|1||||||0.2.1.2;2..0.1~
 e|paof naf zif||||门炮||50|401|1||||||
 e|gongv kuof suov yev||||三门功课||50|401|1||||||
 e|cuov mir zuf hur riv||||出门打工||50|401|1||||||0.3.0.2;3..3.1;4..2.1~
@@ -3238,7 +3228,7 @@ e|zuf niev xiv cuv nier xif||||出纳||50|15|1||||||0..0.1~
 e|cuv nuov naov duor taif guof mer luv||||家里一个人也没有他心里很纳罕||50|15|1||||||4..6.2;5..8.1;6..9.2~
 e|ganv huov taf bov lav||||捺着性子||50|15|1||||||
 e|nif anr zer lar huf||||谢谢你哪!||50|15|1||||||0..2.1;3.2.3.1~
-e|tongr zif menr renf senr mor riv liev||||同志们加油干哪！||50|15|1||||||0.2.0.2;6..5.1~
+e|tongr zif menr renf senr mor riv liev||||同志们加油干哪！||50|15|1||||||0..0.1;1..1.1;6..5.1~
 e|zif buv cer mev zif daiv xir niev nier||||失败乃成功之母||50|15|1||||||
 e|wuf manr cer||||牛奶||50|15|1||||||0..0.1;1..1.1~
 e|qif qif gaov cir taif||||无可奈何||50|16|1||||||2.3.2.2~
@@ -3371,7 +3361,7 @@ e|renf senr mor civ civ tuv||||努力读书||50|30|1||||||0.2.0.2;3.3.2.2~
 e|huf niv xiev qiv siv duor||||大家要努力||50|30|1||||||0.2.0.2;2.3.3.2~
 e|luof buf yif ziv zaor liaor||||眼球结膜增生胬肉||50|30|1||||||2.2.6.2~
 e|luof buf lier bor bav||||怒目而视||50|30|1||||||0.3.0.2~
-e|mief luov liaov||||天暖了||50|31|1||||||0..0.1~
+e|mief luov liaov||||天暖了||50|31|1||||||
 e|ongv cair miv xief xiaov huiv enr qief luov lianv riv||||这儿有火快来暖和吧||50|31|1||||||2..3.1;4.2.4.1;8.3.6.2~
 e|aiv nuov sav buf xier lar||||那人发疟疾||50|32|1||||||
 e|nif env gev bov naf bief niv nier||||你往那边也挪一下||50|32|1||||||0..0.1;4..6.2~
@@ -3787,7 +3777,7 @@ e|huof lanf gav||||青布||50|69|1||||||
 e|yer kav||||看青||50|69|1||||||0..1.1;1..0.1~
 e|xinf gav banr banr nier kar kuor||||青葱的树林||50|69|1||||||0.4.0.2;5..3.1;6..4.1~
 e|cer suof lif||||水清||50|70|1||||||0..0.1;1.2.1.1~
-e|gaf mief caif||||清官||50|70|1||||||0.2.1.1~
+e|gaf mief caif||||清官||50|70|1||||||
 e|lir mor yanr huanr tar tif||||说不清||50|70|1||||||
 e|af cef huor huiv||||清茶||50|70|1||||||
 e|zanf guof tuov mor yif tiev bov luv||||把帐还清了||50|70|1||||||
@@ -3948,7 +3938,7 @@ e|sar naf zef gaov mor huf niv duov hav hav hav mor niev||||一句话把大家�
 e|cer saf giv||||热水||50|82|1||||||0..1.1~
 e|zir luov huor huif bov lav niev||||饭还热||50|82|1||||||0..0.1;1.3.2.1~
 e|saf giv saf saiv zuv gaf daov huv||||(趁)热时吃得了||50|82|1||||||0.4.3.1;5..5.1~
-e|gir gir rar rar mief zer zer hur||||(闷)热要下雨||50|82|1||||||1..3.1;2.2.1.1;4..6.1;5..5.1;7..4.1~
+e|gir gir rar rar mief zer zer hur||||(闷)热要下雨||50|82|1||||||1..3.1;2.2.1.1;4.2.6.1;7..4.1~
 e|guof nuov gir||||他发热||50|82|1||||||0..0.1~
 e|guof gir sir gir sir||||他发热||50|82|1||||||0..0.1~
 e|zir luov lianv dir||||热一下饭||50|82|1||||||0..3.1;2..1.1;3..2.1~
@@ -3957,7 +3947,7 @@ e|hanv zuov gar ngenf saf giv huv huv||||火塘上很热火||50|83|1||||||4.4.4.
 e|taf kuv wor tuf niev kav biev liev ar yav saf giv huv huv bov lav niev||||锅里的粥还挺热和||50|83|1||||||0.2.0.1;3..1.1;10.4.6.2~
 e|naor cir nuov taf liev gir sir gir sir nier||||太阳晒得人热辣辣的||50|83|1||||||0..0.2;5.4.5.3~
 e|guof piv pinr rur ar liev guf gar saf giv qiv qiv lav||||他听了批评,脸上热辣辣的||50|83|1||||||0..0.1;3..1.1;6..6.1;7..7.1;8.4.8.3~
-e|hxongf mor nuov cir zir||||长大成人||50|83|1||||||0..0.1~
+e|hxongf mor nuov cir zir||||长大成人||50|83|1||||||0..0.2~
 e|guf naf||||丢人||50|83|1||||||
 e|nuov dev huf niv gev daf nif miev gev||||人家都不怕,就你怕||50|83|1||||||0..0.1;1..1.1;2.2.2.1;4..4.1;5..3.1;6..7.1;8..8.1~
 e|nuov kuv||||人群中||50|83|1||||||0..0.2~
@@ -4111,7 +4101,7 @@ e|zav haiv jiaov jiav kiuv liaov||||酸辣子口涩了||50|98|1||||||3.2.4.1~
 e|kar kuor civ bav||||大森林||50|98|1||||||0..1.1;1..2.1;2..0.1~
 e|bef ziv kuov haor haor||||松柏森森||50|98|1||||||3.2.2.2~
 e|nuov buf||||杀人||50|98|1||||||1..0.1~
-e|tiev per har||||杀虫||50|98|1||||||
+e|tiev per har||||杀虫||50|98|1||||||0.2.1.1~
 e|nuov niev siv||||笑杀人||50|98|1||||||
 e|yanr jianv cer luof buf ngav||||肥皂水杀眼睛||50|98|1||||||2..2.1;4..3.1~
 e|duif wuv guof buf liaov||||土匪把他杀害了||50|98|1||||||0.2.0.2;2..3.1;3..4.2~
@@ -4165,7 +4155,7 @@ e|hur par cer gar hur tar hur tar mor buv nanr civ hxif niev tev ter miv rav||||
 e|qinf qinf qianv qianv niev||||闪烁其词||50|103|1||||||0.4.0.2~
 e|siv rir hur lair tair hur lair tair cir lar||||繁星闪耀||50|103|1||||||
 e|lav kav sar youf hur lair tair der luof buf souv yev||||往事又闪现在眼前||50|103|1||||||3..2.1;4.3.3.2~
-e|mief zer hur weir div lif buf dur bor||||要下雨了,快把谷子苫上||50|103|1||||||0..2.1;1..1.1;4..0.1;5.2.7.2~
+e|mief zer hur weir div lif buf dur bor||||要下雨了,快把谷子苫上||50|103|1||||||0.2.2.1;4..0.1;5.2.7.2~
 e|muv nier lanr qief||||竹扇||50|103|1||||||0.2.0.1;2.2.1.1~
 e|lav mir lav cir||||一扇门||50|103|1||||||0.2.2.1~
 e|lanr qief||||扇子扇子||50|104|1||||||0.2.0.2~
@@ -4664,7 +4654,7 @@ e|wor tar nief||||露宿||50|143|1||||||
 e|rar kongv longv pev||||鸡嗉||50|143|1||||||0..0.1;1.3.1.1~
 e|kuov kiv zef||||诉苦||50|143|1||||||
 e|gar haf tav||||上诉||50|143|1||||||
-e|zuf zuf tongr||||溯源||50|144|1||||||
+e|zuf zuf tongr||||溯源||50|144|1||||||0.3.0.2~
 e|duor xif naf guof mor gur||||溯流而上||50|144|1||||||
 e|songv def||||回溯||50|144|1||||||
 e|nuov bif kuv liv riv||||塑像||50|144|1||||||
@@ -4968,7 +4958,7 @@ e|anf nif yif haf liev wor nar huf||||我们统共六个人||50|167|1||||||0..0.
 e|jier xif zuf lier||||统统出去||50|167|1||||||0.2.0.2;2..2.1;3..3.1~
 e|hxier suov qief har bor luf||||打了三通鼓||50|167|1||||||3..0.1~
 e|pir weif nav tav huaf liaov||||发了一通牢骚||50|167|1||||||
-e|mier dif||||肚子痛||50|167|1||||||0..0.2;1..2.1~
+e|mier dif||||肚子痛||50|167|1||||||1..2.1~
 e|jief lav pir har mor pif pif liaov||||拍痛了手掌||50|167|1||||||5.2.1.1~
 e|mier luf zar huaiv kav caf||||心里真痛快||50|167|1||||||0..0.1;1..1.1;4.2.3.2~
 e|hxief mor rur||||偷听||50|168|1||||||2..1.1~
@@ -5198,7 +5188,7 @@ e|gongv zuor saf guov||||工作完结||50|182|1||||||2.2.2.2~
 e|gongv cenr saf guov||||工程完竣||50|182|1||||||2.2.2.2~
 e|qier bif wor tur hav cev taof||||碗里菜完了||50|182|1||||||0.2.0.1;4.2.2.1;6..3.2~
 e|sar rev kuor kuif mor av xir liaor||||事情完满解决||50|182|1||||||0..0.2;1.3.2.2~
-e|huf niv tongr yif||||完全同意||50|183|1||||||0.2.0.2;2.2.2.2~
+e|huf niv tongr yif||||完全同意||50|183|1||||||0.2.0.2;2..2.1;3..3.1~
 e|naiv mor zir lar niev||||今天才完事||50|183|1||||||0..0.2;2..3.2~
 e|naiv mor sar taof||||今天才完事||50|183|1||||||0..0.2;2..4.1;3..3.1~
 e|nav niev gier cif bov lav huv||||玩了一天||50|183|1||||||5..2.1~
@@ -5230,7 +5220,7 @@ e|jir par guaiv guaiv||||脚腕儿||50|184|1||||||0.2.0.1~
 e|laf tuv tur laf||||瓜蔓儿||50|184|1||||||
 e|liv tir miev naf buf xief||||地上有一汪血||50|184|1||||||0..0.1;1..1.1;2..5.1~
 e|wanv jiav kar||||汪姓||50|184|1||||||1.2.1.1~
-e|hav lier kuanr kuanr mor hxongf lav||||狗汪叫||50|184|1||||||0.2.0.1~
+e|hav lier kuanr kuanr mor hxongf lav||||狗汪叫||50|184|1||||||0.2.0.1;5..2.1~
 e|biev cer haor haor mor||||泪汪汪的||50|184|1||||||2.2.1.2~
 e|biev||||泪汪汪的||50|184|1||||||
 e|banr lanv banr lanv niev haiv civ bav||||汪洋大海||50|185|1||||||0.4.0.2;6..2.1~
@@ -5332,7 +5322,7 @@ e|tav niev liev niev kav caf||||未来日子变好||50|191|1||||||0.3.0.2;3..2.2
 e|ar zaif mier def bov xiv sar naov saf guov daf niev||||还有一桩心愿未了||50|191|1||||||8.4.6.2~
 e|qianf dif xif hav tair||||病因未详||50|191|1||||||3.2.2.2~
 e|av yif duor buv cer||||抢劫未遂||50|191|1||||||2.3.2.2~
-e|tongr yif bov daf||||未曾同意||50|191|1||||||0.2.2.2;2..1.1;3..0.1~
+e|tongr yif bov daf||||未曾同意||50|191|1||||||0..2.1;1..3.1;2..1.1;3..0.1~
 e|ongr zuof||||座位||50|191|1||||||0..0.1;1..1.1~
 e|huv||||夫||50|191|1||||||
 e|buv cuor suanv huv||||三位客人||50|191|1||||||
@@ -5353,7 +5343,7 @@ e|env div ser huanv ziv wor yer xief||||这个方子有六味药||50|191|1||||||
 e|env div qief huov av div qief huov||||畏首畏尾||50|192|1||||||
 e|sav xir giev sir sar||||畏寒||50|192|1||||||
 e|naf bief duov qief huov daf||||无所畏惧||50|192|1||||||3.2.2.2~
-e|ser pier bif laf||||胃肠||50|192|1||||||0.2.0.1~
+e|ser pier bif laf||||胃肠||50|192|1||||||
 e|aiv nif kir bov hxif||||喂你上哪儿去||50|192|1||||||1..1.1~
 e|xief xief nongv||||喂牲口||50|192|1||||||
 e|manr av||||喂奶||50|192|1||||||0..1.1;1..0.1~
@@ -5361,10 +5351,10 @@ e|xief xief nongv||||喂养牲口||50|192|1||||||2..0.2~
 e|weif jiav kar||||姓魏||50|192|1||||||1.2.0.1~
 e|cer ongv biev lav rev||||温水||50|192|1||||||0..1.1~
 e|ref luov lianv dir||||把酒温一下||50|192|1||||||0..1.1;2..3.1;3..4.1~
-e|mief luov huor huif||||天气温和||50|192|1||||||0..0.1;1.3.2.2~
+e|mief luov huor huif||||天气温和||50|192|1||||||1.3.2.2~
 e|sar lir af ref bier beiv||||说话温和||50|192|1||||||0..1.1;1..0.1~
 e|kav biev liev aiv yav saf giv saf saiv bov lav niev xiaov huiv gaf daov huv lav||||粥还温和呢,快喝吧||50|192|1||||||5.4.2.2;12.2.6.1~
-e|mief luov huv luov haiv||||天气温暖||50|192|1||||||0..0.1;1.4.2.2~
+e|mief luov huv luov haiv||||天气温暖||50|192|1||||||1.4.2.2~
 e|pav sar civ civ||||汉语文||50|193|1||||||1.3.1.2~
 e|miv suanv||||文火||50|193|1||||||0..1.1~
 e|wenr jiar kar||||姓文||50|193|1||||||1.2.0.1~
@@ -5516,7 +5506,7 @@ e|tav miev wuv||||息怒||50|205|1||||||0.3.0.2~
 e|riv hiv sir jief||||作息时间||50|205|1||||||2..2.2~
 e|env sar nif pef tiv kev liar tar tif||||这事你不该息肩||50|206|1||||||0..0.1;1..1.1;2..2.1~
 e|pur lir pur lir mor ref suv suv lar huf||||淅沥地开始刮风了||50|206|1||||||0.4.0.2;5.2.6.1~
-e|sir sir sair sair mor mief zer zer lar huf||||淅沥地开始下雨了||50|206|1||||||0.4.0.2;5..6.1;6..5.1~
+e|sir sir sair sair mor mief zer zer lar huf||||淅沥地开始下雨了||50|206|1||||||0.4.0.2;5.2.6.1~
 e|kuov xiev nier||||可惜||50|206|1||||||0.3.0.2~
 e|pof gaf dev mier luf af qiev tav cer mor xiaof senv sif||||老师们怀着惜别的心情欢送同学||50|206|1||||||0.2.0.2~
 e|guof yer riv xiev qiv siv tav cer||||他干活惜力||50|206|1||||||0..0.1~
@@ -5545,7 +5535,7 @@ e|dav laor||||嬉戏||50|207|1||||||
 e|gier cif||||嬉闹||50|207|1||||||
 e|bov lir dev xir xir haor haor mor songv kuov diuv||||孩子们嬉笑着回来了||50|207|1||||||0.3.0.3;3.4.3.2;10..7.2~
 e|xir xir sair sair mor naiv xir xiev lar||||窸窣地什么在爬||50|207|1||||||0.4.0.2;7..6.1;8..5.1~
-e|zuov mief lief bov xiv||||天锡良缘||50|208|1||||||1..0.1~
+e|zuov mief lief bov xiv||||天锡良缘||50|208|1||||||
 e|zaov guv dev naor mef suf||||晨曦||50|208|1||||||
 e|gunf duor af hxif||||自习||50|208|1||||||0.4.0.2~
 e|jinv duov siv||||习用||50|208|1||||||
@@ -5587,7 +5577,7 @@ e|nier hxief hxier||||遐龄||50|210|1||||||
 e|bar tir lav bir||||下方||50|210|1||||||0.2.0.2~
 e|kar mongr jir tar||||树下||50|210|1||||||0.2.0.1~
 e|jief pov||||下班||50|210|1||||||
-e|mief zer zer||||下雨||50|210|1||||||0..1.1;1..0.1~
+e|mief zer zer||||下雨||50|210|1||||||0.2.1.1~
 e|suf suf zif||||下雪||50|210|1||||||0.3.0.2~
 e|xiev qiv siv||||下力||50|210|1||||||0.2.1.1~
 e|av liev liev||||下蛋||50|210|1||||||0..0.1;1..1.1~
@@ -5634,7 +5624,7 @@ e|av ser ziv giev jief duov bier||||谁先下手||50|212|1||||||0.2.0.1;4..3.1;5
 e|buv af siv cer dar||||新船下水||50|212|1||||||0..1.1;3..3.1;4..2.1~
 e|wuf mor niev||||牛下水||50|212|1||||||0..0.1;1.2.1.2~
 e|guof lir jif av liev mev tair zir dar||||他讲完就下台||50|213|1||||||0..0.1;1..1.1;2..2.1;6..5.1;8..4.1~
-e|guof gaf mief riv daof biv lier bor lar huf||||他没当官了,下台了||50|213|1||||||0..0.1;1.2.3.1;5.2.6.2~
+e|guof gaf mief riv daof biv lier bor lar huf||||他没当官了,下台了||50|213|1||||||0..0.1;5.2.6.2~
 e|kuv zav dar tir||||山下头||50|213|1||||||0.2.0.1~
 e|ar bar jir tar||||岩板下头||50|213|1||||||2.2.2.2~
 e|bar tir civ civ bav||||看下文||50|213|1||||||0.4.1.2;4..0.1~
@@ -5760,7 +5750,7 @@ e|anf nianv huv dav zer||||我俩相象||50|222|1||||||
 e|nuov bif kuv liv riv bov xiv||||塑像||50|223|1||||||
 e|guof niev af mongf qief kuof guov niev ar kuov||||他的面貌像他哥哥||50|223|1||||||0..0.1;4.2.4.1;8.2.6.2~
 e|liur hur lanr dav zer hanf rev kuif niev nuov||||像刘胡兰这样的英雄人物||50|223|1||||||3.2.0.1;5..4.2~
-e|mief zer zaif zer nar||||像要下雨||50|223|1||||||0..3.1;1..2.1;3.2.0.1~
+e|mief zer zaif zer nar||||像要下雨||50|223|1||||||0.2.3.1;3.2.0.1~
 e|guof hanf lar lir aiv baif nuov zer lar||||他这样说还像话?||50|223|1||||||0..0.1;1..1.2;3..3.1;6.3.5.2~
 e|env civ civ hxaf bov xiv zer kuor kuif||||这笔字写得挺像样儿像样儿||50|223|1||||||3..3.1;6.3.9.3~
 e|xiaov jiav kar||||肖姓||50|223|1||||||1.2.1.1~
@@ -6115,7 +6105,7 @@ e|sir kuv||||熏制腊肉||50|249|1||||||1..0.2~
 e|ref jier rev rev||||醉醺||50|249|1||||||1..0.1;2..1.1~
 e|hiv div nar nuov dev||||寻常人家||50|249|1||||||0.3.0.2;3..2.1;4..3.1~
 e|yer biv lier niv mor niv||||寻觅失物||50|249|1||||||0.3.2.2;3..0.1;5..1.1~
-e|jiv lar niv zuf zuf tongr||||寻根溯源||50|249|1||||||0.3.0.2~
+e|jiv lar niv zuf zuf tongr||||寻根溯源||50|249|1||||||0.3.0.2;3.3.2.2~
 e|yer niv mor niv||||寻找物||50|249|1||||||1..0.1;3..1.1~
 e|zuof huof lav huov mor qiv lier bor sif sif||||迅猛进攻||50|249|1||||||0.4.0.2~
 e|qiur der songv kuov xief||||迅速回来||50|250|1||||||0.2.0.2;2..2.1;4..3.1~
@@ -6237,7 +6227,7 @@ e|tav niev niev sar tav niev lir luof buf souv niev sar danv jinv||||以后的�
 e|luof buf jianv||||眼光锐利||50|258|1||||||0.2.0.2~
 e|nuov dev caf guof luof buf gir||||别人好,他眼红||50|258|1||||||0.2.4.1;2..2.1;4.3.5.2~
 e|kuov bav menf luof buf kav puv pur||||头昏眼花||50|258|1||||||
-e|mief bav bor mor sur ar dir xur||||天眼看就要亮了||50|258|1||||||0..0.1;1.3.1.2;4..5.1~
+e|mief bav bor mor sur ar dir xur||||天眼看就要亮了||50|258|1||||||1.3.1.2;4..5.1~
 e|af nif luof buf bav bor mor yer gar sir tar tif||||我们不能眼看着庄稼干死||50|258|1||||||4..5.1;5..6.1;7..7.2;9..10.1~
 e|naf pev nief daf luof buf dongr gaf cir bor lar huf||||一夜未睡,眼眶都陷下去了||50|258|1||||||2..3.1;4.2.5.2~
 e|guof luof buf baiv duiv xiv taif nuov bav duor caiv xir henv||||他眼力不错,很能识人||50|258|1||||||0..0.1;5.2.6.1;11..7.1~
@@ -6289,14 +6279,14 @@ e|cuv nongv zef hur||||养家糊口||50|262|1||||||0..1.1;1..0.1;2..3.1;3..2.1~
 e|laov gav dev nongv mor af sif||||养老送终||50|262|1||||||3.4.2.2~
 e|suov tir siv ngar||||身上痒||50|262|1||||||0..0.1;1..1.1~
 e|yanv pav gav kav xif nanf||||怏怏不乐||50|262|1||||||0.3.0.2~
-e|af mongf zer nanr||||样式||50|262|1||||||
+e|af mongf zer nanr||||样式||50|262|1||||||0.4.0.2~
 e|af sif kuv liv niev||||新样儿的||50|262|1||||||0.2.0.1~
 e|niev nongv yir daf guof aiv yav xianv gav dav zer||||两年没见,他还是那个样样儿||50|262|1||||||2..3.1;4..5.1;5.2.6.2~
 e|hav cev rev yer||||四样儿菜||50|262|1||||||0.2.3.1~
 e|guov niev gongv kuov yif siv huf nif caf||||他的功课样儿都好||50|262|1||||||0..0.1;1..1.1;6.2.6.1;8..7.1~
 e|yer dev yer lav nav yer nav siv huf niv xief||||各样货物俱全||50|262|1||||||0..3.1;1..2.1;8.3.4.2~
 e|ser kiev af mongf||||样板田||50|262|1||||||2.2.0.2~
-e|af mongf bav liev naiv mief zer zeif||||看样子今天要下雨||50|262|1||||||0.2.1.2;2..0.1;4..3.2;5..7.1;6..6.1~
+e|af mongf bav liev naiv mief zer zeif||||看样子今天要下雨||50|262|1||||||0.2.1.2;2..0.1;4..3.2;5.2.7.1~
 e|luor liv hur tier hur tier||||荡漾||50|262|1||||||
 e|env hav cev cer nav suv cuv xir rir liaov huf niv bef mor zuf diuv||||这碗汤盛得大满,都漾出来了||50|262|1||||||0..0.1;5..1.1;10.2.8.1;14..10.1;15..11.2~
 e|bov lir manr kur xif rir liaov manr pif liaov||||孩子吃多了,漾奶了||50|263|1||||||0.2.0.2;5..3.1~
@@ -6318,7 +6308,7 @@ e|jief yaf||||摇手||50|264|1||||||0..1.1;1..0.1~
 e|cav yer luor||||摇纺车||50|264|1||||||0..1.2;1.2.0.1~
 e|hav lier lier pongf xier||||狗摇摆尾巴||50|264|1||||||0.2.0.1;2.2.3.2;4..1.2~
 e|buv cer gar haf qiv qir lanv lanv||||船在水上摇摆||50|264|1||||||0..0.1;1..2.1;2..1.1;3..3.1;4.4.4.2~
-e|siv siv buf longf lav huv||||牙齿摇动了||50|264|1||||||0.2.0.2~
+e|siv siv buf longf lav huv||||牙齿摇动了||50|264|1||||||0.2.0.2;2.2.2.2~
 e|kar tongr rif riv||||摇撼柱子||50|264|1||||||0.2.2.2;2.2.0.2~
 e|nief nief kuiv wor tongr wor tuf nief bov lav||||婴儿在摇篮里睡觉||50|264|1||||||3.2.3.2;6..5.1;7..6.2~
 e|guof jief qiv qir lar yer puv tav bor||||他在摇手,不要买东西||50|264|1||||||0..0.1;1.3.2.2;4..1.1;5..8.2;6..7.1;7..5.2~
@@ -6432,8 +6422,8 @@ e|niv bov dianr dianr kuiv nav pir||||给你分一点儿||50|272|1||||||0..1.1;2
 e|naf bief naf bief mor zanv||||一点一滴的积累||50|272|1||||||0.4.0.4~
 e|hongr huaiv renf senr mor gongv zuor riv bov||||一定要努力工作||50|272|1||||||0.2.0.2;2.2.3.2~
 e|af hxif niev cenr jir jief guf naf bief yir liaor||||学习已获得一定成绩||50|272|1||||||0.2.0.2;3..7.1;4..8.1;7..5.1;8..6.1~
-e|env bov lir naf dongf liev mev zif hur||||这孩子一动儿就哭||50|272|1||||||0..0.1;1.2.1.2;3.3.3.2;7..7.1~
-e|env bov lir naf dongf dev zif tav||||这孩子一动儿不哭||50|272|1||||||0..0.1;1.2.1.2;3.3.3.2~
+e|env bov lir naf dongf liev mev zif hur||||这孩子一动儿就哭||50|272|1||||||0..0.1;1.2.1.2;3..3.1;4..4.1;7..7.1~
+e|env bov lir naf dongf dev zif tav||||这孩子一动儿不哭||50|272|1||||||0..0.1;1.2.1.2;3..3.1;4..4.1~
 e|nav nongv nav sav niev civ kav zuv banf yev liaov||||一年一度的春节又到了||50|272|1||||||2..2.1;3..3.1;5..5.2;9..8.1~
 e|guof civ tuv daf naf qief duor bor lar||||他一度失学||50|272|1||||||0..0.1;4..1.1;5..2.1~
 e|gier nav tiv kuov luov civ nier||||这一端大||50|272|1||||||1.4.1.2;5..3.1~
@@ -6531,7 +6521,7 @@ e|naf dongf liev miev yir mor lir mor zuf||||一针见血地说出||50|279|1||||
 e|naf xief lir naf xief niev||||说一阵笑一阵||50|279|1||||||0..1.1;1..2.1;2..0.1;3..4.1;4..5.1~
 e|cur cur mor hxif||||一直走||50|279|1||||||0.2.0.2;3..2.1~
 e|mief zer yif siv naf pief nav niev zer bor luv||||雨一直下了一天一夜||50|279|1||||||0.2.0.1;2..1.1;3..2.1;4..7.1;5..8.1;6..5.1;7..6.1~
-e|yif siv tongr yif||||一致同意||50|280|1||||||0..0.1;1..1.1;2.2.2.2~
+e|yif siv tongr yif||||一致同意||50|280|1||||||0..0.1;1..1.1;2..2.1;3..3.1~
 e|riv xiv dav zer||||行动一致||50|280|1||||||2.2.2.2~
 e|siv bav civ bav||||大衣||50|280|1||||||2..0.1~
 e|naf def zaf||||洗衣||50|280|1||||||
@@ -6577,7 +6567,7 @@ e|yanr minr yanr cuov zav||||圆明园遗址||50|283|1||||||3.2.3.2~
 e|jinv jianv ngav liev pov taov||||争论不已||50|283|1||||||4..3.1;5..2.1~
 e|sir jianv lav kav lur||||时间已过||50|283|1||||||0.2.0.2~
 e|pur lur tair der lier yir daf||||已忽不见||50|283|1||||||3.2.0.1;5..3.1;6..2.1~
-e|mief nar yef lur guof aiv yav jief pov daf||||天已经黑了,他还没收工||50|283|1||||||0..0.1;1.2.3.1;3..1.2;4..6.1;7..10.1;8..9.1~
+e|mief nar yef lur guof aiv yav jief pov daf||||天已经黑了,他还没收工||50|283|1||||||1.2.3.1;3..1.2;4..6.1;7..10.1;8..9.1~
 e|muf zuv niev nuov youv kav lur zuv dav dav zer daof||||今天的农村跟已往不一样||50|283|1||||||5.3.6.2;8..5.1;9.2.9.2~
 e|peiv huor lier av ziv yinr||||以少胜多||50|283|1||||||
 e|sir jier ngar bor xif tiv||||以待时机||50|283|1||||||
@@ -6691,7 +6681,7 @@ e|lav cuov||||引路||50|290|1||||||0..1.1;1..0.1~
 e|civ kiv tav miv tif||||用纸引火||50|290|1||||||3..3.1~
 e|guof enr sar naf zef duv mor huf niv bev niev av diuv||||他这一句话,引得大家笑起来||50|290|1||||||0..0.1;2..4.1;4..2.2;7.2.8.2~
 e|ref cuov mor duor||||引流脓||50|290|1||||||1..0.1;3..1.1~
-e|mef hxongr mef tav||||殷其雷||50|290|1||||||1..0.1~
+e|mef hxongr mef tav||||殷其雷||50|290|1||||||0.2.2.1~
 e|hxief mor manr||||隐瞒||50|290|1||||||
 e|yiur jir duif ongv bav kav ruov wof tuf kur bor lar||||游击队隐蔽在高梁地里||50|290|1||||||7.2.9.1;9..3.2;10.2.5.1~
 e|guof yev lur||||他隐藏起来了||50|290|1||||||0..0.1;1..1.2;2..3.2~
@@ -6812,7 +6802,7 @@ e|tiv bor zuov ar||||有待结婚||50|299|1||||||0..1.1;1..0.1;3..2.2~
 e|jief miv tir hif zif nav sav hxier nav sav zongv||||十个指头有的长有的短||50|299|1||||||0.3.2.2;5.2.4.2;8.2.7.2;10..9.1~
 e|pav yiuv nuov gaiv dir gaiv||||街上人有的是||50|299|1||||||3.3.3.3~
 e|af hxif tir bor lar||||学习有得||50|299|1||||||0.2.0.2;2.3.2.2~
-e|mer luf zuor zuor huiv xief||||心里有底||50|299|1||||||0..0.2;2.4.2.2~
+e|mer luf zuor zuor huiv xief||||心里有底||50|299|1||||||0..0.1;1..1.1;2.4.2.2~
 e|ngaf kuov bav naf bief dif||||我头有点痛||50|299|1||||||0..0.1;3..3.1;4..2.1;5..4.1~
 e|taf kuv wor tuf zir av wuv aiv yav naf bief xief niev||||锅里还有点剩饭||50|299|1||||||0.2.0.1;3..1.1;9.4.3.2~
 e|lenv taof xiv caf div caf gav||||领导有方||50|299|1||||||3.4.2.2~
@@ -6925,7 +6915,7 @@ e|sir ker car biv tiaov||||草原||50|310|1||||||
 e|guof xianv gav niev yer riv sev bav||||他原本是干庄稼活的||50|310|1||||||0..0.1;1.3.1.2;4..5.2;5..4.1~
 e|guof xiaov der qif mav er xif lav ar yav hxif daf niev||||他不知什么原故还没有来||50|310|1||||||0..0.1;1..1.2;3..3.2;5.2.5.2;11..7.3~
 e|xianv gav niev lanr canr pov jiev ongr zuf lanr canr minr nganv zenf||||原籍坡脚,现籍民安镇||50|310|1||||||
-e|guof aiv yav xianv gav niev lanr canr ongr bor lar niev||||他还住在原来的地方||50|310|1||||||0..0.1;3.2.4.2;6.2.7.2;9.2.3.1~
+e|guof aiv yav xianv gav niev lanr canr ongr bor lar niev||||他还住在原来的地方||50|310|1||||||0..0.1;3.2.4.2;6.2.7.2;8.2.3.1~
 e|xianf jiv liev nif suov||||原来是你||50|310|1||||||0.3.0.2;3..3.1~
 e|guof buf siuf ngaf aiv yav guof mer piev bov lav||||他不对,我还是原谅他||50|310|1||||||0..0.1;3..4.1;4.2.5.2;6..9.1;7.2.7.2~
 e|qiv tur hxaf bov xiv||||原始记录||50|310|1||||||0.2.0.2~
@@ -6997,4 +6987,14 @@ e|gaov gav car kuv zav lav kav||||越过高山||50|315|1||||||3.2.3.1~
 e|wenr jianf bav||||阅文件||50|315|1||||||0..1.1;1..2.1~
 e|wenr jianf bav bor tuv||||阅读文件||50|315|1||||||0..2.1;1..3.1;2..0.1;4..1.1~
 e|kuov bav ruv sav||||头晕||50|315|1||||||
-e|nuov dev lir guof baif lir||||人晕厥亦晕厥||50|315|1||||||`);
+e|nuov dev lir guof baif lir||||人晕厥亦晕厥||50|315|1||||||
+e|huiv jiv mef lav ongr kav taov liev rav lav||||飞机在晕厥上层飞||50|315|1||||||
+e|env mef lav hxongr bav liev mef zer xief dav zer zer nar||||看这云头像有雨的样子||50|316|1||||||0..1.1;1.3.2.2;4..0.1;6.2.6.1;9.2.4.1~
+e|luof buf lav kav niev mef lav hxongr kiev kar||||过眼云烟||50|316|1||||||
+e|guof civ puv af sif qianf huaf naf buf tuv bov lav huv mer luf huof huof nier tir bor lar||||他读了不少新书,很有心得云云||50|316|1||||||0..0.1;1.4.5.2;7..4.1;8..3.1;9..1.1;15.3.12.2~
+e|af daf civ bor xif nganr huof daf||||颜色涂得不匀||50|316|1||||||0.2.0.2;5.2.5.1~
+e|dav pir bor siv||||匀着用||50|316|1||||||0.2.0.1;3..2.1~
+e|civ civ hxaf bov xiv dav zer div dav zer div||||字写得很匀称||50|316|1||||||2..1.1;8.3.4.2~
+e|ser kiev yanv||||耘||50|316|1||||||
+e|puv kiv huor lier liv puf||||拿耘锄除草||50|316|1||||||0.2.1.2;2.2.0.1~
+e|cef daf||||不允||50|316|1||||||`);
