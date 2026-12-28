@@ -97,3 +97,5 @@
 }
 .cl { color: var(--muted); font-size: .84rem; text-decoration: underline; text-underline-offset: 3px; }
 [hidden] { display: none !important; }
+
+.ours { margin-left: 4px; color: #737373; font: 400 .76rem var(--sans); white-space: nowrap; }

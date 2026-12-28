@@ -7,6 +7,7 @@
     const c = line.split('|'), r = {i: rows.length};
     COL.forEach((n, i) => r[n] = c[i]);
     r.s = +r.s; r.pl = +r.pl; r.t = r.t === '' ? -1 : +r.t; r.sp = r.sp === '' ? -1 : +r.sp;
+    r.te = +r.inf & 6; r.inf = +r.inf & 1; // te: 2 = English added by this site, 6 = the same, meaning uncertain
     rows.push(r);
   }
   const VAR = window.CORPUS_VARIANTS.split('\n').map(l => { const [zh, f] = l.split('|'); return {zh, forms: f.split(',')}; });
@@ -138,13 +139,14 @@
     // One translation, in the language of the page or of the search. The other one (.more) shows when the
     // three-language switch is on, and always when the search is not in the language of the page.
     const main = m === 'zh' || m === 'en' ? m : zh || !r.e ? 'zh' : 'en', other = main === 'zh' ? r.e : r.z, extra = !h || m === 'tj' || (m === 'zh') === zh;
-    const line = (l, c) => `<span class="${c}" lang="${l === 'zh' ? 'zh-Hans' : 'en'}">${l === 'zh' ? NZ() : NE()}</span>`;
+    const line = (l, c) => `<span class="${c}" lang="${l === 'zh' ? 'zh-Hans' : 'en'}">${l === 'zh' ? NZ() : NE() + ours(r)}</span>`;
     tr = line(main, 't1') + (other ? line(main === 'zh' ? 'en' : 'zh', extra ? 't2 more' : 't2') : '');
     if (h && m === 'tj' && (st.sort === 'r' || st.sort === 'l')) { let [a, b] = h; if (s !== r[f]) { const w = r[f].slice(a, b); a = flat(r[f].slice(0, a)).length; b = a + w.length; }
       top = `<span class="kw"><span><span>${esc(s.slice(Math.max(0, a - 120), a))}</span></span><mark>${esc(s.slice(a, b))}</mark><span>${esc(s.slice(b, b + 150))}</span></span>`; }
     else top = `<span class="pl">${!h ? cut(r.d, 170) : m === 'tj' ? near(r.d, S.d, 70, 90) : near(r.d, S.d, 60, 80)}</span>`;
     return `<div class="co-row" data-n="${n}"><button type="button" aria-expanded="false">${top}${tr}<span class="src">${esc([short(r), place(r)].filter(Boolean).join(' · '))}</span></button></div>`;
   }
+  const ours = r => r.te ? ` <small class="ours" lang="${zh ? 'zh-Hans' : 'en'}">${r.te & 4 ? L('site translation, uncertain', '本站补译，存疑') : L('site translation', '本站补译')}</small>` : '';
   const short = r => r.k === 't' ? title(r.t) : source(r.s);
   function origLabel(r) { return r.inf ? L('Written with Chinese characters in the book', '原书用汉字注音') : /[\u3400-\u9fff]/.test(r.o) ? L('Book', '原书') : /[ɑ-ʯⁿ⁰¹²³⁴⁵]/.test(r.o) ? L('Original IPA', '原书国际音标') : L('Original spelling', '原书写法'); }
   function body(r, h, big) {
@@ -153,7 +155,7 @@
     if (r.o) s += `<p class="orig"><small>${origLabel(r)}</small>${esc(r.o)}</p>`;
     const g = zh || !E.length ? Z : E;
     if (g.length && g.length === W.length) s += `<div class="gl">${W.map((w, i) => `<span${on[i] ? ' class="on"' : ''}><b>${esc(w.replace(/,$/, ''))}</b>${esc(g[i] === '_' ? '' : g[i].replace(/·/g, ' ')) || '&nbsp;'}</span>`).join('')}</div>`;
-    const tz = r.z && `<p class="tr" lang="zh-Hans" style="white-space:pre-line">${mark(r.z, S.z).replace(/ \/ /g, '\n')}</p>`, te = r.e && `<p class="tr" lang="en" style="white-space:pre-line">${mark(r.e, S.e).replace(/ \/ /g, '\n')}</p>`;
+    const tz = r.z && `<p class="tr" lang="zh-Hans" style="white-space:pre-line">${mark(r.z, S.z).replace(/ \/ /g, '\n')}</p>`, te = r.e && `<p class="tr" lang="en" style="white-space:pre-line">${mark(r.e, S.e).replace(/ \/ /g, '\n')}${ours(r)}</p>`;
     return s + (zh ? (tz || '') + (te || '') : (te || '') + (tz || ''));
   }
   function detail([r, h]) {
@@ -170,7 +172,7 @@
     const w = st.q.trim(); $('#co-count').innerHTML = w ? L(`<strong>${nf(H.length)}</strong> sentences with “${esc(w)}”`, `有“${esc(w)}”的句子 <strong>${nf(H.length)}</strong> 条`) : L(`<strong>${nf(H.length)}</strong> sentences`, `共 <strong>${nf(H.length)}</strong> 条`);
     if (cur.mode === 'zh' && H.length) { const n = H.filter(h => h[0].e).length; $('#co-count').innerHTML += L(` · ${nf(n)} with English`, `，其中 ${nf(n)} 条有英文译文`); }
     $('#co-sort').parentNode.hidden = !w; bar();
-    $('#co-list').innerHTML = H.length ? H.slice(0, st.n).map(rowHtml).join('') : `<p class="co-empty">${L('Nothing found. Try the word without its tone letter, clear a filter, or search in Chinese.', '没有找到。可以去掉声调字母再搜，减少筛选条件，或者换成中文搜。')}${cur.mode === 'en' ? ' ' + L('Only some sentences have an English translation so far.', '目前只有一部分句子有英文译文。') : ''}</p>`;
+    $('#co-list').innerHTML = H.length ? H.slice(0, st.n).map(rowHtml).join('') : `<p class="co-empty">${L('Nothing found. Try the word without its tone letter, clear a filter, or search in Chinese.', '没有找到。可以去掉声调字母再搜，减少筛选条件，或者换成中文搜。')}</p>`;
     more();
   }
   // what is switched on, shown as removable tags; everything else stays behind one button
@@ -209,7 +211,7 @@
     const tot = rows.length, syl = {}; let all = 0; rows.forEach(r => { const k = sylls(r).length; syl[typeOf(r)] = (syl[typeOf(r)] || 0) + k; all += k; });
     const tab = (head, body) => `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`, bar = n => `<td class="b"><i style="width:${Math.max(.5, n / tot * 100)}%"></i></td>`, pc = n => (n / tot * 100).toFixed(1) + '%';
     const spoken = ['talk'].reduce((a, t) => a + cT[t], 0), un = tot - Object.values(cC).reduce((a, b) => a + b, 0);
-    $('#p-about').innerHTML = `<div class="co-about"><h2>${L('How each sentence is kept', '每句话怎样记录')}</h2><p>${L('The original transcription is copied as printed. The draft spelling is a separate layer, so the two can always be compared. Page, place, year and speaker are given where the source names them, and left out where it does not.', '原书记音照原样保留，草案拼写另放一层，随时可以对照。页码、地点、年份和讲述人照出处写，出处没有写的就空着。')}</p>
+    $('#p-about').innerHTML = `<div class="co-about"><h2>${L('How each sentence is kept', '每句话怎样记录')}</h2><p>${L('The original transcription is copied as printed. The draft spelling is a separate layer, so the two can always be compared. Page, place, year and speaker are given where the source names them, and left out where it does not.', '原书记音照原样保留，草案拼写另放一层，随时可以对照。页码、地点、年份和讲述人照出处写，出处没有写的就空着。')}</p><p>${L(`English marked “site translation” is not from the source (${nf(rows.filter(r => r.te).length)} sentences). It was machine-translated from the Chinese for this site and has not been checked sentence by sentence; doubtful ones are marked “uncertain”.`, `标着“本站补译”的英语不是出处里的，是本站按中文译文用 AI 翻译补上的，共 ${nf(rows.filter(r => r.te).length)} 条，没有逐句人工核对。拿不准的标着“存疑”。`)}</p>
     <h2>${L('By kind', '按类别')}</h2>${tab(`<th>${L('Kind', '类别')}</th><th class="n">${L('Sentences', '条数')}</th><th class="n">${L('Syllables', '音节')}</th><th class="n">${L('Share', '占比')}</th><th class="b"></th>`, Object.keys(TYPE).filter(t => cT[t]).map(t => `<tr><td>${TYPE[t][zh ? 1 : 0]}</td><td class="n">${nf(cT[t])}</td><td class="n">${nf(syl[t])}</td><td class="n">${pc(cT[t])}</td>${bar(cT[t])}</tr>`).join('') + `<tr><td><strong>${L('Total', '合计')}</strong></td><td class="n"><strong>${nf(tot)}</strong></td><td class="n"><strong>${nf(all)}</strong></td><td class="n"></td><td class="b"></td></tr>`)}
     <h2>${L('By county', '按县')}</h2>${tab(`<th>${L('County', '县')}</th><th class="n">${L('Sentences', '条数')}</th><th class="n">${L('Share', '占比')}</th><th class="b"></th>`, Object.keys(CTY).map(c => `<tr><td>${zh ? c : CTY[c]}</td><td class="n">${nf(cC[c])}</td><td class="n">${pc(cC[c])}</td>${bar(cC[c])}</tr>`).join('') + `<tr><td>${L('Several counties, or not stated', '几个县一起记，或出处没写')}</td><td class="n">${nf(un)}</td><td class="n">${pc(un)}</td>${bar(un)}</tr>`)}
     <h2>${L('What is still thin', '还缺什么')}</h2><p>${L(`Dictionary examples were written or chosen by the compilers to show a word, so they are counted apart from recorded speech. Only ${nf(spoken)} sentences (${pc(spoken)}) come from recordings of people talking. Guzhang and Baojing have far less than Longshan. Ordinary conversation between people who know each other is what the corpus needs most.`, `词典例句是编者为了说明一个词而写的或选的，所以和录音讲话分开统计。来自录音讲述和对话的只有 ${nf(spoken)} 条，占 ${pc(spoken)}。古丈和保靖的材料比龙山少得多。现在最缺的是熟人之间平常说话的录音。`)}</p>
