@@ -60,7 +60,7 @@
         // Same drawing as images/ridges.svg, in its 1000 x 500 units.
         // step(i): offset of line i. wave: [height, wavelength, speed, shift per line].
         // lines: enough of them to run on under the layer in front, so no empty dark patch shows between.
-        // slide: how far the layer glides left and right; nearer layers glide further.
+        // slide: how far the layer glides left and right in the calm version; nearer layers glide further.
         const DARK = "#161616";
         const layers = [
           { start: [-50, 355], curve: [160,359,283,290,344,278, 405,266,439,247,490,207, 541,167,542,193,567,166, 592,139,609,139,644,171, 679,203,693,181,736,215, 779,249,813,302,1090,272],
@@ -98,9 +98,6 @@
         const RISE = 5.5;   // seconds for the moon to come up
         // Livelier on phones, where the picture is small.
         const phone = matchMedia("(max-width: 650px)");
-        // Larger screens: the ridges travel left, right and back in GLIDE seconds. Their own ripples stay slower
-        // and lower than that, so the land seems to pass by and not to change its shape.
-        const GLIDE = 18, REACH = 1.35;
         const moonSize = () => phone.matches ? 73 : 58;
         // Every visit is different: chance() picks new values each time the page loads.
         const chance = (from, to) => from + Math.random() * (to - from);
@@ -126,6 +123,20 @@
         }
         const glideStart = chance(0, 1);
 
+        // Larger screens: neighbouring layers always pull in opposite directions, from the farthest ridge to the
+        // water in front. They share one beat, dealt out anew on each visit, but turn at slightly different moments
+        // and cover different distances, so no two go at the same speed. The ripples stay slow and low, so the land
+        // seems to pass by and not to change its shape. Past 200 the ends of the curves come into view.
+        const beat = chance(17, 23);
+        const TRAVEL = [[75, 105], [105, 150], [90, 130], [140, 185]].map((reach, i) => ({
+          reach: chance(...reach),
+          seconds: beat,
+          second: beat * chance(.38, .47),
+          start: glideStart + i / 2 + chance(-.06, .06),
+          secondStart: chance(0, 1),
+          pace: chance(.25, .45) * (Math.random() < .5 ? -1 : 1)
+        }));
+
         const GAP = () => phone.matches ? 56 : 4;     // least distance in px between the moon and the bar with the switches
         const MOON_X = 655;
         const header = document.querySelector(".site-header");
@@ -144,7 +155,10 @@
               pace
             };
           } else if (reduced.matches) move = { x: -layer.slide * swing(26, glideStart), y: 0, wave: .6, pace: .4 };
-          else move = { x: -layer.slide * REACH * swing(GLIDE, glideStart), y: 0, wave: .6, pace: .3 };
+          else {
+            const { reach, seconds, second, start, secondStart, pace } = TRAVEL[layers.indexOf(layer)];
+            move = { x: reach * (.9 * swing(seconds, start) + .1 * swing(second, secondStart)), y: 0, wave: .6, pace };
+          }
 
           // Keep most of the moon in view: a ridge that would climb past it sinks, gently, instead.
           if (layer.solid) {

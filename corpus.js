@@ -134,13 +134,15 @@
       if (/[a-z]/i.test(x)) { while (i && i < a && !/\s/.test(x[i - 1])) i++; while (k < x.length && k > b && !/\s/.test(x[k])) k--; }
       while (i && i < x.length && /\d/.test(x[i]) && /\d/.test(x[i - 1])) i--;
       return (i ? '…' : '') + mark(x, H, i, k, flat) + (k < x.length ? '…' : ''); };
-    const NZ = () => near(r.z, S.z, 26, 40), NE = () => near(r.e, S.e, 50, 90), tz1 = () => zh || !r.e ? NZ() : NE();
-    if (h && m === 'tj' && !(st.sort === 'r' || st.sort === 'l')) { top = `<span class="pl">${near(r.d, S.d, 70, 90)}</span>`; tr = `<span class="t1">${tz1()}</span>`; }
-    else if (h && m === 'tj') { let [a, b] = h; if (s !== r[f]) { const w = r[f].slice(a, b); a = flat(r[f].slice(0, a)).length; b = a + w.length; }
-      top = `<span class="kw"><span><span>${esc(s.slice(Math.max(0, a - 120), a))}</span></span><mark>${esc(s.slice(a, b))}</mark><span>${esc(s.slice(b, b + 150))}</span></span>`; tr = `<span class="t1">${tz1()}</span>`; }
-    else if (h) { const t1 = `<span class="t1" lang="${m === 'zh' ? 'zh-Hans' : 'en'}">${m === 'zh' ? NZ() : NE()}</span>`, o = m === 'zh' ? r.e : r.z;
-      top = `<span class="pl">${near(r.d, S.d, 60, 80)}</span>`; tr = t1 + (o ? `<span class="t2" lang="${m === 'zh' ? 'en' : 'zh-Hans'}">${m === 'zh' ? NE() : NZ()}</span>` : ''); }
-    else { top = `<span class="pl">${cut(r.d, 170)}</span>`; tr = `<span class="t1">${cut(zh ? r.z : r.e || r.z, 130)}</span>`; }
+    const NZ = () => h ? near(r.z, S.z, 26, 40) : cut(r.z, 130), NE = () => h ? near(r.e, S.e, 50, 90) : cut(r.e, 170);
+    // One translation, in the language of the page or of the search. The other one (.more) shows when the
+    // three-language switch is on, and always when the search is not in the language of the page.
+    const main = m === 'zh' || m === 'en' ? m : zh || !r.e ? 'zh' : 'en', other = main === 'zh' ? r.e : r.z, extra = !h || m === 'tj' || (m === 'zh') === zh;
+    const line = (l, c) => `<span class="${c}" lang="${l === 'zh' ? 'zh-Hans' : 'en'}">${l === 'zh' ? NZ() : NE()}</span>`;
+    tr = line(main, 't1') + (other ? line(main === 'zh' ? 'en' : 'zh', extra ? 't2 more' : 't2') : '');
+    if (h && m === 'tj' && (st.sort === 'r' || st.sort === 'l')) { let [a, b] = h; if (s !== r[f]) { const w = r[f].slice(a, b); a = flat(r[f].slice(0, a)).length; b = a + w.length; }
+      top = `<span class="kw"><span><span>${esc(s.slice(Math.max(0, a - 120), a))}</span></span><mark>${esc(s.slice(a, b))}</mark><span>${esc(s.slice(b, b + 150))}</span></span>`; }
+    else top = `<span class="pl">${!h ? cut(r.d, 170) : m === 'tj' ? near(r.d, S.d, 70, 90) : near(r.d, S.d, 60, 80)}</span>`;
     return `<div class="co-row" data-n="${n}"><button type="button" aria-expanded="false">${top}${tr}<span class="src">${esc([short(r), place(r)].filter(Boolean).join(' · '))}</span></button></div>`;
   }
   const short = r => r.k === 't' ? title(r.t) : source(r.s);
@@ -234,6 +236,10 @@
     const b = e.target.closest('.co-row > button'); if (!b) return; const row = b.parentNode, open = row.classList.toggle('open'); b.setAttribute('aria-expanded', open);
     if (open) { b.insertAdjacentHTML('beforeend', `<span class="cl">${L('Close', '收起')}</span>`); row.insertAdjacentHTML('beforeend', detail(cur.hits[+row.dataset.n])); } else { row.querySelector('.co-d')?.remove(); b.querySelector('.cl')?.remove(); }
   });
+  // the three-language switch only changes a class, so opened sentences stay open; the choice is remembered
+  function tri(on) { $('#co-tri').setAttribute('aria-checked', on); $('#co-list').classList.toggle('tri', on); }
+  $('#co-tri').addEventListener('click', e => { const on = e.currentTarget.getAttribute('aria-checked') !== 'true'; tri(on); try { localStorage.setItem('tujia-corpus-three', on ? '1' : ''); } catch {} });
+  try { tri(localStorage.getItem('tujia-corpus-three') === '1'); } catch { tri(false); }
   document.addEventListener('tujiaLanguageChanged', all);
   const h0 = /[#&]q=([^&]+)/.exec(location.hash); if (h0) { st.q = decodeURIComponent(h0[1]); $('#co-q').value = st.q; }
   all();
