@@ -1,4 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|barbux ngaf nif caif caif mor bianxzix xif||外婆 我 你 好 好 地 辫子 梳|grandmother _ _ good good ADV plait comb-将|外婆，我给您好好梳个辫子|Grandmother, let me comb your hair into a nice plait.|5|260|1||||||0..0.2;1..3.1;3..6.1;4..7.1;6..10.2;7..8.1~0..0.11;1..17.2;6..47.5;7..20.4
+corpusChunk(2,String.raw`e|barbux ngaf nif caif caif mor bianxzix xif||外婆 我 你 好 好 地 辫子 梳|grandmother _ _ good good ADV plait comb-将|外婆，我给您好好梳个辫子|Grandmother, let me comb your hair into a nice plait.|5|260|1||||||0..0.2;1..3.1;3..6.1;4..7.1;6..10.2;7..8.1~0..0.11;1..17.2;6..47.5;7..20.4
 e|gav tax|ka⁵³ tʰa⁵⁵|几 百|how.many hundred|几百|several hundred|3|17|9||||||0..0.1;1..1.1~0..0.7;1..8.7
 e|wor dixgaix woftux niex ongx dixgaix|wo²¹ ti⁵⁵kai⁵⁵ wo³⁵tʰu⁵⁵ ne⁵⁵ wũ⁵⁵ ti⁵⁵kai⁵⁵|六 份 里面 的 五 份|six share inside of five share|六分之五|five sixths|3|17|9||||||0..0.1;1..1.1;4..3.1~4..0.4
 e|zixbif lax tongx|tsi⁵⁵pi³⁵ na⁵⁵ tʰũ⁵⁵|猪崽 一 窝|piglet one litter|一窝猪崽|a litter of piglets|3|18|9||||||0..2.2;1..0.1;2..1.1~0..12.7;2..2.6

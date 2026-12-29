@@ -1,4 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|lanrcir zurdix hur|lan²¹tsʰi²¹ tsu²¹ti⁵⁵ xu²¹|太阳 出-来 要|sun go.out-hither _|太阳要出来了|The sun is about to come out|1|68|4||||||0..0.2;1..3.1;2..2.1~0..4.3;1..20.8;2..11.8
+corpusChunk(3,String.raw`e|lanrcir zurdix hur|lan²¹tsʰi²¹ tsu²¹ti⁵⁵ xu²¹|太阳 出-来 要|sun go.out-hither _|太阳要出来了|The sun is about to come out|1|68|4||||||0..0.2;1..3.1;2..2.1~0..4.3;1..20.8;2..11.8
 e|lanrcir har zur dax niev|lan²¹tsʰi²¹ xa²¹ tsu²¹ ta⁵⁵ ȵie⁵³|太阳 还 出 没 还|sun _ go.out _ _|太阳还没出来|The sun is not out yet|1|68|4||||||0..0.2;1..2.1;2..4.1;3..3.1~0..4.3;1..19.3;2..15.3;3..11.3
 e|laix laorcir caf|lai⁵⁵ lau²¹tsʰi²¹ tsʰa³⁵|今天 太阳 好|_ sun _|今天太阳好|The sun is lovely today|1|68|4||||||0..0.2;1..2.2;2..4.1~0..18.5;1..4.3
 e|laorcir mianxcaxcar|lau²¹tsʰi²¹ mian⁵⁵tsʰa⁵⁵tsʰa²¹|太阳 红艳艳|sun bright.red|太阳红红的|The sun is bright red|1|68|4||||||0..0.2~0..4.3;1..11.10

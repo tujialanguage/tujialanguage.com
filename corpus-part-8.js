@@ -1,4 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|nif naiv lir guof hongr huaiv duov qiev sar||||你说什么,他都不在乎|Whatever you say, he doesn’t care.|50|321|1|||||2|0..0.1;2..1.1;3..5.1;4.2.6.1;7..2.2~0..9.3;2..13.3;3..18.2
+corpusChunk(8,String.raw`e|nif naiv lir guof hongr huaiv duov qiev sar||||你说什么,他都不在乎|Whatever you say, he doesn’t care.|50|321|1|||||2|0..0.1;2..1.1;3..5.1;4.2.6.1;7..2.2~0..9.3;2..13.3;3..18.2
 e|bif nief av div hur||||毕业在即|Graduation is near.|50|321|1|||||2|0.2.0.2;2.3.2.2~
 e|guof naiv cuv gaov lar||||他今天在家|He’s at home today.|50|321|1|||||2|0..0.1;1..1.2;2..4.1;3..3.1~0..0.2;1..13.5;2..8.4
 e|sef nier ongr bor lar niev mev caf||||你妈在世就好|If only your mother were still alive.|50|321|1|||||2|2.4.2.2;7..5.1~0..8.4;1..13.6;5..25.5

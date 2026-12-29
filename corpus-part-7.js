@@ -1,4 +1,4 @@
-(window.CORPUS_ROWS=window.CORPUS_ROWS||[]).push(String.raw`e|guof ar pov sanv civ hxiuv||||他不会了唱歌了|He can no longer sing.|50|85|1|||||2|0..0.1;1.3.4.2;4..1.1;5..2.2~0..0.2;1.3.17.4;4..7.9
+corpusChunk(7,String.raw`e|guof ar pov sanv civ hxiuv||||他不会了唱歌了|He can no longer sing.|50|85|1|||||2|0..0.1;1.3.4.2;4..1.1;5..2.2~0..0.2;1.3.17.4;4..7.9
 e|ngaf guof tav biev||||我不及他|I’m not as good as him.|50|85|1|||||2|0..0.1;1..3.1;2..1.1;3..2.1~1..19.3;2..4.3;3..8.10
 e|ngaf guof dav caf daf qif daf||||我与他不即不离|I’m neither close to him nor distant from him.|50|85|1|||||2|0..0.1;1..2.1;3.4.3.4~1..21.3;2..37.4
 e|luof buf taf sif||||眼力不济|poor eyesight|50|86|1|||||2|2..2.1;3..3.1;4..0.2~2.2.0.4;4..5.8

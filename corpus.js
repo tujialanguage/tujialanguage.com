@@ -1,14 +1,35 @@
 (() => {
   const M = window.CORPUS_META, $ = s => document.querySelector(s);
   const COL = 'k d o gz ge z e s pg pl t sp yr m inf al'.split(' ');
-  const rows = [];
-  for (const chunk of window.CORPUS_ROWS) for (const line of chunk.split('\n')) {
+  // The first sentences come with the page; the rest arrive in the background, in any order, and are kept in source order.
+  const PARTS = window.CORPUS_PARTS, FILES = ["corpus-part-1.js?v=ced3ab74", "corpus-part-2.js?v=6c13ce75", "corpus-part-3.js?v=14f550cf", "corpus-part-4.js?v=086e5dd2", "corpus-part-5.js?v=48cd63d3", "corpus-part-6.js?v=85c29b96", "corpus-part-7.js?v=f257fc2d", "corpus-part-8.js?v=0854062a"], TOTAL = window.CORPUS_TOTAL, read = {};
+  let rows = [], full = !FILES.length, broken = false;
+  const readPart = no => { const rows = read[no] = []; for (const line of PARTS[no].split('\n')) {
     if (!line) continue;
-    const c = line.split('|'), r = {i: rows.length};
+    const c = line.split('|'), r = {i: no * 1e6 + rows.length};
     COL.forEach((n, i) => r[n] = c[i]);
     r.s = +r.s; r.pl = +r.pl; r.t = r.t === '' ? -1 : +r.t; r.sp = r.sp === '' ? -1 : +r.sp;
     r.te = +r.inf & 6; r.inf = +r.inf & 1; // te: 2 = English added by this site, 6 = the same, meaning uncertain
     rows.push(r);
+  } PARTS[no] = ''; };
+  const take = () => { for (const no in PARTS) if (!read[no]) readPart(+no); rows = Object.keys(read).sort((a, b) => a - b).flatMap(no => read[no]); };
+  take();
+
+  function loadParts(list, got, fail) {
+    const left = new Map(list.map(src => [src, 0])); let last = Date.now(), done = 0;
+    const get = src => {
+      const s = document.createElement('script'), n = left.get(src); s.async = true;
+      s.src = src + (n ? (src.includes('?') ? '&' : '?') + 'r=' + n : '');
+      s.onload = () => { if (!left.delete(src)) return; last = Date.now(); done++; got(src, left.size); if (!left.size) clearInterval(watch); };
+      s.onerror = () => { s.remove(); if (left.has(src)) again(src); };
+      document.head.append(s);
+    };
+    const again = src => { const n = left.get(src) + 1; left.set(src, n); if (n <= 3) setTimeout(get, 400 * n, src); else { clearInterval(watch); fail(); } };
+    const watch = setInterval(() => {
+      if (done * 2 < list.length || Date.now() - last < 5000) return;
+      last = Date.now(); for (const [src, n] of left) if (n < 2) { left.set(src, n + 1); get(src); }
+    }, 1000);
+    list.forEach(get);
   }
   const VAR = window.CORPUS_VARIANTS.split('\n').map(l => { const [zh, f] = l.split('|'); return {zh, forms: f.split(',')}; });
   let zh = document.documentElement.lang.startsWith('zh');
@@ -171,8 +192,12 @@
     $('#co-var').innerHTML = senses.length ? `${L('Other spellings of the same word, from the dictionaries. Selected ones are searched too.', '同一个词在各地、各书里的不同写法。选中的会一起搜。')}<div>${senses.map((s, i) => `<button type="button" data-v="${i}" aria-pressed="${!st.off.has(i)}"><span>${esc(s.zh)}</span>${s.forms.slice(0, 9).map(f => `<b>${esc(f)}</b>`).join('')}</button>`).join('')}</div>` : '';
     const w = st.q.trim(); $('#co-count').innerHTML = w ? L(`<strong>${nf(H.length)}</strong> sentences with “${esc(w)}”`, `有“${esc(w)}”的句子 <strong>${nf(H.length)}</strong> 条`) : L(`<strong>${nf(H.length)}</strong> sentences`, `共 <strong>${nf(H.length)}</strong> 条`);
     if (cur.mode === 'zh' && H.length) { const n = H.filter(h => h[0].e).length; $('#co-count').innerHTML += L(` · ${nf(n)} with English`, `，其中 ${nf(n)} 条有英文译文`); }
+    if (!full) { const plain = !w && !st.type && !st.kind && !st.cty && !st.src && !st.yr;
+      if (plain) $('#co-count').innerHTML = L(`<strong>${nf(TOTAL)}</strong> sentences`, `共 <strong>${nf(TOTAL)}</strong> 条`);
+      if (broken) $('#co-count').innerHTML += L(' · some sentences did not load, please reload the page', '，有一部分句子没有载入，请刷新页面');
+      else if (!plain) $('#co-count').innerHTML += L(` · still loading, ${nf(rows.length)} of ${nf(TOTAL)} searched`, `，还在载入，已搜 ${nf(rows.length)} / ${nf(TOTAL)} 条`); }
     $('#co-sort').parentNode.hidden = !w; bar();
-    $('#co-list').innerHTML = H.length ? H.slice(0, st.n).map(rowHtml).join('') : `<p class="co-empty">${L('Nothing found. Try the word without its tone letter, clear a filter, or search in Chinese.', '没有找到。可以去掉声调字母再搜，减少筛选条件，或者换成中文搜。')}</p>`;
+    $('#co-list').innerHTML = H.length ? H.slice(0, st.n).map(rowHtml).join('') : !full && !broken ? `<p class="co-empty">${L('Loading…', '正在载入……')}</p>` : `<p class="co-empty">${L('Nothing found. Try the word without its tone letter, clear a filter, or search in Chinese.', '没有找到。可以去掉声调字母再搜，减少筛选条件，或者换成中文搜。')}</p>`;
     more();
   }
   // what is switched on, shown as removable tags; everything else stays behind one button
@@ -186,18 +211,20 @@
   function more() { $('#co-more').hidden = cur.hits.length <= st.n; }
   // ---- filters
   function count(fn) { const c = {}; rows.forEach(r => { const k = fn(r); if (k !== '') c[k] = (c[k] || 0) + 1; }); return c; }
-  const cT = count(typeOf), cC = count(r => M.places[r.pl][2]), cS = count(r => r.s), cY = count(r => { const y = yearOf(r); return y ? Math.floor(y / 10) * 10 : ''; });
+  let cT, cC, cS, cY;
+  const recount = () => { cT = count(typeOf); cC = count(r => M.places[r.pl][2]); cS = count(r => r.s); cY = count(r => { const y = yearOf(r); return y ? Math.floor(y / 10) * 10 : ''; }); };
+  recount();
   function filters() {
     const opt = (id, all, L2) => { $(id).innerHTML = `<option value="">${all}</option>` + L2.map(([v, t, n]) => `<option value="${v}">${esc(t)}（${nf(n)}）</option>`).join(''); };
     opt('#f-type', L('All kinds', '全部类别'), Object.keys(TYPE).filter(t => cT[t]).map(t => [t, TYPE[t][zh ? 1 : 0], cT[t]]));
-    opt('#f-cty', L('All places', '全部地点'), Object.keys(CTY).map(c => [c, zh ? c : CTY[c], cC[c]]));
+    opt('#f-cty', L('All places', '全部地点'), Object.keys(CTY).map(c => [c, zh ? c : CTY[c], cC[c] || 0]));
     opt('#f-src', L('All sources', '全部出处'), Object.keys(cS).sort((a, b) => cS[b] - cS[a]).map(s => [s, source(+s), cS[s]]));
     opt('#f-yr', L('All years', '全部年代'), Object.keys(cY).sort().map(y => [y, L(y + 's', y + ' 年代'), cY[y]]));
     for (const [id, k] of FID.slice(0, 4)) $(id).value = st[k];
     $('#co-q').placeholder = L('Tujia, English or 中文', '土家语、中文或英文');
     $('#co-mode').innerHTML = [['auto', L('Any language', '自动识别')], ['tj', L('Tujia', '土家语')], ['en', L('English', '英文')]].map(x => `<option value="${x[0]}">${x[1]}</option>`).join(''); $('#co-mode').value = st.mode;
     $('#co-sort').innerHTML = [['', L('In source order', '按出处排')], ['r', L('Line up the word, by what follows', '对齐这个词，按后面的词排')], ['l', L('Line up the word, by what comes before', '对齐这个词，按前面的词排')], ['s', L('Shortest first', '短句在前')]].map(x => `<option value="${x[0]}">${x[1]}</option>`).join(''); $('#co-sort').value = st.sort;
-    $('#n-s').textContent = nf(rows.length);
+    $('#n-s').textContent = nf(TOTAL);
   }
   // ---- a sentence in its surroundings; whole texts are read in the Texts section
   const TX = window.CORPUS_TEXTS || {}, TB = TX.other ? ' target="_blank" rel="noopener"' : '';
@@ -220,7 +247,7 @@
   function tab(t) {
     st.tab = t; for (const b of document.querySelectorAll('.co-tabs button')) b.setAttribute('aria-selected', b.dataset.tab === t);
     for (const p of ['search', 'about']) $('#p-' + p).hidden = p !== t;
-    if (t === 'about') about();
+    if (t === 'about') { if (full || broken) about(); else $('#p-about').innerHTML = `<p class="co-empty">${L('Loading…', '正在载入……')}</p>`; }
   }
   function all() { zh = document.documentElement.lang.startsWith('zh'); filters(); draw(); tab(st.tab); }
   // ---- events
@@ -245,4 +272,16 @@
   document.addEventListener('tujiaLanguageChanged', all);
   const h0 = /[#&]q=([^&]+)/.exec(location.hash); if (h0) { st.q = decodeURIComponent(h0[1]); $('#co-q').value = st.q; }
   all();
+  // ---- the rest of the sentences: opened ones stay open while the list fills up
+  let wait;
+  function refresh() {
+    wait = 0; take(); recount();
+    if (full || !document.activeElement?.matches('.corpus select')) filters();
+    const open = [...document.querySelectorAll('#co-list .co-row.open')].map(x => cur.hits[+x.dataset.n]?.[0]);
+    draw();
+    for (const r of open) { const n = cur.hits.findIndex(h => h[0] === r); if (n >= 0 && n < st.n) document.querySelector(`#co-list .co-row[data-n="${n}"] > button`)?.click(); }
+    if (st.tab === 'about') tab('about');
+  }
+  const soon = () => { if (!wait) wait = setTimeout(refresh, 250); };
+  if (!full) loadParts(FILES, (src, left) => { if (left) return soon(); clearTimeout(wait); full = true; refresh(); }, () => { clearTimeout(wait); broken = true; refresh(); });
 })();
